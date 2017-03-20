@@ -1,7 +1,6 @@
 ### To create a new use case, please **submit** an issue by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20use%20case). And then click on "**New issue**".  
 
-### Use the template provided for use cases by **copy pasting** the text below:  
-  
+### Use the template provided for use cases by **copy pasting** the text below and :  
 |Element|Description|
 |---|---|
 |Title|A short phrase that can be used to refer to the use case|
