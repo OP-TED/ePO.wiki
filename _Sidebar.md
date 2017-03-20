@@ -2,7 +2,7 @@
 
 **Use Cases**
 
-* [Use case 1: Public understandability](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1:-Public-understandability)
+* [Use case 1: Public understandability](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1:-Data-journalism)
 
 * [Use Case 2: Automated matchmaking of procured services and products with businesses](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-Case-2:-Automated-matchmaking-of-procured-services-and-products-with-businesses)
 
