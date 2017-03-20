@@ -14,7 +14,8 @@
 
 * [Information Requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements)
 
-* [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements)
+* [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements)  
+
 **Conceptual Model**
 
 **OWL**
