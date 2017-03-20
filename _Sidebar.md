@@ -1,6 +1,6 @@
 **Home**
 
-**Use Cases**
+[**Use Cases**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-Cases)
 
 * [Use case 1: Data journalism](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1:-Data-journalism)
 
@@ -10,8 +10,11 @@
 
 * [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 
-[**Information Requirements**](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements)
+**Information Requirements**
 
+* [Information Requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements)
+
+* [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements)
 **Conceptual Model**
 
 **OWL**
