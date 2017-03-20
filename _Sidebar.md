@@ -8,7 +8,7 @@
 
 * [Use case 3: Verifying VAT payments on intracommunity service provision](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-3:-Verifying-VAT-payments-on-intracommunity-service-provision)
 
-* [Add a use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-use-case)
+* [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 
 **Information Requirements**
 
