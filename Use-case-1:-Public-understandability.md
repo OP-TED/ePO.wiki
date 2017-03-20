@@ -1,21 +1,12 @@
-In order to increase understandability of the public procurement process, the parties who are involved in procurement processes as well as citizens, journalists and regulators should be able to easily access procurement data in structured and machine-readable format. Many stakeholders aim at gaining a quick understanding of the provided information rather than performing in-depth analysis of the published documentation. Currently, two main challenges exists. First, data coming from different e-Procurement systems are often fragmented, hence reflecting the silos between the source systems. Second, the data is available in different formats and representations, which are not always consistent and interoperable, and are therefore hard to connect and interlink. By providing a common view over e-Procurement data, the ePO will allow providers of procurement data to link their data and make it available in ways which will be easier for the non-technical consumer to interpret and reuse, in order to create a complete view of the public procurement process
-  
-### Example  
-A watchdog is interested to understand how a public administration purchases goods and services. Their main goals are to understand the procedure and gain visibility of all the procedure steps. Procurement procedures often consist of complicated documents and processes, which are scattered on different platforms and websites, and are not always understood by the wide public. As all procurement data is now represented and made available using the ePO, the watchdog can easily bring it together and combine it with data from different sources, thus providing them with the necessary context for understanding the available information.
-  
-### Information requirements:  
-In this case it would be required:  
-* Of the e-procurement ontology to model all documents that result from any phase of the procurement process;
-* Of the e-procurement ontology to model all metadata about elements of the procurement process, such as participating entities.
-
-### Template for the use case:  
+### Use case description:  
 
 |Element|Description|
 |---|---|
-|Title|A short phrase that can be used to refer to the use case|
-|Category|The type of use case; one of: 1. Transparency and monitoring 2. Innovation & value added services  3. Interconnection of public procurement systems|
-|Actors|Further details on the agents (persons, organisations or software programs) involved in the use case|
-|Final recipients|The actors that receive the results or benefits from the use case|
-|Preconditions|Anything that can be said about the situation before the use case begins|
-|Flow|A step-by-step description of the actions taken and responses received by the user|
-|Comments|Any other observation related to the use case|
+|Title|Data journalism|
+|Category|Transparency and monitoring|
+|Description|Citizens want to have insights in the way that contracting authorities are procuring services, hence spending public money. For example, they want to know who the selected tenderer is, what was the volume and/or the value of the contract, what were the criteria, who is accountable etc. This creates the need, and at the same time opportunities, for data journalists to access public data, in this case about e-procurement processes, interpret and present it in ways that are easy to comprehend by citizens. The e-procurement Ontology will help data journalists, in this context, to access different data sources in a harmonised way, using common semantics, and hence making it easier for them to understand, interpret and combine information, for example about a certain contracting authority publishing tenders in a particular sector.|
+|Actors|Media and Journalists|
+|Final recipients|Citizens|
+|Preconditions|A system or repository which contains information about tenders coming from European sources, such as TED, or national sources, such as red.es, interconnected using the e-procurement ontology. In these portals, public administrations publish mandatory information about calls for tender and contracts between contracting authorities and economic operators. An economic operator was awarded different tenders with different national public administrations.|
+|Flow| <ol><li>Clara, who is employed for the HighWay newspaper in Spain, is calculating the total number of tenders and their volume in terms of EUR regarding public transport in the country. In particular, she is assessing the contract value, net of VAT, for tram maintenance at country level in order to compare it with other countries including Belgium and France.</li><li>With access to up-to-date and machine-readable information contained on the TED portal, red.es, publicprocurement.be and boamp.fr, Clara notices that the cost for tram maintenance in Spain is much higher than in Belgium and France. She then finds out that the company MyRails requires more money per kilometre to repair the same type of rails used in Belgium and France. The payment evidence adduced proves that, despite the initial agreement, the public administration in Spain is paying more than other countries.</li><li>Clara publishes the newspaper article highlighting her findings and explaining how she reached those conclusions by cross-referencing data from TED.</li><li>Thanks to the article, citizens become aware of the spending on tram maintenance between countries.</li></ol>|
+|Comments||
