@@ -12,6 +12,6 @@
 |Flow|A step-by-step description of the actions taken and responses received by the user:<ol><li>First step</li><li>Second step</li><li>Third step</li><li>Fourth step (if required)</li></ol>|  
 |Comments|Any other observation related to the use case|  
   
-And then **fill the table** with your input by following the guidelines provided in the table above (second column).
+### And then **fill the table** with your input by following the guidelines provided in the table above (second column).
 
 ### Find a list of issues related to this topic by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20use%20case). 
