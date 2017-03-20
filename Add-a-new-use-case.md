@@ -1,8 +1,7 @@
 ### To create a new use case, please **submit** an issue by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20use%20case). And then click on "**New issue**".  
 
-### Use the template provided for use cases by **copy pasting** the text below and :  
-|Element|Description|
-|---|---|
+### Use the template provided for use cases by **copy pasting** the text below and **pressing enter after "|Element|Description|"**:  
+|Element|Description||---|---|
 |Title|A short phrase that can be used to refer to the use case|
 |Category|The type of use case; one of: <ul><li>Transparency and monitoring</li><li>Innovation & value added services</li><li>Interconnection of public procurement systems</li></ul>|
 |Description|Concise text that provides basic information about the actors, the goal and the intended results of the use case|  
