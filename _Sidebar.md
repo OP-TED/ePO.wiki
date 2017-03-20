@@ -10,7 +10,7 @@
 
 * [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 
-**Information Requirements**
+[**Information Requirements**](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements)
 
 **Conceptual Model**
 
