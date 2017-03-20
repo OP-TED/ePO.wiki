@@ -1,4 +1,5 @@
 In order to create a conceptual data model, information requirements are elicited based on the use cases. The information requirements that should be taken into account at this preliminary stage, i.e. covering the three use cases selected above, are listed in the table below.  
+
 |Information requirement|Description|Related Use Case|
 |---|---|---|
 |IR1|The concept of repository COULD be defined.|UC1, UC2|
