@@ -5,7 +5,7 @@ Use Case 4
 Use Case 5  
 Use Case 6  
 Use Case 7  
-Use Case 8
+Use Case 8  
 Use Case 9  
 Use Case 10  
 Use Case 11  
