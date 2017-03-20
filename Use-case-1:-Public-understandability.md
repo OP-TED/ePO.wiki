@@ -4,9 +4,9 @@ In order to increase understandability of the public procurement process, the pa
 A watchdog is interested to understand how a public administration purchases goods and services. Their main goals are to understand the procedure and gain visibility of all the procedure steps. Procurement procedures often consist of complicated documents and processes, which are scattered on different platforms and websites, and are not always understood by the wide public. As all procurement data is now represented and made available using the ePO, the watchdog can easily bring it together and combine it with data from different sources, thus providing them with the necessary context for understanding the available information.
   
 ### Information requirements:  
-In this case it would be required:
-Of the e-procurement ontology to model all documents that result from any phase of the procurement process;
-Of the e-procurement ontology to model all metadata about elements of the procurement process, such as participating entities.
+In this case it would be required:  
+* Of the e-procurement ontology to model all documents that result from any phase of the procurement process;
+* Of the e-procurement ontology to model all metadata about elements of the procurement process, such as participating entities.
 
 ### Template for the use case:  
 
