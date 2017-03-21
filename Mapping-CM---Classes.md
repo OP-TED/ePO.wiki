@@ -20,7 +20,8 @@
 |Invoice|http://data.europa.eu/eproc/ontology#Invoice Considering to reuse:<ul><li>http://schema.org/Invoice</li></ul>|
   
 ### Submit an issue:  
-To propose an OWL entity for one of the class or to create any issue related to the mapping of the classes, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/Mapping%20CM%20-%20Classes) and then click on "New issue". Adapt the first column of the table proposed to follow the class template below:    
+To propose a new mapping for one of the class or to create any issue related to the mapping of the classes, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/Mapping%20CM%20-%20Classes) and then click on "New issue". Define a label for this issue by clicking on "**Label**" on the right hand side of the page (the label "**Mapping CM - Classes**" should be at least selected).      
+For a new mapping, **adapt** the first column of the table proposed to follow the class template below:    
 
 |Element|Description|
 |---|---|
