@@ -4,7 +4,7 @@
 |---|---|---|
 |hasVAT|xsd:decimal|http://data.europa.eu/eproc/ontology#hasVAT Considering to reuse:<ul><li>To be defined</li></ul>|
 |hasAmount|xsd:decimal|http://data.europa.eu/eproc/ontology#hasAmount Considering to reuse:<ul><li>To be defined</li></ul>|
-|hasCurrency|To be defined|Considering to reuse:<ul><li>To be defined</li></ul>|
+|hasCurrency|http://data.europa.eu/eproc/ontology#hasCurrency|Considering to reuse:<ul><li>To be defined</li></ul>|
 |hasName|To be defined|Considering to reuse:<ul><li>To be defined</li></ul>|  
   
 ### Submit an issue:  
