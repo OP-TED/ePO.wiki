@@ -1,5 +1,7 @@
-### To **submit** an issue on information requirements, please [**click here**](https://github.com/eprocurementontology/eprocurementontology/labels/Information%20requirement). And then click on "**New issue**". On the right hand side of the page, click on "**Label**" and then click on the relevant labels (including at least "**Information requirements**").
-  
+### Submit an issue:  
+To **submit** an issue on information requirements, please [**click here**](https://github.com/eprocurementontology/eprocurementontology/labels/Information%20requirement). And then click on "**New issue**". On the right hand side of the page, click on "**Label**" and then click on the relevant labels (including at least "**Information requirements**").  
+
+### Information requirements from the three use cases:  
 In order to create a conceptual data model, information requirements are elicited based on the use cases. The information requirements that should be taken into account at this preliminary stage, i.e. covering the three use cases selected above, are listed in the table below.  
 
 |Information requirement|Description|Related Use Case|
