@@ -19,6 +19,7 @@
 |Country||
 |Invoice||
   
+### Submit an issue:  
 To propose a definition for one of the class, to propose a new class or to create any issue related to classes, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/CM%20-%20Classes) and then click on "New issue". Adapt the first column of the table proposed to follow the class template below:    
 
 |Element|Description|
