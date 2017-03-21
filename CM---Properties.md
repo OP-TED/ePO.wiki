@@ -1,4 +1,4 @@
-### Classes in the conceptual data model for the three use cases selected:  
+### Properties in the conceptual data model for the three use cases selected:  
 
 |Label|Definition|Class|Data type|Cardinality|
 |---|---|---|---|---|
