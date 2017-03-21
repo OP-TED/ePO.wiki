@@ -1,6 +1,8 @@
-### To create a new use case, please **submit** an issue by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20use%20case). And then click on "**New issue**".  
+### Submit an issue:
+To create a new use case, please **submit** an issue by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20use%20case). And then click on "**New issue**". Define a label for this issue by clicking on "**Label**" on the right hand side of the page (the label "**New use case**" should be at least selected).  
 
-### **Replace the text** of the default template (first row and first column) by the text of the table below:  
+**Replace the text** of the default template (first row and first column) by the text of the table below:  
+
 |Element|Description|
 |---|---|
 |Title|A short phrase that can be used to refer to the use case|
@@ -12,6 +14,6 @@
 |Flow|A step-by-step description of the actions taken and responses received by the user:<ol><li>First step</li><li>Second step</li><li>Third step</li><li>Fourth step (if required)</li></ol>|  
 |Comments|Any other observation related to the use case|  
   
-### And then **fill the table** with your input by following the guidelines provided in the table above (second column).
+And then **fill the table** with your input by following the guidelines provided in the table above (second column).
 
 ### Find a list of issues related to this topic by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20use%20case). 
