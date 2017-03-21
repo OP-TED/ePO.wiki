@@ -13,7 +13,7 @@
 |is specific to|http://data.europa.eu/eproc/ontology#isSpecificTo Considering to reuse:<ul><li>To be defined</li></ul>|  
 |is bound to|http://data.europa.eu/eproc/ontology#isBoundTo Considering to reuse:<ul><li>To be defined</li></ul>|  
 |operates in|http://data.europa.eu/eproc/ontology#operatesIn Considering to reuse:<ul><li>To be defined</li></ul>|  
-|has value|http://data.europa.eu/eproc/ontology#publishes Considering to reuse:<ul><li></li></ul>|  
+|has value|http://data.europa.eu/eproc/ontology#publishes Considering to reuse:<ul><li>http://data.europa.eu/m8g/value</li></ul>|  
 |sends|http://data.europa.eu/eproc/ontology#sends Considering to reuse:<ul><li>To be defined</li></ul>|  
 |delivers|http://data.europa.eu/eproc/ontology#delivers Considering to reuse:<ul><li>To be defined</li></ul>|
 |charges for|http://data.europa.eu/eproc/ontology#chargesFor Considering to reuse:<ul><li>To be defined</li></ul>|  
@@ -27,14 +27,14 @@
 
 
 ### Submit an issue:  
-To propose a new relationship or to create any issue related to relationships, please [**click here**](https://github.com/eprocurementontology/eprocurementontology/labels/CM%20-%20Relationships) and then click on "New issue". In the first case, **adapt** the first column of the table proposed to follow the property template below:    
+To propose a new mapping for an object type property or to create any issue related to object type properties, please [**click here**](https://github.com/eprocurementontology/eprocurementontology/labels/Mapping%20CM%20-%20Object%20type%20properties) and then click on "New issue". Define a label for this issue by clicking on "**Label**" on the right hand side of the page (the label "**Mapping CM - Object type property**" should be at least selected).      
+For a new mapping, **adapt** the first column of the table proposed to follow the property template below:    
 
 |Element|Description|
 |---|---|
-|Label|A short title of the property, e.g. “hasVAT”|
-|Definition|A definition of the concept that is accepted by the working group members within the context of the e-procurement ontology.|
+|Label|A short title of the object type property, e.g. “specifies”|
 |Domain|A domain is a way to state that any resource that has a given property is an instance of one or more classes. E.g. the relationship “publishes” has domain “Contracting Authority” and range “call for tender”.|
 |Range|A range state that the values of a property are instances of one or more classes, e.g. the relationship “publishes” has domain “Contracting Authority” and range “call for tender”.|
-|Cardinality|The cardinality is way to define the relationship between two entities in a data model, e.g. one-to-one (1..1), one-to-many (1..n), etc.|  
+|URI|A string of characters used to identify a resource|  
 
 Use the second column of the template as **guidance** to propose the new relationship.
