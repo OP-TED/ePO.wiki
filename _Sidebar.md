@@ -16,7 +16,13 @@
 
 * [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements)  
 
-**Conceptual Model**
+**Conceptual Model**  
+
+* [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Classes)
+
+* [CM - Properties](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Properties)
+
+* [CM - Relationships](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Relationships)
 
 **OWL**
 
