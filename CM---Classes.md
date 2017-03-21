@@ -19,9 +19,11 @@
 |Country||
 |Invoice||
   
-To propose a definition for one of the class, to propose a new class or to create any issue related to classes, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/CM%20-%20Classes) and then click on "New issue". Adapt the first column of the table proposed to follow the class template below:  
+To propose a definition for one of the class, to propose a new class or to create any issue related to classes, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/CM%20-%20Classes) and then click on "New issue". Adapt the first column of the table proposed to follow the class template below:    
+
 |Element|Description|
 |---|---|
 |Label|A short title of the class, e.g. “Contract”|
 |Definition|A clear and concise description of the characteristics and the function of the class.|  
+
 Use the second column of the template as guidance to propose a definition.
