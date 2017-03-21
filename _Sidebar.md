@@ -32,4 +32,4 @@
 
 * [Mapping CM Object type properties](https://github.com/eprocurementontology/eprocurementontology/wiki/Mapping-CM-Object-type-properties)
 
-[**Annex: Additional concepts from external ontologies**](
+[**Annex: Additional concepts from external ontologies**](https://github.com/eprocurementontology/eprocurementontology/wiki/Annex:-Additional-concepts-from-external-ontologies)
