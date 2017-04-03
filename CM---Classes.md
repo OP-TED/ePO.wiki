@@ -1,5 +1,3 @@
-![Conceptual data model diagram](https://joinup.ec.europa.eu/sites/default/files/conceptual_model_uml_diagram_v0.04.vsdx_.jpg)
-
 ### Classes in the conceptual data model for the three use cases selected:  
 
 |Label|Definition|
@@ -30,3 +28,5 @@ To propose a definition for one of the class, to propose a new class or to creat
 |Definition|A clear and concise description of the characteristics and the function of the class.|  
 
 Use the second column of the template as guidance to propose a definition.
+
+![Conceptual data model diagram](https://joinup.ec.europa.eu/sites/default/files/conceptual_model_uml_diagram_v0.04.vsdx_.jpg)
