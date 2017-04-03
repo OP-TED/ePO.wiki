@@ -1,3 +1,5 @@
+![Conceptual data model diagram](https://joinup.ec.europa.eu/sites/default/files/conceptual_model_uml_diagram_v0.04.vsdx_.jpg)
+
 ### Classes in the conceptual data model for the three use cases selected:  
 
 |Label|Definition|
