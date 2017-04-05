@@ -18,6 +18,8 @@
 
 **Conceptual Model**  
 
+* [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Visualisation)
+
 * [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Classes)
 
 * [CM - Properties](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Properties)
