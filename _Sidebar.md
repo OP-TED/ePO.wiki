@@ -26,6 +26,8 @@
 
 * [CM - Relationships](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Relationships)
 
+* [Annex: Additional concepts from external ontologies](https://github.com/eprocurementontology/eprocurementontology/wiki/Additional-concepts-from-external-ontologies)
+
 **Mapping of the conceptual data entities to OWL**  
 
 * [Mapping CM Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/Mapping-CM---Classes)  
@@ -33,5 +35,3 @@
 * [Mapping CM Data type properties](https://github.com/eprocurementontology/eprocurementontology/wiki/Mapping-CM---Data-type-properties)  
 
 * [Mapping CM Object type properties](https://github.com/eprocurementontology/eprocurementontology/wiki/Mapping-CM-Object-type-properties)
-
-[**Annex: Additional concepts from external ontologies**](https://github.com/eprocurementontology/eprocurementontology/wiki/Annex:-Additional-concepts-from-external-ontologies)
