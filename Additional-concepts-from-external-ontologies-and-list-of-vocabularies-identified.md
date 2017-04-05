@@ -1,3 +1,24 @@
+### List of external vocabularies and ontologies identified:  
+This list was identified from the [Landscaping report on policy support for e-Procurement](https://joinup.ec.europa.eu/node/159724).  
+* [CEN WS/BII business term vocabulary and semantic models](http://www.cenbii.eu/)
+* [Open Contracting Data Standard](http://standard.open-contracting.org/latest/en/)
+* [Universal Business Language](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ubl)
+* [The European Single Procurement Document](http://ec.europa.eu/growth/tools-databases/newsroom/cf/itemdetail.cfm?item_id=8611)
+* [CEN Core Invoice](https://www.cen.eu/Pages/default.aspx)
+* [e-Certis data model](http://ec.europa.eu/markt/ecertis/login.do)
+* [ISA Core Vocabularies](https://joinup.ec.europa.eu/community/semic/og_page/core-vocabularies)
+* [The Public Procurement Ontology](http://contsem.unizar.es/def/sector-publico/pproc.html)
+* [LOTED2](http://loted.eu/)
+* [The Linked Open Economy ontology](https://github.com/YourDataStories/ontology/blob/master/Overall%20model/YDS%20model.owl)
+* [Payments ontology ](https://data.gov.uk/resources/payments/reference)
+* [Paraguayan procurement ontology](https://www.contrataciones.gov.py/datos/def)
+* [Common Data Model (CDM) of the Publications Office](http://publications.europa.eu/mdr/cdm/index.html)
+* [Standard forms for public procurement (TED)](http://simap.ted.europa.eu/standard-forms-for-public-procurement)
+* [FOAF](http://xmlns.com/foaf/spec/)
+* [Dublin Core Terms](http://dublincore.org/documents/dcmi-terms/)
+* [SKOS Core](https://www.w3.org/2009/08/skos-reference/skos.html#)
+* [...]
+
 ### Additional concepts from external ontologies to the concepts defined from the three use cases:  
 
 |Label|Definition|URI|
