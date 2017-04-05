@@ -26,7 +26,7 @@
 
 * [CM - Relationships](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Relationships)
 
-* [Additional concepts from external ontologies](https://github.com/eprocurementontology/eprocurementontology/wiki/Additional-concepts-from-external-ontologies)
+* [Additional concepts from external ontologies and list of vocabularies identified](https://github.com/eprocurementontology/eprocurementontology/wiki/Additional-concepts-from-external-ontologies)
 
 **Mapping of the conceptual data entities to OWL**  
 
