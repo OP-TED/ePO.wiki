@@ -8,7 +8,7 @@
 |hasName|To be defined|Considering to reuse:<ul><li>To be defined</li></ul>|  
   
 ### Submit an issue:  
-To propose a new mapping of the data type property or to create any issue related to data type properties, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/Mapping%20CM%20-%20Data%20type%20properties) and then click on "New issue". Define a label for this issue by clicking on "**Label**" on the right hand side of the page (the label "**Mapping CM - Data type property**" should be at least selected).      
+To propose a new mapping of the data type property or to create any issue related to data type properties, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/Mapping%20CM%20-%20Data%20type%20properties) and then click on "New issue".     
 For a new mapping, **adapt** the first column of the table proposed to follow the data type property template below:    
 
 |Element|Description|
