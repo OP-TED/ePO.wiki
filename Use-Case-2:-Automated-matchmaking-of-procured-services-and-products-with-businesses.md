@@ -12,4 +12,4 @@
 |Comments||  
 
 ### Submit an issue:
-If you want to submit any issue about use case 1, please create an issue by [clicking here](https://github.com/eprocurementontology/eprocurementontology/labels/Use%20Case%202). And then click on "New issue". Define a label for this issue by clicking on "**Label**" on the right hand side of the page (the label "**Use case 2**" should be at least selected).  
+If you want to submit any issue about use case 1, please create an issue by [clicking here](https://github.com/eprocurementontology/eprocurementontology/labels/Use%20Case%202). And then click on "New issue". 
