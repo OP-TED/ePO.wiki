@@ -1,5 +1,5 @@
 ### Submit an issue:
-To create a new use case, please **submit** an issue by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20use%20case). And then click on "**New issue**". Define a label for this issue by clicking on "**Label**" on the right hand side of the page (the label "**New use case**" should be at least selected).  
+To create a new use case, please **submit** an issue by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20use%20case). And then click on "**New issue**". 
 
 **Replace the text** of the default template (first row and first column) by the text of the table below:  
 
