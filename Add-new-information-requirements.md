@@ -1,5 +1,5 @@
 ### Submit an issue:  
-To propose new information requirement(s), please **submit** an issue by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20information%20requirement). And then click on "**New issue**". Define a label for this issue by clicking on "**Label**" on the right hand side of the page (the label "**New information requirement**" should be at least selected).  
+To propose new information requirement(s), please **submit** an issue by [**clicking here**](https://github.com/eprocurementontology/eprocurementontology/labels/New%20information%20requirement). And then click on "**New issue**". 
 
 **Replace the text** of the default template (first row and first column) by the text of the table below:  
 
