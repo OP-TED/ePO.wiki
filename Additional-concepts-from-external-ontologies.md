@@ -28,11 +28,23 @@
 |Evidence|The CCCEV  defines the class evidence as"A class used by the economic operator to refer to a trusted source of proofs that supports the stated response to a criterion requirement"|https://joinup.ec.europa.eu/asset/criterion_evidence_cv/asset_release/core-criterion-and-core-evidence-vocabulary-v100#download-links|
 
 ### Contract & Contract award notice:
+|Information requirement|Definition|URI|
+|---|---|---|
 |Contract Award Notice|In LOTED2 there is a property to specify the document through which is communicated the outcome of the tender, i.e. the name of the successful tenderer.|http://loted.eu/ontology|
 |Contract Award Notice|In UBL there exists the concept of contract award notice: “A document published by a Contracting Party to announce the awarding of a procurement project.”|http://docs.oasis-open.org/ubl/os-UBL-2.1/xsd/maindoc/UBL-ContractAwardNotice-2.1.xsd|
 |Contract Notice|In UBL, a contract notice is defined as a document used by a contracting party to announce a project to buy goods, services or works.|http://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html#S-CONTRACT-INFORMATION-NOTIFICATION|
 |Contract|The Public Procurement Ontology specifies a class contract. An instance of this class is an abstract information entity about a public contract. It consists of all currently known information about a contract, e.g., a contracting authority, services or supplies which shall be purchased, and contract conditions (e.g. important dates, expected price, etc.). It also informs about tenders received from particular bidders and about an accepted tender. If the contract has already been realized it also informs about an actual price of realization, etc.|http://contsem.unizar.es/def/sector-publico/pproc.html|
 
+### Buyer:
+|Information requirement|Definition|URI|
+|---|---|---|
+|Contracting Bodies|In Public Procurement Ontology there exist the concept of Contract Bodies to describe the bodies related to the contract.|http://contsem.unizar.es/def/sector-publico/pproc.html#ContractBodies |
+|Public Authority|The LOTED ontology has a class to specify public authority. "Any authority of a State. A public authority is a type of public body, i.e. is a public body of a State apparatus, either at central and local level."|http://loted.eu/ontology|
+|Public Authority|The Open Contracting data Standard specifies a class for value. "Financial values should always be published with a currency attached."|http://standard.open-contracting.org/latest/en/schema/reference/|
+|Contracting Entity|In the LOTED ontology, a Contracting entity means the role played by an entity operating in utilities in the context of any procurement competitive process.|http://loted.eu/ontology|
+|Contracting Authority|In the LOTED ontology, a Contracting authorities means the role played by entity operating in ordinary sectors in the context of any procurement competitive process.|http://loted.eu/ontology|
+||||
+||||
 ||||
 ||||
 ||||
