@@ -1,4 +1,4 @@
-### Additional classes for the three use cases selected from external ontologies:  
+### Additional entities and definitions from external ontologies/vocabularies:  
 
 ### Tender:  
 |Information requirement|Definition|URI|
