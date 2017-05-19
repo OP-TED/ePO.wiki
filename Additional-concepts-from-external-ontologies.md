@@ -43,6 +43,22 @@
 |Public Authority|The Open Contracting data Standard specifies a class for value. "Financial values should always be published with a currency attached."|http://standard.open-contracting.org/latest/en/schema/reference/|
 |Contracting Entity|In the LOTED ontology, a Contracting entity means the role played by an entity operating in utilities in the context of any procurement competitive process.|http://loted.eu/ontology|
 |Contracting Authority|In the LOTED ontology, a Contracting authorities means the role played by entity operating in ordinary sectors in the context of any procurement competitive process.|http://loted.eu/ontology|
+|Contracting Party|The ESPD defines Contracting Party has "A class representing the contracting authority or contracting entity who is buying supplies, services or public works using a tendering procedure as described in the applicable directive (Directives 2014/24/EU, 2014/25/EU)"|https://espd.github.io/ESPD-EDM/|
+
+### Seller:
+|Information requirement|Definition|URI|
+|---|---|---|
+|Economic Operator|The LOTED ontology specifies a class economic operator. The EU procurements Directives define the term “economic operator” as the term that covers equally the concepts of “contractor”, “supplier” and “service provider”. Each of these terms mean any natural or legal person or public entity or group of such persons and/or bodies which offers on the market, respectively, the execution of works and/or a work, products or services. Thus, in the context of European public procurements, we can argue that “Economic operator” is the role played by any natural or legal person that offers in the market some gr:Offering.|http://loted.eu/ontology|
+|Economic Operator Party|The ESPD defines a class economic operator party as "A class representing any natural or legal person or public entity or group of such persons and/or entities, including any temporary association of undertakings, which offers the execution of works and/or a work, the supply of products or the provision of services on the market in the context for which the tender where the ESPDResponse is submitted"|https://espd.github.io/ESPD-EDM/#contracting-party|
+|Business Entity|The Good Relations ontology specifies a class business entity. An instance of this class represents the legal agent making (or seeking) a particular offering.|http://www.heppnetz.de/ontologies/goodrelations/v1#BusinessEntity|
+|Eligible Economic Operator|In the LOTED ontology, the class eligible economic operator is defined as "Any agent that plays the role of economic operator in the market and satisfies the eligibility criteria for participating in public contracts (artt. 45-50 Directive 2004/18/ec), as for example the absence of conviction by final judgement for participation in criminal organisation, fraud, corruption, money laundering, etc."|http://loted.eu/ontology|
+|Candidate|||
+||||
+||||
+||||
+||||
+||||
+||||
 ||||
 ||||
 ||||
