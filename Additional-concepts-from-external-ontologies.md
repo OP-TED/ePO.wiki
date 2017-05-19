@@ -52,7 +52,27 @@
 |Economic Operator Party|The ESPD defines a class economic operator party as "A class representing any natural or legal person or public entity or group of such persons and/or entities, including any temporary association of undertakings, which offers the execution of works and/or a work, the supply of products or the provision of services on the market in the context for which the tender where the ESPDResponse is submitted"|https://espd.github.io/ESPD-EDM/#contracting-party|
 |Business Entity|The Good Relations ontology specifies a class business entity. An instance of this class represents the legal agent making (or seeking) a particular offering.|http://www.heppnetz.de/ontologies/goodrelations/v1#BusinessEntity|
 |Eligible Economic Operator|In the LOTED ontology, the class eligible economic operator is defined as "Any agent that plays the role of economic operator in the market and satisfies the eligibility criteria for participating in public contracts (artt. 45-50 Directive 2004/18/ec), as for example the absence of conviction by final judgement for participation in criminal organisation, fraud, corruption, money laundering, etc."|http://loted.eu/ontology|
-|Candidate|||
+|Candidate|The LOTED ontology defines a class candidate as "any natural or legal person acting in the market as economic operator (i.e. a BusinessEntity) which has sought an invitation to take part in a restricted or negotiated procedure or in a competitive dialogue."|http://loted.eu/ontology|
+|Tenderer|The LOTED ontology specifies a class tenderer. Any natural or legal person which plays the role of economic operator in the market and has submitted a tender bid for a public contract|http://loted.eu/ontology|
+
+### Amount & payment:
+|Information requirement|Definition|URI|
+|---|---|---|
+|Gross Amount|The Linked Open Economy Ontology has a property to specify the amount paid, inclusive of any tax (whether reclaimable or not).|https://github.com/YourDataStories/ontology/blob/master/Overall%20model/YDS%20model.owl |
+|Net Amount|The Linked Open Economy Ontology has a property to specify the net amount of the payment. This is the effective cost to the payer after any reclaimable tax has been deducted.|https://github.com/YourDataStories/ontology/blob/master/Overall%20model/YDS%20model.owl|
+|Estimated Value Of Contract|The LOTED ontology has a class to specify the estimated value of contract. The estimated value of public contract exluding VAT. The main difference between this class and the gr: PriceSpecification, is that in the case of a public contract, the price will be determined at the end of the tender (i.e. race).|http://loted.eu/ontology|
+|Price Specification|LOTED ontology has a superclass of all price specifications.|http://loted.eu/ontology|
+|Payment|The Payment Ontology has a class to specify a payment to a supplier for some goods or services, may correspond to one or more expenditure lines|https://data.gov.uk/resources/payments/reference#ref_payment_Payment|
+|Remittance Advice|UBL specifies a class remittance advice as "a document that specifies details of an actual payment."|http://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html|
+|Has Currency Value|The Good Relations ontology has a property to specify an amount of money specified for a budget or a payment or a public service or a product.|http://www.heppnetz.de/ontologies/goodrelations/v1.html#hasCurrencyValue|
+
+### Product & service:
+|Information requirement|Definition|URI|
+|---|---|---|
+|Product Or Service|In the LOTED ontology, the class product or service is defined as "the superclass of all classes describing products or services types, either by nature or purpose. Examples for such subclasses are "TV set", "vacuum cleaner", etc. An instance of this class can be either an actual product or service (gr:Individual), a placeholder instance for unknown instances of a mass-produced commodity (gr:SomeItems), or a model / prototype specification (gr:ProductOrServiceModel). When in doubt, use gr:SomeItems."|http://loted.eu/ontology|
+|Item|In the Open Contracting Data Standard the exists the concept of item to indicate good/services.|http://standard.open-contracting.org/latest/en/schema/reference/|
+|Activity|Loted 2 Ontology has a class to describe activities carried out by organizations or individuals.|http://loted.eu/ontology|
+|has Activity|Loted2 Ontology has a relation to describe The activity carried out by a person or an organisation.|http://loted.eu/ontology|
 ||||
 ||||
 ||||
@@ -65,8 +85,7 @@
 ||||
 ||||
 ||||
-||||
-||||
+
 
 
   
