@@ -1,8 +1,5 @@
 ### Additional classes for the three use cases selected from external ontologies:  
 
-|Information requirement|Definition|URI|
-|---|------------|------------------------------|  
-
 ### Tender:  
 |Information requirement|Definition|URI|
 |---|---|---|  
