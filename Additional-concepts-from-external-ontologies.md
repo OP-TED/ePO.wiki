@@ -73,28 +73,28 @@
 |Item|In the Open Contracting Data Standard the exists the concept of item to indicate good/services.|http://standard.open-contracting.org/latest/en/schema/reference/|
 |Activity|Loted 2 Ontology has a class to describe activities carried out by organizations or individuals.|http://loted.eu/ontology|
 |has Activity|Loted2 Ontology has a relation to describe The activity carried out by a person or an organisation.|http://loted.eu/ontology|
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
 
+### Country:
+|Information requirement|Definition|URI|
+|---|---|---|
+|Country|The ESPD has a property to specify the country of the contracting body (subclass of ContractingParty): “The country of the contracting body.”|https://espd.github.io/ESPD-EDM/|
+|Country|The Linked Open Economy ontology has a class to specify the country. This class represents countries.|https://github.com/YourDataStories/ontology/blob/master/Overall%20model/YDS%20model.owl|
+|Country|The LOTED ontology has a class to specify the country. Country is a region legally identified as a distinct entity in political geography (Source: Wikipedia).|http://loted.eu/ontology|
 
+### Tax:
+|Information requirement|Definition|URI|
+|---|---|---|
+|Tax Total|UBL describes the Total amount of a specific type of tax.|http://docs.oasis-open.org/ubl/os-UBL-2.1/UBL-2.1.html|
+|value Added Tax Included|The Linked Open Economy Ontology has a property to specify whether VAT is included in an amount.|https://github.com/YourDataStories/ontology/blob/master/Overall%20model/YDS%20model.owl|
+|value Added Tax Included|The Good Relations ontology has a property to specify whether VAT is included in an amount.|http://www.heppnetz.de/ontologies/goodrelations/v1#valueAddedTaxIncluded|
+|vatID|The Good Relations ontology has a property to specify the VAT id of the agent.|http://www.heppnetz.de/ontologies/goodrelations/v1.html#vatID|
+|taxID|The Good Relations ontology has a class to specify the Tax / Fiscal ID of the gr:BusinessEntity|http://www.heppnetz.de/ontologies/goodrelations/v1#taxID|
+
+### Jurisdiction:
+|Information requirement|Definition|URI|
+|---|---|---|
+|Jurisdiction|Dublin Core has a class to specify the extent or range of judicial, law enforcement, or other authority.|http://dublincore.org/documents/dcmi-terms/#terms-Jurisdiction |
 
   
 ### Submit an issue:  
-To propose a definition for one of the class, to propose a new class or to create any issue related to classes, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/CM%20-%20Classes) and then click on "New issue". Adapt the first column of the table proposed to follow the class template below:    
-
-|Element|Description|
-|---|---|
-|Label|A short title of the class, e.g. “Contract”|
-|Definition|A clear and concise description of the characteristics and the function of the class.|  
-
-Use the second column of the template as guidance to propose a definition.
+To propose a definition for one of the class or property, or to create any issue related to classes, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/CM%20-%20Classes) and then click on "New issue". 
