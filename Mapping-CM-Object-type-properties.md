@@ -2,29 +2,30 @@
 
 |Label|URI|
 |---|---|
-|publishes|http://data.europa.eu/eproc/ontology#publishes Considering to reuse:<ul><li>http://purl.org/dc/terms/publisher</li></ul>|
-|specifies|http://data.europa.eu/eproc/ontology#specifies Considering to reuse:<ul><li>http://data.europa.eu/m8g/isDefinedInFormalFramework</li></ul>|
-|asks for|http://data.europa.eu/eproc/ontology#asksFor Considering to reuse:<ul><li>http://data.europa.eu/m8g/isDefinedInFormalFramework</li></ul>|
-|registers|http://data.europa.eu/eproc/ontology#registers Considering to reuse:<ul><li>http://purl.org/dc/terms/creator</li></ul>|
-|submits|http://data.europa.eu/eproc/ontology#submits Considering to reuse:<ul><li>http://purl.org/cerif/frapo/submits</li></ul>|
-|proposes|http://data.europa.eu/eproc/ontology#proposes Considering to reuse:<ul><li>To be defined</li></ul>|
-|replies to|http://data.europa.eu/eproc/ontology#repliesTo Considering to reuse:<ul><li>To be defined</li></ul>|
-|publishes|Considering to reuse:<ul><li>http://purl.org/dc/terms/publisher</li></ul>|  
-|is specific to|http://data.europa.eu/eproc/ontology#isSpecificTo Considering to reuse:<ul><li>To be defined</li></ul>|  
-|is bound to|http://data.europa.eu/eproc/ontology#isBoundTo Considering to reuse:<ul><li>To be defined</li></ul>|  
-|operates in|http://data.europa.eu/eproc/ontology#operatesIn Considering to reuse:<ul><li>To be defined</li></ul>|  
-|has value|http://data.europa.eu/eproc/ontology#publishes Considering to reuse:<ul><li>http://data.europa.eu/m8g/value</li></ul>|  
-|sends|http://data.europa.eu/eproc/ontology#sends Considering to reuse:<ul><li>To be defined</li></ul>|  
-|delivers|http://data.europa.eu/eproc/ontology#delivers Considering to reuse:<ul><li>To be defined</li></ul>|
-|charges for|http://data.europa.eu/eproc/ontology#chargesFor Considering to reuse:<ul><li>To be defined</li></ul>|  
-|is related to|http://data.europa.eu/eproc/ontology#isRelatedTo Considering to reuse:<ul><li>http://purl.org/dc/terms/relation</li></ul>|  
-|receives|http://data.europa.eu/eproc/ontology#publishes Considering to reuse:<ul><li>http://purl.org/dc/terms/publisher</li></ul>|  
-|executes|http://data.europa.eu/eproc/ontology#executes Considering to reuse:<ul><li>To be defined</li></ul>|  
-|corresponds|http://data.europa.eu/eproc/ontology#corresponds Considering to reuse:<ul><li>To be defined</li></ul>|  
-|receives|http://data.europa.eu/eproc/ontology#receives Considering to reuse:<ul><li>To be defined</li></ul>|  
-|issues|http://data.europa.eu/eproc/ontology#issues Considering to reuse:<ul><li>http://purl.org/dc/terms/issued</li></ul>|  
-|responds to|Considering to reuse:<ul><li>To be defined</li></ul>|  
-
+|awards|http://data.europa.eu/eproc/ontology#awards Alternative to reuse:<ul><li>http://purl.org/cerif/frapo/awards</li><li>http://schema.org/awards</li></ul>|
+|charges For|http://data.europa.eu/eproc/ontology#chargesFor|
+|has Currency|http://data.europa.eu/eproc/ontology#hasCurrency Alternative to reuse:<ul><li>http://www.omg.org/spec/EDMC-FIBO/FND/Relations/Relations/hasCurrency</li></ul>|
+|has Net Value|http://data.europa.eu/eproc/ontology#hasNetValue Alternative to reuse:<ul><li>http://data.europa.eu/m8g/value</li></ul>|
+|has VAT|http://data.europa.eu/eproc/ontology#hasVAT|
+|is Award For|http://data.europa.eu/eproc/ontology#isAwardFor Alternative to reuse:<ul><li>http://purl.org/procurement/public-contracts#agreement</li></ul>|
+|is Classified By|http://data.europa.eu/eproc/ontology#isClassifiedBy|
+|is Contract For|http://data.europa.eu/eproc/ontology#isContractFor|
+|is Contracted By|http://data.europa.eu/eproc/ontology#isContractedBy|
+|is Evidenced By|http://data.europa.eu/eproc/ontology#isEvidencedBy Alternative to reuse:<ul><li>http://www.omg.org/spec/EDMC-FIBO/FND/Agreements/Contracts/isEvidencedBy</li></ul>|
+|is Invoiced Under|http://data.europa.eu/eproc/ontology#isInvoicedUnder |
+|is Issued By|http://data.europa.eu/eproc/ontology#isIssuedBy Alternative to reuse:<ul><li>http://purl.org/dc/terms/issued</li></ul>|
+|is Issued To|http://data.europa.eu/eproc/ontology#isIssuedTo|
+|is Paid By|http://data.europa.eu/eproc/ontology#isPaidBy|
+|is Paid To|http://data.europa.eu/eproc/ontology#isPaidTo|
+|is Payment For|http://data.europa.eu/eproc/ontology#isPaymentFor Alternative to reuse:<ul><li>http://www.omg.org/spec/EDMC-FIBO/FND/ProductsAndServices/PaymentsAndSchedules/fulfillsObligation</li></ul>|
+|is Published By|http://data.europa.eu/eproc/ontology#isPublishedBy |
+|is Specified By|http://data.europa.eu/eproc/ontology#isSpecifiedBy |
+|is Submitted By|http://data.europa.eu/eproc/ontology#isSubmittedBy Alternative to reuse:<ul><li>http://purl.org/cerif/frapo/isSubmittedBy</li><li>http://purl.org/procurement/public-contracts#tender</li></ul>|
+|offers|http://data.europa.eu/eproc/ontology#offers|
+|operates In|http://data.europa.eu/eproc/ontology#operatesIn Alternative to reuse:<ul><li>http://schema.org/location</li><li>http://purl.org/procurement/public-contracts#location</li></ul>|
+|procures|http://data.europa.eu/eproc/ontology#procures Alternative to reuse:<ul><li>http://purl.org/procurement/public-contracts#item</li></ul>|
+|requires|http://data.europa.eu/eproc/ontology#requires|
+|responds To|http://data.europa.eu/eproc/ontology#respondsTo|
 
 ### Submit an issue:  
 To propose a new mapping for an object type property or to create any issue related to object type properties, please [**click here**](https://github.com/eprocurementontology/eprocurementontology/labels/Mapping%20CM%20-%20Object%20type%20properties) and then click on "New issue". 
