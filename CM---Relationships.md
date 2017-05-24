@@ -1,30 +1,123 @@
 ### Relationships in the conceptual data model for the three use cases selected:  
 
-|Label|Definition|Domain|Range|Cardinality|
-|---|---|---|---|---|
-|publishes|This property links a contracting authority to a call for tender that it makes available.|Contracting Authority|Call For Tender|0...n|
-|specifies|This property links a call for tender with different procurement criteria or links a contract with product(s) or service(s) or work(s).|Contract|Product or Service or Work|1...n|
-|asks for|This property links a call for tender with one or more product(s), service(s), or work(s) which should be answered by the tender submitted.|Call For Tender|Product Or Service Or Work|1...1|
-|registers|An economic operator registers a profile.|Economic Operator|Profile|1...n|
-|submits|An economic operator submits a tender|Economic operator|Tender|0...n|  
-|proposes|A tender specifies how the economic operator is planning to answer to the product(s), service(s) or work(s) written in the call for tender and in respect of the procurement criteria.|Tender|Product Or Service Or Work|1...n|  
-|replies to|A tender replies to a call for tender.|Tender|Call For Tender|1...n|  
-|publishes|A contracting authority publishes a contract award notice.|Contracting Authority|Contract Award Notice|0...n|  
-|is specific to|A contract award notice is specific to a call for tender.|Contract Award Notice|Call For Tender|1...1|  
-|is bound to|A contracting authority and/or an economic operator is/are bound to zero or more contracts during the duration of the contract.|Contracting Authority; Economic Operator|Contract|0...n|  
-|operates in|An economic operator operates in one or more countries.|Economic Operator|Country|1...n|  
-|has value|A contract or a payment has a determined value.|Payment; Contract|Value|1...1|  
-|sends|An economic operator sends invoice(s).|Economic operator|Invoice|0...n|  
-|delivers|An economic operator delivers product(s) or service(s) or work(s).|Economic Operator|Product Or Service Or Work|0...n|
-|charges for|An invoice charges for product(s) or service(s).|Invoice|Product Or Service Or Work|1...n|  
-|is related to|An invoice is related to a contract.|Invoice|Contract|1...1|  
-|receives|A contracting authority receives one or more invoice(s).|Contracting Authority|Invoice|0...n|  
-|executes|A contracting authority executes one or more payment(s).|Contracting Authority|Payment|0...n|  
-|corresponds|A payment corresponds to an invoice.|Payment|Invoice|1...1|  
-|receives|An economic operator receives payment(s).|Economic Operator|Payment|0...n|  
-|issues|A contracting authority issues evidence(s).|Contracting Authority|Evidence|0...n|  
-|responds to|A payment responds to an invoice|Tender|Call for Tender|1...n|  
+#### Buyer  
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+#### Call For Tender  
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|is Published By|An Agent that is responsible for making a Document available.|Agent (Procuring Entity)|1...1|
+|procures|A Product Or Service Or Work of which the supply, provision or execution is requested.|Product Or Service Or Work|1...n|
+|requires|A required characteristic.|Procurement Criterion|1...n|
 
+#### Classification  
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Contract 
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|is Contract For|A Contract Award Notice that has been awarded|Contract Award Notice|1...1|
+|is Contracted By|An Agent that issues and signs a Contract.|Agent (Buyer)|1...1|
+|is Contracted To|An Agent that receives and countersigns a Contract|Agent (Economic Operator)|1...1|
+|has Net Value|An amount of money, exclusive of VAT.|Monetary Value|1...1|
+|procures|A Product Or Service Or Work of which the supply, provision or execution is requested.|Product Or Service Or Work|1...n|
+
+#### Contract Award Notice
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|is Award For|A Call for Tender for which a selection has been made.|Document (Call For Tender)|1...1|
+|is Published By|An Agent that is responsible for making a Document available.|Agent (Procuring Entity)|1...1|
+
+#### Contracting Authority  
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Country  
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Currency  
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Economic Operator
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|operates In|A Location in which an Agent is active.|Location (Country)|1...n|
+
+#### Evidence 
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Invoice
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|is Invoiced Under|A Contract under which an Invoice is issued.|Document (Contract)|1...1|
+|is Issued By|An Agent that sends an Invoice.|Agent (Economic Operator)|1...1|
+|is Issued To|An Agent that receives an Invoice.|Agent (Buyer)|1...1|
+|has Net Value|An amount of money, exclusive of VAT.|Monetary Value|1...1|
+|has VAT|An amount of money that is the Value Added Tax.|Monetary Value|0...1|
+|charges For|A Product Or Service Or Work for which an Invoice is issued|Product Or Service Or Work|1...n|
+
+#### Monetary Value
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|has Currency| kind of money. Use of values from the MDR Currency NAL is mandatory.|Concept (Currency)|1...1|
+
+#### Other Contracting Entity
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Payment
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|is Evidenced By|An Evidence that proves a transaction.|Evidence|1...n|
+|is Paid By|An Agent that makes a Payment.|Agent (Buyer)|1...1|
+|is Paid To|An Agent that receives a Payment.|Agent (Economic Operator)|1...1|
+|is Payment For|An Invoice against which a Payment is made.|Document (Invoice)|1...1|
+|has Net Value|An amount of money, exclusive of VAT.|Monetary Value|1...1|
+|has VAT|An amount of money that is the Value Added Tax.|Monetary Value|0...1|
+
+#### Procurement Criterion
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Procuring Entity
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Product Or Service Or Work
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|is Classified By|A term in a classification scheme.|Concept (Classification)|1...n|
+|is Specified By|A Document that describes the characteristics of something.|Document (Specification)|1...1|
+
+#### Public Undertaking
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Specification
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+||To be defined|||
+
+#### Tender
+|Label|Definition|Range/Data type|Cardinality|
+|---|---|---|---|
+|is Submitted By|An Agent that is responsible for sending a Document|Agent (Economic Operator)|1...1|
+|offers|A Product Or Service Or Work that is proposed.|Product Or Service Or Work|1...n|
+|responds To|A Call For Tender in response to which a Tender is submitted|Document (Call For Tender)|1...1|
 
 ### Submit an issue:  
 To propose a new relationship or to create any issue related to relationships, please [**click here**](https://github.com/eprocurementontology/eprocurementontology/labels/CM%20-%20Relationships) and then click on "New issue". In the first case, **adapt** the first column of the table proposed to follow the property template below:    
