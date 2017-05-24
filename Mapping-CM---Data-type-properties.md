@@ -2,10 +2,8 @@
 
 |Label|Data type|URI|
 |---|---|---|
-|hasVAT|xsd:decimal|http://data.europa.eu/eproc/ontology#hasVAT Considering to reuse:<ul><li>To be defined</li></ul>|
-|hasAmount|xsd:decimal|http://data.europa.eu/eproc/ontology#hasAmount Considering to reuse:<ul><li>To be defined</li></ul>|
-|hasCurrency|To be defined|http://data.europa.eu/eproc/ontology#hasCurrency Considering to reuse:<ul><li>To be defined</li></ul>|
-|hasName|To be defined|Considering to reuse:<ul><li>To be defined</li></ul>|  
+|has Amount|xsd:decimal|http://www.omg.org/spec/EDMC-FIBO/FND/Accounting/CurrencyAmount/hasAmount|
+|has Name|string|http://xmlns.com/foaf/spec/20140114.html#term_name|  
   
 ### Submit an issue:  
 To propose a new mapping of the data type property or to create any issue related to data type properties, please [click here](https://github.com/eprocurementontology/eprocurementontology/labels/Mapping%20CM%20-%20Data%20type%20properties) and then click on "New issue".     
