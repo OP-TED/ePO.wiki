@@ -12,4 +12,4 @@ The D02.02 Project Charter proposal can be read by [clicking here](https://joinu
 
 The landscaping report on policy support for e-Procurement is available [here](https://joinup.ec.europa.eu/asset/eprocurementontology/document/report-policy-support-e-procurement).
 
-The OWL file created from the current data model is available from the [main page] (https://github.com/eprocurementontology/eprocurementontology) of this GitHub repository or [here](https://github.com/eprocurementontology/eprocurementontology/blob/master/eproc_v0.3.owl).
+The OWL file created from the current data model is available from the [main page](https://github.com/eprocurementontology/eprocurementontology) of this GitHub repository or [here](https://github.com/eprocurementontology/eprocurementontology/blob/master/eproc_v0.3.owl).
