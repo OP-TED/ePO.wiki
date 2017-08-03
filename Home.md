@@ -7,9 +7,9 @@ In the framework of this project, we will identify and give examples of each ste
 In parallel to this process, a working group composed of stakeholders from multiple interested groups will be set up. This working group will decide by consensus on how the ontology should be developed at all stages and may decide to adapt the first draft of the specification proposed and described during the first meeting.
 This project will provide the working group with the process, methodology and technology to be followed for developing the final version of the e-procurement ontology. 
 
-The D02.01 Specification of the process and methodology can be downloaded from [here](https://joinup.ec.europa.eu/node/159883).
-The D02.02 Project Charter proposal can be read by [clicking here](https://joinup.ec.europa.eu/node/159884).
+The D02.01 Specification of the process and methodology can be downloaded from [here](https://joinup.ec.europa.eu/asset/eprocurementontology/document/d0201-specification-process-and-methodology-develop-eprocurement).
+The D02.02 Project Charter proposal can be read by [clicking here](https://joinup.ec.europa.eu/asset/eprocurementontology/document/d0202-project-charter-proposal-v100).
 
 The landscaping report on policy support for e-Procurement is available [here](https://joinup.ec.europa.eu/asset/eprocurementontology/document/report-policy-support-e-procurement).
 
-The OWL file created from the current data model is available from the [main page](https://github.com/eprocurementontology/eprocurementontology) of this GitHub repository or [here](https://github.com/eprocurementontology/eprocurementontology/blob/master/eproc_v0.3.owl).
+The OWL file created from the current data model is available from the [main page](https://github.com/eprocurementontology/eprocurementontology) of this GitHub repository or [here](https://github.com/eprocurementontology/eprocurementontology/blob/master/eproc_v0.6.owl).
