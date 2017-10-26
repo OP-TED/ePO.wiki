@@ -17,7 +17,7 @@
 ## Version 02 ## 
 |BT.ID |Business Term |BT.Definition |Source |Related concept |Related issues  |Related UC |
 |---|---|---|---|---|---|---|
-|BT-04|EPPI|European Public Procurement Procedure Identifier, that is, an identifier that is specific to a procurement procedure that can be reused throughout the procurement chain.|Ontology proposal|EPPI|UC2 |---|
+|BT-04|EPPI|European Public Procurement Procedure Identifier, that is, an identifier that is specific to a procurement procedure that can be reused throughout the procurement chain.|Ontology proposal|EPPI|---|UC2 |
 |BT-300|Additional Information|Any other relevant information not specified elsewhere.|Ontology proposal|Additional Information|---|---|
 |BT-93|e-Payment|Electronic means are used for paying the winner of the contract in the post-award process.|Ontology proposal|Electronic Payment|---|---|
 |BT-37|Estimated Magnitude|The expected value which can be stated as a monetary value or a measure.|Ontology proposal|Estimated Magnitude|---|---|
