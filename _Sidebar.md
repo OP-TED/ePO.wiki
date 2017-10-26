@@ -16,6 +16,10 @@
 
 * [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements)  
 
+**Glossary**  
+
+* [eProcurement Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
+
 **Conceptual Model**  
 
 * [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Visualisation)
