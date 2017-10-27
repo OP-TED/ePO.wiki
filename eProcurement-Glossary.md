@@ -27,3 +27,8 @@
 |BT-171|Winner Rank|The position of the tenderer to which the contract has been awarded, that is, whether the tenderer ended up first, second, third, etc. |Ontology proposal |Winner Rank|---|---|
 |BT-202|Description Modification|The specification of the adjustment of the contract during its term.|Ontology proposal|Modification|---|---|
 |BT-53|Options |The possibility to make adjustment of the contract during its term (price revision clauses, changes in the duration of the contract, additional works, services or supplies, etc.), which must be specified and described by the buyer|Ontology proposal|Options|---|---|
+
+## Version 03 ## 
+|BT.ID |Business Term |BT.Definition |full description|
+|---|---|---|---|
+|BT-04|EPPI|European Public Procurement Procedure Identifier, that is, an identifier that is specific to a procurement procedure that can be reused throughout the procurement chain.| [BT-04](./BT-04)|
