@@ -36,3 +36,4 @@
 ## Version 04 ##
 |Concept |Definition |
 |---|---|
+|[Abnormally low tenders](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#rangeid=1818605222)|There are one or several bids with unexpected cheap prices|
