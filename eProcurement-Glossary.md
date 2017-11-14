@@ -49,7 +49,7 @@ Awarded Contract|
 Awarded To Group|
 Awarded To SME|
 Bargain Purchase Value|
-Buyer|
+[Buyer](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A50:X67)|
 Buyer Profile|
 Buyer Role|
 Calculation Method Value|
