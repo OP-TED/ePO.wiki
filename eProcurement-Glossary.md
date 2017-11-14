@@ -36,7 +36,7 @@
 ## Version 04 ##
 |Concept |
 |---|
-|Abnormally low tenders|
+|[Abnormally low tenders](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A2:X6)|
 Accelerated Procedure|
 Accelerated Procedure Justification|
 Acces Tool|
