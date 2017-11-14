@@ -32,3 +32,7 @@
 |BT.ID |Business Term |BT.Definition |full description|
 |---|---|---|---|
 |BT-04|EPPI|European Public Procurement Procedure Identifier, that is, an identifier that is specific to a procurement procedure that can be reused throughout the procurement chain.| [BT-04](./BT-04)|
+
+## Version 04 ##
+|Concept |Definition |
+|---|---|
