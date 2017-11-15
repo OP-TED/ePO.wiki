@@ -89,8 +89,8 @@
 * [Extension Duree Justification](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A280:W281)
 
 # F 
-* [FaxNumber]()
-* [Follow Up Contract]()
+* [FaxNumber](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A282:W283)
+* [Follow Up Contract](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A284:W285)
 * [Framework Agreement Type Code]()
 * [Framework Duration]()
 * [Framework Max Value All Lots]()
