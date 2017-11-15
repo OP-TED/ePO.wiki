@@ -2,10 +2,9 @@
 
 ## Concepts ## 
 
-[A](#A) B C D E F G H I J K L M N O P Q R [S](#S) T U V W X Y Z
+[A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
-## A ##
-
+# A
 * Abnormally low tenders
 * Accelerated Procedure
 * Accelerated Procedure Justification
@@ -19,12 +18,12 @@
 * Awarded To Group
 * Awarded To SME
 
-## B ##
+# B 
 * Bargain Purchase Value
 * Buyer
 * Buyer Role
 
-## C ##
+# C
 * Calculation Method Value
 * Call For Tenders
 * Candidate
@@ -48,8 +47,7 @@
 * Criterion
 * Criterion Weight
 
-## D ##
-
+# D
 * Deadline And Description Review
 * Decision Binding Contracting
 * Dispatch Date 
@@ -57,8 +55,7 @@
 * Duration Or Date Start Date End
 * Dynamic Purchasing System (DPS)
 
-## E ##
-
+# E
 * e-Auction
 * e-Auction Description
 * e-Auction Indicator
@@ -90,8 +87,7 @@
 * Expected Number Of Participants
 * Extension Duree Justification
 
-## F ##
-
+# F 
 * FaxNumber
 * Follow Up Contract
 * Framework Agreement Type Code
@@ -101,25 +97,21 @@
 * Free Acces
 * Further Party
 
-## G ##
-
+# G
 * GPA Usage
 * Guarantee Required
 
-## I ##
-
+# I
 * Internal Reference Number
 * Internet Address
 * Invitations Dispatch Date
 
-## J ##
-
+# J
 * Jury Member Name
 * Justification
 * Justification Code
 
-## L ##
-
+# L
 * Language
 * Latest Security Clearance Date
 * Legal Basis
@@ -130,8 +122,7 @@
 * Lot
 * Lot Identifier Reference
 
-## M ##
-
+# M
 * Main Activity
 * Main Features Award
 * Main Financial Conditions
@@ -145,8 +136,7 @@
 * Minimum Number Of Candidats
 * Modification
 
-## N ##
-
+# N
 * Name
 * National Law URI
 * No Award Reason
@@ -160,8 +150,7 @@
 * Number Year Month
 * NUTS Code
 
-## O ##
-
+# O
 * Open Conditions Date
 * Open Conditions Description
 * Open Conditions Place
@@ -169,78 +158,72 @@
 * Organisation Identifier
 * Outsourced Procedure Indicator
 
-## P ##
-
+# P
 * Participant Pay
-Participants Name|
-Participation Deadline|
-Performance Conditions|
-Performance Staff Qualification|
-Personal Situation Exclusion Criterion|
-Phone|
-Postal Code|
-Preliminary Market Consultation|
-Prize Awarded|
-Prize Value|
-Procedure Type|
-Process|
-Procurement Description|
-Procurement Document URL|
-Procurement Law|
-Procurement Objects|
-Profession|
-Publication Date| 
+* Participants Name
+* Participation Deadline
+* Performance Conditions
+* Performance Staff Qualification
+* Personal Situation Exclusion Criterion
+* Phone
+* Postal Code
+* Preliminary Market Consultation
+* Prize Awarded
+* Prize Value
+* Procedure Type
+* Process
+* Procurement Description
+* Procurement Document URL
+* Procurement Law
+* Procurement Objects
+* Profession
+* Publication Date
 
-## Q ##
+# Q
+* Quantity And Unit
 
-Quantity And Unit|
+# R
+* Reason For Non-Electronic Submission
+* Receiver Party
+* Recurrent Estimated Timing
+* Recurrent Indicator
+* Reduction Recourse Indicator
+* Reference Publication
+* Renewal
+* Request Information Deadline
+* Reserved Contract
+* Result
+* Revenue Value
+* Review Information Party
+* Rules Criteria
 
-## R ##
+# S
+* Social Specific Services Indicator
+* Strategic Procurement
+* Street Address
+* Street Number
+* Subcontract
+* Subcontracting Code
+* Subcontracting Part
+* Suitability
+* Supplier
 
-Reason For Non-Electronic Submission|
-Receiver Party|
-Recurrent Estimated Timing|
-Recurrent Indicator|
-Reduction Recourse Indicator|
-Reference Publication|
-Renewal|
-Request Information Deadline|
-Reserved Contract|
-Result|
-Revenue Value|
-Review Information Party|
-Rules Criteria|
+# T
+* Tax Party
+* Tax Party Address URL General
+* Technical And Professional Ability
+* TechnicalEvaluationCriterion
+* Tender Submission
+* Tender Validity Deadline
+* Tender Variants Awarded
+* Tenderer
+* Title
+* Total Value
+* Type Of Buyer
+* Type Of Contract
 
-## S ##
-
-Social Specific Services Indicator|
-Strategic Procurement|
-Street Address|
-Street Number|
-Subcontract|
-Subcontracting Code|
-Subcontracting Part|
-Suitability|
-Supplier|
-
-## T ##
-
-Tax Party|
-Tax Party Address URL General|
-Technical And Professional Ability|
-TechnicalEvaluationCriterion|
-Tender Submission|
-Tender Validity Deadline|
-Tender Variants Awarded|
-Tenderer|
-Title|
-Total Value|
-Type Of Buyer|
-* Type Of Contract|
-
-## U ##
-
+# U
 * Usage ESPD Code
 
-## V ##
+# V
 * Variants Indicator
