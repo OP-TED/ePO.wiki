@@ -91,7 +91,7 @@
 # F 
 * [FaxNumber](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A282:W283)
 * [Follow Up Contract](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A284:W285)
-* [Framework Agreement Type Code]()
+* [Framework Agreement Type Code](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A286:W292)
 * [Framework Duration]()
 * [Framework Max Value All Lots]()
 * [Framework Max Value Group Lots]()
