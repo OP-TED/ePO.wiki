@@ -153,7 +153,7 @@ _Please review the proposed definitions, as well as the link of each concept wit
 * [Number Year Month](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A441:W441)
 * [NUTS Code](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A442:W447)
 
-# O
+# O[↑](#concepts)
 * [Open Conditions Date](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A448:W449)
 * [Open Conditions Description](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A450:W451)
 * [Open Conditions Place](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A452:W453)
@@ -162,6 +162,7 @@ _Please review the proposed definitions, as well as the link of each concept wit
 * [Outsourced Procedure Indicator](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A467:W468)
 
 # P
+[↑](#concepts)
 * [Participant Pay](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A469:W472)
 * [Participants Name](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A473:W475)
 * [Participation Deadline](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A476:W478)
@@ -183,9 +184,11 @@ _Please review the proposed definitions, as well as the link of each concept wit
 * [Publication Date](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A522:W524)
 
 # Q
+[↑](#concepts)
 * [Quantity And Unit](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A525:W527)
 
 # R
+[↑](#concepts)
 * [Reason For Non-Electronic Submission](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A528:W532)
 * [Receiver Party](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A533:W533)
 * [Recurrent Estimated Timing](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A534:W535)
@@ -201,6 +204,7 @@ _Please review the proposed definitions, as well as the link of each concept wit
 * [Rules Criteria](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A570:W570)
 
 # S
+[↑](#concepts)
 * [Social Specific Services Indicator](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A571:W574)
 * [Strategic Procurement](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A575:W577)
 * [Street Address](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A578:W579)
@@ -212,6 +216,7 @@ _Please review the proposed definitions, as well as the link of each concept wit
 * [Supplier](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A604:W604)
 
 # T
+[↑](#concepts)
 * [Tax Party](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A605:W606)
 * [Tax Party Address URL General](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A607:W610)
 * [Technical And Professional Ability](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A611:W615)
@@ -226,9 +231,11 @@ _Please review the proposed definitions, as well as the link of each concept wit
 * [Type Of Contract](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A643:W645)
 
 # U
+[↑](#concepts)
 * [Usage ESPD Code](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A646:W649)
 
 # V
+[↑](#concepts)
 * [Variants Indicator](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A650:W655)
 
 # W    
