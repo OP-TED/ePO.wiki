@@ -231,6 +231,7 @@ _Please review the proposed definitions, as well as the link of each concept wit
 # V
 * [Variants Indicator](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A650:W655)
 
-# W 
+# W    
+[↑](#concepts)
 * [Winner](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A656:W656)
 * [Winner Rank](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A657:W659)
