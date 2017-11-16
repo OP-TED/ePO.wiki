@@ -2,7 +2,7 @@
 
 The following list of eProcurement concepts have been detected through an analysis of the new procurement forms ([eForms](http://ec.europa.eu/DocsRoom/documents/20224/attachments/1/translations/en/renditions/native )) to be used soon by all tenderers in the EU. eForms are one of the actions in the Single Market Strategy, where the European Commission has 6 committed to "facilitate the collection, consolidation, management and analysis of procurement data, supporting Member States’ efforts towards better governance in public procurement. 
 
-**_Please review the proposed definitions, as well as the link of each concept with the proposed Use Cases and eProcurement phases._**
+_Please review the proposed definitions, as well as the link of each concept with the proposed Use Cases and eProcurement phases._
 
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) H [I](#i) [J](#j) K [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) X Y Z
 
@@ -231,6 +231,6 @@ The following list of eProcurement concepts have been detected through an analys
 # V
 * [Variants Indicator](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A650:W655)
 
-# W
+# W [↑](#concepts)
 * [Winner](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A656:W656)
 * [Winner Rank](https://docs.google.com/spreadsheets/d/1zw9aR8GDIDUiTDtSznMxDlZQEAGb8uNzib9KBZLf5yE/edit#gid=0&range=A657:W659)
