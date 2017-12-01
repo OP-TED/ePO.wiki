@@ -4,6 +4,8 @@ The following list of eProcurement concepts have been detected through an analys
 
 _Please review the proposed definitions, as well as the link of each concept with the proposed Use Cases and eProcurement phases._
 
+In the following document you will find instructions of how to perform the collaborative edition of the glossary.
+
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) H [I](#i) [J](#j) K [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) X Y Z
 
 # A[↑](#concepts)
