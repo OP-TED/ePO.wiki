@@ -2,8 +2,6 @@
 
 * [EU eProcurement glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
 * [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
-* [Add a new glossary entry](https://github.com/eprocurementontology/eprocurementontology/labels/glossary)
-* Writing definitions
 
 ***
 
@@ -30,12 +28,6 @@
 * [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
 
 * [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes) 
-
-**OWL** 
-
-* [OWL-TTL](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/05_Implementation/ttl/ePOv2.0.0.ttl)
-
-* SPARQL End-point
 
 **Technical decisions**
 
