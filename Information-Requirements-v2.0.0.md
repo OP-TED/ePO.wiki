@@ -14,13 +14,13 @@ The outcome of the task "Information Requirements Elicitation" are namely two ar
 
 1. The _**Information Requirements (IR v2.0.0)**_ already identified in [Information Requirements v1.00](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v1.00) and extended with new requirements: a natural-language (high-level) expression of information requirements identified namely through the analysis of the Use Case 1; and
 
-2. The _**Data Element Dictionary (DED v2.0.0)**_: a [spread-sheet](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_DataEntryDictionary.xlsx) where the Use Case information requirements are broken down into more detailed information requirements, axioms, business rules and annotations resulting from the analysis.
+2. The _**Data Element Dictionary (DED v2.0.0)**_: a [spread-sheet](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/ePO_GlossaryAndDED.ods) where the Use Case information requirements are broken down into more detailed information requirements, axioms, business rules and annotations resulting from the analysis.
 
 ## The Data Element Dictionary (DED v2.0.0)
 
 Information Analysts need to, based on each information requirement, make decisions like determining whether an element is an entity representing a _class_ of objects, an _attribute_ of the class of a basic data type e.g. a code, an identifier, a date, a time, a text, etc.), or a more complex _data object_ associated to the class (e.g. another class).
 
-One way of listing this information is using a _**Data Element Dictionary**_, a table (e.g. a [spread-sheet](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_DataEntryDictionary.xlsx)) with the following columns and rows:
+One way of listing this information is using a _**Data Element Dictionary**_, a table (e.g. a [spread-sheet](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/ePO_GlossaryAndDED.ods)) with the following columns and rows:
 
 ![ePO DED](https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/ePO_DED.png)
 
