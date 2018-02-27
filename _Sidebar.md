@@ -1,24 +1,75 @@
-[**Home**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+## **Glossary**  
 
-[**Use Cases**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-Cases)
+* [EU eProcurement Glossary](https://eprocurementontology.github.io/Glossary.html)
+* [Glossary Management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
+* Writing Definitions
 
-* [Use case 1: Data journalism](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1:-Data-journalism)
+***
 
-* [Use Case 2: Automated matchmaking of procured services and products with businesses](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-Case-2:-Automated-matchmaking-of-procured-services-and-products-with-businesses)
+## [**ePO v2.0.0**](https://github.com/eprocurementontology/eprocurementontology/wiki)
 
-* [Use case 3: Verifying VAT payments on intracommunity service provision](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-3:-Verifying-VAT-payments-on-intracommunity-service-provision)
+### Specification
+
+* **Online documentation** (in progress...)
+
+* **PDF version**
+
+* [**Use case 1: Transparency and Monitoring**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Transparency-and-Monitoring)
+
+### **Development**
+
+**Information Requirements**
+
+* [Information Requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v2.0.0)
+
+* [Information requirement and DED management](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements) 
+
+**Conceptual Model**
+
+* [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
+
+* [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes) 
+
+**OWL** 
+
+* [OWL-TTL](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/05_Implementation/ttl/ePOv2.0.0.ttl)
+
+* SPARQL End-point
+
+**Technical decisions**
+
+* [Design](https://github.com/eprocurementontology/eprocurementontology/wiki/Decisions)
+
+### **Project management**
+
+* [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
+
+* Governance and Roles 
+
+* [Methodology](https://github.com/eprocurementontology/eprocurementontology/wiki/Methodology)
+
+* [Tools](https://github.com/eprocurementontology/eprocurementontology/wiki/Tools)
+
+* [Results](https://github.com/eprocurementontology/eprocurementontology/wiki/Results)
+***
+
+## [**ePO - v1.00**](https://github.com/eprocurementontology/eprocurementontology/wiki/Welcome-to-the-ePO-v1.00-Wiki!)
+
+**Use Cases**
+
+* [Use case 1: Data journalism](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Data-journalism)
+
+* [Use case 2: Automated matchmaking of procured services and products with businesses](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-2.-Automated-matchmaking-of-procured-services-and-products-with-businesses)
+
+* [Use case 3: Verifying VAT payments on intracommunity service provision](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-3.-Verifying-VAT-payments-on-intracommunity-service-provision)
 
 * [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 
 **Information Requirements**
 
-* [Information Requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements)
+* [Information Requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v1.00)
 
 * [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements)  
-
-**Glossary**  
-
-* [eProcurement Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
 
 **Conceptual Model**  
 

@@ -1,0 +1,37 @@
+The figure below provides an general view of the Classes and relations of the ePO v2.0.0 Ontology. Keep in mind that for this version the focus was put on e-Notification and e-Access.   
+
+The conceptual data model is available both as an link:https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml[XMI format - version 2.1] and link:https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap[Enterprise Architect] project file.
+
+== Overview
+
+.ePO Conceptual Data Model, overview
+image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/ConceptualModel_Overview.png[ePO Conceptual Data Model, overview, align="center"]
+
+This other view adds the attributes of each class, including cardinalities and the _abstract_ data types. At OWL design time these _abstract_ data types are implemented through the reuse of standard types (see the ePO specification "OWL Design" chapter for details on this).     
+
+== Overview and class attributes
+
+.ePO Conceptual Data Model, overview
+image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/ConceptualModel_Overview_Detailed.png[ePO Detailed Conceptual Data Model, overview, align="center"]
+
+The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies.
+
+== Classes
+
+=== Procuring Entity
+
+.ePO Conceptual Data Model, overview
+image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/CM_ProcuringEntity.png[Procuring Entity, overview, align="center"]
+
+=== Economic Operator
+.Economic Operator
+image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/CM_EconomicOperator.png[Economic Operator, overview, align="center"]
+
+=== Lot
+.Lot
+image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/CM_Lots.png[Lot, align="center"]
+
+=== Criterion
+.Criterion
+image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/CM_Criterion.png[Criterion, align="center"]
+
