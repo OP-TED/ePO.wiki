@@ -1,8 +1,9 @@
 ## **Glossary**  
 
-* [EU eProcurement Glossary](https://eprocurementontology.github.io/Glossary.html)
-* [Glossary Management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
-* Writing Definitions
+* [EU eProcurement glossary](https://eprocurementontology.github.io/Glossary.html)
+* [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
+* Writing definitions
+* [Add a new glossary entry](https://github.com/eprocurementontology/eprocurementontology/labels/glossary)
 
 ***
 
@@ -14,17 +15,17 @@
 
 * **PDF version**
 
-* [**Use case 1: Transparency and Monitoring**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Transparency-and-Monitoring)
+* [**Use case 1: Transparency and monitoring**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Transparency-and-Monitoring)
 
 ### **Development**
 
-**Information Requirements**
+**Information requirements**
 
-* [Information Requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v2.0.0)
+* [Information requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v2.0.0)
 
 * [Information requirement and DED management](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements) 
 
-**Conceptual Model**
+**Conceptual model**
 
 * [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
 
@@ -44,7 +45,7 @@
 
 * [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
 
-* Governance and Roles 
+* Governance and roles 
 
 * [Methodology](https://github.com/eprocurementontology/eprocurementontology/wiki/Methodology)
 
@@ -65,13 +66,13 @@
 
 * [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 
-**Information Requirements**
+**Information requirements**
 
-* [Information Requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v1.00)
+* [Information requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v1.00)
 
 * [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements)  
 
-**Conceptual Model**  
+**Conceptual model**  
 
 * [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---Visualisation)
 

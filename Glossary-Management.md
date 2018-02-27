@@ -26,9 +26,10 @@ _Example_:
 
 ![Glossary Issue](https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/GlossaryIssueMaintenance.png)
 
-## How to require a new concept
+## How to add a new glossary entry
 
-1. Go the GitHub "Issues" space (tab "Issues") and create a new Issue;
+1. Option 1: In the Wiki menu on the right side click on the link [Add a new glossary entry](https://github.com/eprocurementontology/eprocurementontology/labels/glossary).
+   Option 2: Go the GitHub [Issues](https://github.com/eprocurementontology/eprocurementontology/issues) space and create a new Issue;
 2. In the title of the new Issue introduce **GLOSSARY-**; 
 3. Introduce a text representing the concept; e.g. **Economic Operator**; 
 4. Add the text **: New concept**; 
