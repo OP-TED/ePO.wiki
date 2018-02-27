@@ -10,7 +10,7 @@ If you are not yet a member of the Working Group, you must first register as suc
 
 ## How to improve a concept
 
-1. Open the [Glossary](https://eprocurementontology.github.io/Glossary.html) in a new window;
+1. Open the [Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary) in a new window;
 2. Search for the concept you want to improve in the Glossary; e.g. "Abnormally low tenders"
 3. Copy the text of the entry ("Abnormally low tenders"). Now you have it in the clipboard;
 4. Go the GitHub [Issues](https://github.com/eprocurementontology/eprocurementontology/issues) and create a new Issue;
@@ -28,7 +28,7 @@ _Example_:
 
 ## How to add a new glossary entry
 
-1. Option-1: In the Wiki menu on the right side click on the link [Add a new glossary entry](https://github.com/eprocurementontology/eprocurementontology/labels/glossary). Option-2: Go the GitHub [Issues](https://github.com/eprocurementontology/eprocurementontology/issues) space and create a new Issue;
+1. Go the GitHub [Issues](https://github.com/eprocurementontology/eprocurementontology/issues) space and create a new Issue;
 2. In the title of the new Issue introduce **GLOSSARY-**; 
 3. Introduce a text representing the concept; e.g. **Economic Operator**; 
 4. Add the text **: New concept**; 
