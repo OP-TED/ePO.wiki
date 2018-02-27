@@ -1,6 +1,6 @@
 ## **Glossary**  
 
-* [EU eProcurement glossary](https://eprocurementontology.github.io/Glossary.html)
+* [EU eProcurement glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
 * [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
 * [Add a new glossary entry](https://github.com/eprocurementontology/eprocurementontology/labels/glossary)
 * Writing definitions
