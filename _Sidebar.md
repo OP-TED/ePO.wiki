@@ -23,7 +23,7 @@
 
 * [Information requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v2.0.0)
 
-* [Information requirement and DED management](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements) 
+* [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements) 
 
 **Conceptual model**
 
