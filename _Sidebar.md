@@ -29,16 +29,15 @@
 
 * [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes) 
 
+**[Working Group Reports](https://github.com/eprocurementontology/eprocurementontology/wiki/WGMReports)
+
 **Technical decisions**
 
 * [Design](https://github.com/eprocurementontology/eprocurementontology/wiki/Decisions)
 
-
 ### **Project management**
 
 * [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
-
-* [Working Group Reports]()
 
 * Governance and roles 
 
