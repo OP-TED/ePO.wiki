@@ -33,14 +33,12 @@
 
 * [Design](https://github.com/eprocurementontology/eprocurementontology/wiki/Decisions)
 
-### **Working Group Meetings**
-
-* [20180223 - 4th WGM Report](https://eprocurementontology.github.io/WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
-
 
 ### **Project management**
 
 * [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
+
+* [Working Group Reports]()
 
 * Governance and roles 
 
