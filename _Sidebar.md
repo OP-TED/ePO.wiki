@@ -21,7 +21,7 @@
 
 * [Competency questions](https://github.com/eprocurementontology/eprocurementontology/wiki/Competency-Questions)
 
-* [Add a new competency question](https://github.com/eprocurementontology/eprocurementontology/wiki/)
+* [Add a new competency question](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-competency-question)
 
 * [Information requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v2.0.0)
 
