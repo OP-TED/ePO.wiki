@@ -25,7 +25,7 @@ The list below are examples of such possible competency questions drafted taking
   
 *Method for submission*:
 
-Create a new Issue or add a comment on an existing one. After discussion these competency questions. 
+Create a new issue or add a comment on an existing one. After discussion these competency questions will be implemented as SPARQL queries.
 
 
 

@@ -19,7 +19,7 @@
 
 **Information requirements**
 
-* [Competency questions]()
+* [Competency questions](https://github.com/eprocurementontology/eprocurementontology/wiki/Competency-Questions)
 
 * [Add a new competency question]()
 
