@@ -1,6 +1,6 @@
 *Examples of competency questions*
 
-In order to prepare SPARQL queries and test the ontology the Working Group, as experts in both the eProcurement domain and ontology development, shall work on the drafting of simple questions. 
+In order to prepare SPARQL queries and test the ontology the Working Group jointly with the OP development team, as experts in both the eProcurement domain and ontology development, shall work on the drafting of simple questions. 
 
 Beware that the questions are aimed to check that the objectives of the Use Cases are being reached. Therefore they have to be drafted from the perspective of the Use Cases. 
 
