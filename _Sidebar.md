@@ -29,7 +29,7 @@
 
 * [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes) 
 
-[**Working Group Reports**](https://github.com/eprocurementontology/eprocurementontology/wiki/WGMReports)
+[**Working Group Meetings Reports**](https://github.com/eprocurementontology/eprocurementontology/wiki/WGMReports)
 
 **Technical decisions**
 
