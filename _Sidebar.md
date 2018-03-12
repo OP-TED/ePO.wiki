@@ -33,7 +33,13 @@
 
 * [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes) 
 
-[**Working Group Meetings Reports**](https://github.com/eprocurementontology/eprocurementontology/wiki/WGMReports)
+**Working Group Meetings Reports**
+
+* [20180223 - 4th WGM Report](https://eprocurementontology.github.io//WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
+
+* 20180328 - 5th WGM Report
+* 20180427 - 6th WGM Report
+* 20180601 - 7th WGM Report
 
 **Technical decisions**
 
