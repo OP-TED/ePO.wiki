@@ -18,6 +18,9 @@
 
 * [**Use case 1: Transparency and monitoring**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Transparency-and-Monitoring)
 
+* [Bibliographic references]()
+	* [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
+	
 ### **Development**
 
 **Information requirements**
