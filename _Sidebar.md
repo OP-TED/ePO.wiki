@@ -3,7 +3,7 @@
 * [ePO Glossary (spread-sheet)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary_and%20DED.ods)
 * [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
 * [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
-* [Add new terms and definitions](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
+* [Add new term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
 
 ***
 
