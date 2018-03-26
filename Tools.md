@@ -5,7 +5,7 @@ The following table shows the set of tools that will be used during the developm
 | Github | X | | | Analysis, Design, Implementation|
 | Enterprise Architect | X | X | X | Design |
 | Vocbench | X | X | | Implementation |
-| Protégé | | X | | Implementation |
+| ProtÃ©gÃ© | | X | | Implementation |
 | Zotero | X | | X | Analysis, Design, Implementation|
 
 
@@ -17,7 +17,7 @@ The purpose of using **GitHub** is to control the progress of the project. This 
 
 #### **Enterprise Architect** 
 
-Enterprise Architect is used to model the Conceptual Data Model. The purpose of this tool is to obtain a graphic representation of the Business Terms (BT), including their properties, and all their relations established in the DED. The following picture shows/representsâ€¦
+Enterprise Architect is used to model the Conceptual Data Model. The purpose of this tool is to obtain a graphic representation of the Business Terms (BT), including their properties, and all their relations established in the DED. The following picture shows/represents.
 
 (SCREENSHOT EA)
 
