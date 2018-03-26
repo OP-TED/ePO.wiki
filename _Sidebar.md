@@ -20,9 +20,6 @@
 
 * [**Use case 4: Analyzing eProcurement procedures**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use--ase-4.-Analyzing-eProcurement-procedures)
 
-* [Bibliographic references](https://github.com/eprocurementontology/eprocurementontology/wiki/Bibliographic-references)
-	* [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
-	
 ### **Development**
 
 **Information requirements**
@@ -63,7 +60,9 @@
 
 * [Tools](https://github.com/eprocurementontology/eprocurementontology/wiki/Tools)
 
-* [Results](https://github.com/eprocurementontology/eprocurementontology/wiki/Results)
+* [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
+	
+* Results
 ***
 
 ## [**ePO - v1.00**](https://github.com/eprocurementontology/eprocurementontology/wiki/Welcome-to-the-ePO-v1.00-Wiki!)
