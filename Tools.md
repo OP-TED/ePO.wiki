@@ -17,7 +17,7 @@ The purpose of using **GitHub** is to control the progress of the project. This 
 
 #### **Enterprise Architect** 
 
-Enterprise Architect is used to model the Conceptual Data Model. The purpose of this tool is to obtain a graphic representation of the Business Terms (BT), including their properties, and all their relations established in the DED. The following picture shows/represents.
+Enterprise Architect is used to model the Conceptual Data Model. The purpose of this tool is to obtain a graphic representation of the Business Terms (BT), including their properties, and all their relations established in the DED. The following picture represents...
 
 (SCREENSHOT EA)
 
