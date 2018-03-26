@@ -38,6 +38,17 @@
 
 * [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes) 
 
+**Proof of Concept** 
+
+* [Workflow](https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/ePO_PoC.png)
+
+* [Competency Questions Methodology](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/WayforwardCompetencyQuestions.pdf)
+
+* [Competency questions](https://github.com/eprocurementontology/eprocurementontology/wiki/Competency-Questions)
+
+* [Add a new competency question](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_competency_question.md&labels=new%20competency%20question&title=COMPETENCY+QUESTION+-)
+
+
 **Working Group Meetings Reports**
 
 * [20180223 - 4th WGM Report](https://eprocurementontology.github.io//WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
