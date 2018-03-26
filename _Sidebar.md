@@ -40,7 +40,7 @@
 
 **Proof of Concept** 
 
-* [Workflow]()
+* [Workflow](https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/ePO_PoC.png)
 
 * [Competency Questions Methodology](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/WayforwardCompetencyQuestions.pdf)
 
