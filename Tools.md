@@ -29,7 +29,7 @@ These two tools are used to implement and manage the ontology. As the analysis p
 
 #### **Zotero**
 
-In order to collect references and cite them in the ePO documentation the OP has created a Zotero Group named link:https://www.zotero.org/groups/2096233/e-procurement_ontology?[e-Procurement Ontology]. 
+In order to collect references and cite them in the ePO documentation the OP has created a Zotero Group named [e-Procurement Ontology](https://www.zotero.org/groups/2096233/e-procurement_ontology?). 
 
 Zotero is a free software that helps you collect, cite, and share research. You have to register as a Zotero user. Once registered you will able to access the e-Procurement Ontology references.
 
@@ -37,7 +37,7 @@ All members of the Working Group are welcome to contribute to the enrichment of 
 
 We recommend you to:
 
-1. Download the freeware stand-alone software application (download normally available from the link:https://www.zotero.org/[Zotero home page]); 
+1. Download the freeware stand-alone software application (download normally available from the [Zotero home page](https://www.zotero.org/); 
 
 2. Install the Zotero Connector as an extension of your preferred browser (see also the Zotero plugins for additional features).
 
