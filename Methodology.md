@@ -22,8 +22,8 @@ The second activity is based on the development and design of the Data Entry Dic
 
 ## 2. Design
 
-This phase works in parallel with the development of the DED and its implementation. This is so because at the same time we are discussing the construction of the dictionary and its entries, we design the [Conceptual Model](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/O3PO-CM_v0.1.0.eap) in Enterprise Architect (EA). This tool will allow us to obtain a first version of this model: a graphic with all the classes, attributes, relations, and so on.
+This phase works in parallel with the development of the DED and its implementation. This is so because at the same time we are discussing the construction of the dictionary and its entries, we design the [Conceptual Model](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap) in Enterprise Architect (EA). This tool will allow us to obtain a first version of this model: a graphic with all the classes, attributes, relations, and so on.
 
 ## 3. Implementation
 
-As the analysis phase progresses together with the conceptual model, the ontology will be implemented with Protégé and afterwards to TTL to finally check it with Vocbench.
+As the analysis phase progresses together with the conceptual model, the ontology will be implemented with ProtÃ©gÃ© and afterwards to TTL to finally check it with Vocbench.
