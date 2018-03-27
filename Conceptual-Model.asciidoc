@@ -1,37 +1,90 @@
 The figure below provides an general view of the Classes and relations of the ePO v2.0.0 Ontology. Keep in mind that for this version the focus was put on e-Notification and e-Access.   
 
-The conceptual data model is available both as an link:https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml[XMI format - version 2.1] and link:https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap[Enterprise Architect] project file.
+The conceptual data model is available both as an link:https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml[XMI format - version 2.1] and link:https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap[Enterprise Architect] project file.
 
 == Overview
 
 .ePO Conceptual Data Model, overview
-image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/ConceptualModel_Overview.png[ePO Conceptual Data Model, overview, align="center"]
+The figure below shows a high-level view of the ePO Conceptual Data Model. For details on the inner classes and properties see further below in this same page.
 
-This other view adds the attributes of each class, including cardinalities and the _abstract_ data types. At OWL design time these _abstract_ data types are implemented through the reuse of standard types (see the ePO specification "OWL Design" chapter for details on this).     
-
-== Overview and class attributes
-
-.ePO Conceptual Data Model, overview
-image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/ConceptualModel_Overview_Detailed.png[ePO Detailed Conceptual Data Model, overview, align="center"]
+image::https://github.com/eProcurement-everis/ePO/blob/master/03_Analysis_and_design/EA-Conceptual%20Model/img/ePO_Overview.png[ePO Conceptual Data Model, overview, align="center"]
 
 The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies.
 
-== Classes
+
+== Classes and properties
+
+=== Procurement Project
+
+.Procurement Project
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement_Project.png[Procurement Project, align="center"]
+
+=== Procurement Procedure
+
+.Procurement Procedure
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement_Procedure.png[Procurement Procedure, align="center"]
+
+=== Accelerated Procedure
+
+.Accelerated Procedure
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Accelerated_Procedure.png[Accelerated Procedure, align="center"]
 
 === Procuring Entity
 
-.ePO Conceptual Data Model, overview
-image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/CM_ProcuringEntity.png[Procuring Entity, overview, align="center"]
+.Procuring Entity
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Procuring_Entity.png[Procuring Entity, align="center"]
 
 === Economic Operator
-.Economic Operator
-image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/CM_EconomicOperator.png[Economic Operator, overview, align="center"]
 
-=== Lot
-.Lot
-image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/CM_Lots.png[Lot, align="center"]
+.Economic Operator
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Economic_Operator.png[Economic Operator, align="center"]
+
+=== Buyer
+
+.Buyer
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Buyer.png[Buyer, align="center"]
+
+=== Lots
+
+.Lots
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Lot.png[Lots, align="center"]
 
 === Criterion
-.Criterion
-image::https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/CM_Criterion.png[Criterion, align="center"]
 
+.Criterion (abstract layer)
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Criterion.png[Criterion, align="center"]
+
+=== Tendering Criterion
+
+.Tendering Criterion
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Tendering_Criterion.png[Tendering Criterion, align="center"]
+
+=== Tendering Terms
+
+.Tendering Terms
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Tendering_Terms.png[Tendering Terms, align="center"]
+
+=== Tendering Process
+
+.Tendering Process
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Tendering_Process.png[Tendering Process, align="center"]
+
+=== Evaluation Process
+
+.Evaluation Process
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Evaluation_Process.png[Evaluation Process, align="center"]
+
+=== Submission Process
+
+.Submission Process
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Submission_Process.png[Submission Process, align="center"]
+
+=== Technique
+
+.Technique
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Technique.png[Technique, align="center"]
+
+=== Procurement Documents
+
+.Procurement Documents
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement_Documents.png[Procurement Documents, align="center"]
