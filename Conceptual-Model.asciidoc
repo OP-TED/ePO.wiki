@@ -11,7 +11,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies.
 
-<<<<<<< HEAD
+
 
 == Classes and properties
 
@@ -29,9 +29,6 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 .Accelerated Procedure
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Accelerated_Procedure.png[Accelerated Procedure, align="center"]
-=======
-== Classes and properties
->>>>>>> branch 'master' of https://github.com/eprocurementontology/eprocurementontology.wiki.git
 
 === Procuring Entity
 
