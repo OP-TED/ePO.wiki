@@ -49,9 +49,11 @@
 * [Add a new competency question](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_competency_question.md&labels=new%20competency%20question&title=COMPETENCY+QUESTION+-)
 
 
-**Working Group Meetings Reports**
+### **Working Group Meetings**
 
-* [20180223 - 4th WGM Report](https://eprocurementontology.github.io//WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
+* **20180223**
+	* [4th WGM Report](https://eprocurement-everis.github.io/WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
+	* [4th WGM Presentation](https://github.com/eProcurement-everis/ePO/blob/master/08_Project_management/WGM%20Reports/4th_WGM/AO10649_ePO_WGM4_20180223_v1_4.pdf)
 
 * 20180328 - 5th WGM Report
 * 20180427 - 6th WGM Report
