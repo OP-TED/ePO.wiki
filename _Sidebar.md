@@ -36,7 +36,7 @@
 
 * [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
 
-* [CM - Classes](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes) 
+* [CM - Classes and properties](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes-and-properties) 
 
 **Proof of Concept** 
 
