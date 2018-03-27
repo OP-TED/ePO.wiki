@@ -4,7 +4,6 @@ The conceptual data model is available both as an link:https://github.com/eProcu
 
 == Overview
 
-.ePO Conceptual Data Model, overview
 The figure below shows a high-level view of the ePO Conceptual Data Model. For details on the inner classes and properties see further below in this same page.
 
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/ePO_Overview.png[ePO Conceptual Data Model, overview, align="center"]
