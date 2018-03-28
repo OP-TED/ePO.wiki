@@ -36,7 +36,7 @@
 
 * [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
 
-* [CM - Classes and properties](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model#classes-and-properties) 
+* [CM - Images](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img) 
 
 **Proof of Concept** 
 
