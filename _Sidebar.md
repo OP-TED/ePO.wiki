@@ -40,6 +40,12 @@
 
 * [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml)
 
+**OWL** 
+
+* OWL-TTL
+
+* SPARQL End-point
+
 **Proof of Concept** 
 
 * [Workflow](https://github.com/eprocurementontology/eprocurementontology.github.io/blob/master/images/ePO_PoC.png)
