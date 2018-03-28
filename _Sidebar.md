@@ -5,6 +5,7 @@
 * [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
 * [Improve term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=improve_template.md&labels=glossary&title=GLOSSARY+-)
 * [Add new term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
+* Writing definitions
 
 ***
 
