@@ -69,10 +69,6 @@
 * 20180427 - 6th WGM Report
 * 20180601 - 7th WGM Report
 
-**Technical decisions**
-
-* [Design](https://github.com/eprocurementontology/eprocurementontology/wiki/Decisions)
-
 ### **Project management**
 
 * [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
