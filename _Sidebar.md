@@ -74,7 +74,7 @@
 
 * [Tools](https://github.com/eprocurementontology/eprocurementontology/wiki/Tools)
 
-* [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
+  * [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
 	
 * Results
 ***
