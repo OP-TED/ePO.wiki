@@ -25,10 +25,6 @@
 
 **Information requirements**
 
-* [Competency questions](https://github.com/eprocurementontology/eprocurementontology/wiki/Competency-Questions)
-
-* [Add a new competency question](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_competency_question.md&labels=new%20competency%20question&title=COMPETENCY+QUESTION+-)
-
 * [Information requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v2.0.0)
 
 * [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements) 
