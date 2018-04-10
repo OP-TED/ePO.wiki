@@ -35,7 +35,7 @@
 
 * [CM - Images](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img) 
 
-* [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml)
+* [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---XMI)
 
 **OWL** 
 
