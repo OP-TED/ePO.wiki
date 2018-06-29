@@ -50,7 +50,7 @@
 
 * [Add a new competency question](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_competency_question.md&labels=new%20competency%20question&title=COMPETENCY+QUESTION+-)
 
-* [ETL development](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/05_Implementation/epo-etl)
+* [Data Loading development](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/05_Implementation/epo-etl)
 
 ### **Working Group Meetings**
 
