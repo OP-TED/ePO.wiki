@@ -72,8 +72,6 @@
 
 * [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
 
-* Governance and roles 
-
 * [Methodology](https://github.com/eprocurementontology/eprocurementontology/wiki/Methodology)
 
 * [Tools](https://github.com/eprocurementontology/eprocurementontology/wiki/Tools)
