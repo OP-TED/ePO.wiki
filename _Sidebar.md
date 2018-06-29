@@ -39,7 +39,7 @@
 
 **OWL** 
 
-* OWL-TTL
+* [OWL-TTL](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/05_Implementation/ttl)
 
 * SPARQL End-point
 
