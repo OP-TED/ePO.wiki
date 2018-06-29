@@ -33,7 +33,11 @@ In order to collect references and cite them in the ePO documentation the OP has
 
 Zotero is a free software that helps you collect, cite, and share research. You have to register as a Zotero user. Once registered you will able to access the e-Procurement Ontology references.
 
-All members of the Working Group are welcome to contribute to the enrichment of this bibliographic reference collection. 
+All members of the Working Group are welcome to contribute to the enrichment of this bibliographic reference collection. To contribute click on the Zotero link, in the Wiki page. To be able to contribute you need to:
+
+1. Register as a Zotero user
+2. Sign in in the Zotero website
+3. Once redirected to the ePO group push the button "Join" to join the group.
 
 We recommend you to:
 
