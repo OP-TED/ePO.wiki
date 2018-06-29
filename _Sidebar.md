@@ -12,8 +12,6 @@
 
 ### Specification
 
-* **PDF version**
-
 * [**Use case 1: Transparency and monitoring**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Transparency-and-Monitoring)
 
 * [**Use case 4: Analyzing eProcurement procedures**](https://github.com/eprocurementontology/eprocurementontology/wiki/Use--ase-4.-Analyzing-eProcurement-procedures)
