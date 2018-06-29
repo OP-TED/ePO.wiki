@@ -14,85 +14,104 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 .Procurement Project
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement Project.jpg[Procurement Project, align="center"]
 
-1. Every public purchase has an inception and preparation phase that ends up with the definition and characterisation of a project (Procurement Project).
+1. Procurement is the acquisition by means of a public contract of works, supplies or services by one or more contracting authorities from economic operators chosen by those contracting authorities, whether or not the works, supplies or services are intended for a public purpose. (Directive 2014/24/EU, Article 1(2)).
 
-2. Procurement Projects may be instantiated as a Procurement Procedure or as Lots. Hence instances of Procuring Project, either Procurement Procedures or Lots, have some common properties (therefore, they are disjoint).
+2. At its inception phase, the Procurement can be thought as a "Procurement Project".
 
-3. Procurement Projects are prepared having in mind a very specific Purpose. You may think of the purpose as the "Contract Object", where aspects such as the subject-matter of the contract, the place of performance, contract nature, estimated duration, and other elements are specified.
+3. Procurement Projects are implemented through a Procurement Procedure or through the Lots of a Procurement Procedure.
 
-4. The Project also estimates the values of the Procurement. These estimations are later on confirmed or finally established and reflected in the Contract and the Contract Award Notice.
+4. Procurement projects have a purpose which include aspects such as the subject-matter, the place of performance, contract nature, estimated duration, and other elements.
 
-5. The Project also foresees the use of at least one Technique to be implemented by the instantiated Procurement Procedure or Lots (see Technique Type).
+5. The Procurement Project has an estimated value. These estimations are later on confirmed or finally established and reflected in the Contract and announced through the Contract Award Notice.
 
-6. The Procurement Project may count on funds by other institutions (Funds Identification).
+6. The Procurement Project may use  Techniques (see Technique Type).
+
+7. The Procurement Project may use Funds provided by the European Union.
+
 
 === Procurement Procedure
 
 .Procurement Procedure
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement Procedure.jpg[Procurement Procedure, align="center"]
 
-1. Procurement Procedures are lawful, organised and scheduled administrative tasks allowing one or more Procuring Entities the acquisition of works, supplies or services by means of a public contract.
+1. Procurement Procedures is a series of activities leading to the conclusion of a public contract.
 
-2. Pay heed to the fact that the Procuring Procedure is not directly linked to the Contract. Instead, this connection is made through the Procuring Entities involved in the Procedure. There are different reasons for this: e.g. if no Tenders are submitted for a Procedure, no Contract is issued, which also entails that the link could not be established through the Tender.
+2. Pay attention to the fact that the Procuring Procedure is not directly linked to the Contract. Instead, this connection is made through the Procuring Entities involved in the Procedure. There are different reasons for this: e.g. if no Tenders are submitted for a Procedure, no Contract is issued, which also entails that the link could not be established through the Tender. This also explains why Economic Operator is not directly related to the Procurement Procedure.
 
-3. Different types of Procurement Procedures may be instantiated according to the EU Legislation (see Procurement Procedure Type and class Legislation).
+3. Different types of Procurement Procedures are carried out according to the EU Legislation (see Procurement Procedure Type).
 
 4. Some Procurement Procedures apply specific legal regimes and instruments for the awarding of certain services or the acquisition of designs (see Procurement Regime Type).
 
-5. Procurement Procedures are divided in one ore more Lots (see diagram Lots).
+5. Procurement Procedures are divided in one or more Lots (see diagram Lots).
 
-6. Procurement Procedures usually generate, collect or refer to different documents. Two of the most relevant groups of this Documents are Procurement Documents and Tender Documents (see diagram Documents).
+6. Procurement Procedures usually generate, collect or refer to different documents. Two of the most relevant groups of documents are represented by the classes Procurement Document and Tender Document (see diagram Documents).
 
-7. All Procurement Procedures are conducted by at least one Procuring Entity, in some cases Procuring Entities carry out join procurements (see diagram Procuring Entity).
+7. All Procurement Procedures are conducted by at least one Procuring Entity, in some cases Procuring Entities carry out join procurement (see diagram Procuring Entity).
 
 8. Procurement Procedures may need to refer to certain types of organisations responsible for the management or control of a number of aspects of the procedure, e.g. environmental party, tax party.
 
-9. In some types of Procurement Procedures (e.g. restricted, competitive with negotiation, other), Procuring Entities may limit the number of candidates meeting the selection criteria. When this is the case, certain information must be notified by the Procuring Entity, e.g. expected maximum and minimum number of candidates, justification / description of the limitation, etc (Tender Short List).
+9. In some types of Procurement Procedures (e.g. restricted, competitive with negotiation, other), Procuring Entities may limit the number of candidates accessing the award criteria phase. When this is the case, certain information must be notified by the Procuring Entity, e.g. expected maximum and minimum number of candidates, justification / description of the limitation, etc. (Tender Short List).
+
 
 === Accelerated Procedure
 
 .Accelerated Procedure
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Accelerated Procedure.jpg[Accelerated Procedure, align="center"]
 
-1. When a Procurement Procedure has to be accelerated, either because a Prior Information Notice (PIN) to reduce the time limits was published or due to a state of urgency a justification must be provided (use of Accelerated Procedure Justification Type).
+1. An accelerated procedure takes place when the time limits within the procedure are reduced.
 
-2. In a case of state of urgency, further justification might be necessary (Accelerated Procedure Further Justification property), e.g. the description of the urgency.
+2. Time limits can be reduced due to as state of urgency (Accelerated Procedure Justification Type) in which case a justification must be provided (Accelerated Procedure Further Justification).  
+
+3. They can also be reduced by a Prior Information Notice (PIN) published specifically for reducing the time limits.
+
+4. For example see Directive 2014/24/EU Article 27(3) and 28(6).
+
 
 === Procurement Terms
 
 .Procurement Terms
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement Terms.jpg[Procurement Terms, align="center"]
 
-1. Any Procurement Procedure has properties that define the procedure itself on the one hand, but also the "terms" that limit or specify the procurement activity.
+1. The Procurement Terms are "conditions or stipulations established by the Procuring  Entity:
 
-2. The Procurement Terms are "conditions or stipulations established by the Procuring  Entity limiting what is proposed to be granted or done by the Economic Operator" (see the ePO Glossary definition):
+.. Procedure Terms: conditions and stipulations determining how the procurement procedure is executed.
 
-.. Subcontract Terms: conditions and stipulations about the works or services that the Economic Operator will be able to rely on 3rd parties.
+.. Review Terms: conditions and stipulations about the information and organisation responsible for the revision of a Procurement Procedure.
 
-.. Tender Submission Terms: conditions and stipulations about the Tender and how it is required to be submitted.
+.. Tender Submission Terms: conditions and stipulations about the Tender and its submission.
 
-.. Contract Terms: conditions and stipulations that will affect the future contract(s) once awarded.
+.. Contract Terms: conditions and stipulations related to the implementation of the contract.
 
-.. Tender Evaluation Terms: conditions and stipulations aimed to evaluate the tenders.
+.. Tender Evaluation Terms: conditions and stipulations to evaluate the tenders.
 
-.. Notification Terms: conditions and stipulations regarding notification deadlines.
+.. Award Terms: conditions and stipulations to determine how the procurement procedure is awarded.
 
-.. Procedure Terms: conditions and stipulations determining how the Procuring Entity requires the Economic Operator to execute certain steps of the procedure.
 
 === Lots
 
 .Lots
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Lots.jpg[Lots, align="center"]
 
-1. A Lot is one of the parts into which a Procurement Procedure can be divided, thus grouping groups goods, services or works by type, purpose, technique, etc.
+1. A Lot is one of the parts into which a Procurement Procedure is divided.
 
-2. One or more lots may aim at one Contract. Therefore, Contracts will refer to those Lots.
+2. One or more lots may aim at one or more Contract.
 
-3. When preparing the Procurement, Lots may be grouped. The Procuring Entity may then compare the Tenders submitted for "groups of lots" with those for individual Lots and evaluate which option best fulfills the Award Criteria. If a Lot which uses a Technique (e.g. a framework agreement, electronic auction) is grouped with one which does not, the resulting Lot may or may not use the relevant Technique.
+3. When preparing the Procurement Projects, Lots may be grouped.
 
-4. Tenderers prepare their Tender for one or more Lots (Tender applies to Lot). Remember that Procurement Procedures not divided into Lots is a Procurement Procedure with one Lot.
+4. Tenderers prepare their Tender for one or more Lots.
 
-5. The Procuring Entity apply Selection and Award Criteria to one or more Lots .
+5. The Procuring Entity apply Selection and Award Criteria to one or more Lots or Group of Lots.
+
+
+=== Technique
+
+.Technique
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Technique.jpg[Technique, align="center"]
+
+1. Techniques are specific methods of carrying out a purchase. E.g. Framework Agreement, e-Auction or Dynamic Purchase System.
+
+2. Each Technique has its own properties, thus Framework Agreement can be typified, has a duration, its own values, etc.
+
 
 === Procuring Entity
 
@@ -107,64 +126,74 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 4. For some Procurement Procedures, a Procuring Entity can join other Procuring Entities (Joint Procurement)
 
-5. In these cases, the Procuring Entities participating in the Joint Procurement may adopt one role (Procuring Entity Role Type code list), e.g. the lead of the group.
+5. In these cases, the Procuring Entities participating in the Joint Procurement adopt one role (Procuring Entity Role Type code list), e.g. the lead of the group.
 
-6. Procuring Entities are in general responsible for the management of the procurement procedure and the management of the purchase, but this is not always the case as the purchase  may be relied on another Procuring Entity (see property "buys through" and code list "Procuring Entity Role Type").
+6. Procuring Entities are in general responsible for the both the management of the procurement procedure and the purchase.  However in some cases procuring entities may buy on behalf of other procuring entities or through other procuring entities ("Procuring Entity Role Type").
+
 
 === Economic Operator
 
 .Economic Operator
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Economic Operator.jpg[Economic Operator, align="center"]
 
-1. One Economic Operator is either the Tenderer (the submitter of the Tender) or the Winner of the contract.
+1. An Economic Operator is an organisation.
 
-2. When the Economic Operators are members of a group ("group of"), they play different roles, e.g. Consortia, Joint ventures, Undertaking (EO Group code type).
+2. Economic Operators can be Tenderers (the submitter of the Tender) or sub-contractors.
 
-3. One Economic Operator may rely on 3rd parties; e.g. Economic Operator subcontracts other Economic Operators.
+3. When the Economic Operators are members of a group (e.g. Consortia, Joint ventures, Undertaking (EO Group Type)), and they play different roles, e.g. group lead entity, member of the group, etc. (EO Role Type).
 
-4. Economic Operators may be pre-qualified in a national Pre-Qualification System (PQS), which is an “Organization”.
+4. The Winner of a contract is a tenderer or group of Tenderers.
 
-5. When guarantees are required by the Procuring Entity, Economic Operators may have to provide Financial Account (e.g. a bank account data).
+5. Tenderers may rely on other Economic Operator that are subcontractors but not tenderers.
+
+6. When guarantees are required by the Procuring Entity, Economic Operators may have to provide Financial Account details (e.g. a bank account data).
+
 
 === Tender
 
 .Tender
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Tender.jpg[Tender, align="center"]
 
-1. The term Economic Operators can refer to a sole Economic Operator or to a group of Economic Operators (Economic Operator Group), e.g. Consortium, Joint Venture, other. See ePO Glossary for more details.
+1. Tenders are submitted by Tenderers, who are Economic Operators.
 
-2. Tenders are submitted by Tenderers, who are Economic Operators.
+2. One Tender may attach one or more "Tender Documents" (e.g. the Financial Tender, the Technical Tender, Technical annexes and specifications, etc.; see the Diagram "Documents");
 
-3. One Tender may attach one or more "Tender Documents" (e.g. the Financial Tender, the Technical Tender, Technical annexes and specifications, etc.; see the Diagram "Documents");
+3. In Procurement Procedures divided into Lots, one Economic Operator submits one  Tender.  The tender specifies to which Lots it applies.
 
-4. In Procurement Procedures divided into Lots, one Economic Operator may present one Tender that specifies to which Lots it applies.
+4. Procurement Procedures are always considered to have at least one lot.
 
-5. Procurement Procedures that are not divided into Lots are considered to have one lot. Hence, the link between the Tender Documents and the Procurement Procedure for which they have been submitted is always the Lot.
 
 === Evaluation Result
 
 .Evaluation Result
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Evaluation Result.jpg[Evaluation Result, align="center"]
 
-1. One of the activities that takes place in the Procurement Procedure life-cycle is the awarding of a contract to one or more Economic Operators that have submitted a Tender (Tenderer). The awarded Tenderer(s) are the "Winner(s)".
+1. The Evaluation Result is presented in the form of a report showing the assessment of the tenders by the evaluation board.
 
-2. Thus, the Contract refers also to  the Tender(s).
+2. The Evaluation board takes into consideration the Criterion and the Tender Evaluation Terms when assessing the tenders.
 
-3. The Contract may attach other Procurement Documents and other types of Documents.
+3. The awards result takes into consideration the evaluation result and awards the contract.
 
-4. The object of the Contract and additional data that where stated in the Procurement Project are also placed in the contract Purpose (e.g. Subject Matter, Place of Performance, Total Magnitude Quantity, etc.).
+4. In the case of contest design competitions, the board is formed by a Jury, whose decision may be binding for the Procuring Entity (see Evaluation Board Type).
 
-5. Similarly, the values of the Procurement that where initially estimated in the Procurement Project are set in the Procurement Value class.
 
-6. The awards result from an assessment performed by an Evaluation Board. The results are held in an Evaluation Result class.
+=== Contract
 
-7. In the case of contest design competitions, the board is formed by a Jury, which decision may be binding for the Procuring Entity (see Evaluation Board Code Type).
+.Contract
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Contract.jpg[Contract, align="center"]
 
-8. Not later than 30 days after the conclusion of the Contract or Framework Agreement, the Procuring Entity shall send a Contract Award Notice on the results of the Procurement Procedure.
+1. One of the activities that takes place in the Procurement Procedure life-cycle is the evaluation of Tenderers and Tenders, and the awarding of a contract to one or more Tenderer. The awarded Tenderer(s) are the "Winner(s)".
 
-9. The Contract, in turn, does also refer to the Awarding Results of the Procurement Procedure and the signatory parties (Procuring Entities and Winners).
+2. The Contract may attach other Procurement Documents and other types of Documents.
 
-10. The link of all this information about the Evaluation Result and the Contract to the Procurement Procedure is mainly done through the Tender Evaluation Terms, which define the conditions and Criteria that need to be met by the Tenderers. (For details about the Criteria, see "Criterion diagram").
+3. The object of the Contract and additional data that where stated in the Procurement Project are also placed in the contract Purpose (e.g. Subject Matter, Place of Performance, Total Magnitude Quantity, etc.).
+
+4. Similarly, the values of the Procurement that where initially estimated in the Procurement Project are set in the Procurement Value class.
+
+5. The Contract reflects also the Awarding Results (resulting from the evaluation) and the signatory parties (Procuring Entities and Winners).
+
+6. In case the Procurement Procedure uses Framework Agreement as Technique, the contract refers to it.
+
 
 === Criterion
 
@@ -173,51 +202,56 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 1. Criterion is a generic business-agnostic class. This eProcurement ontology (ePO) uses this as a base class to extend Award Criterion, Exclusion Grounds and Selection Criterion (see the rest of diagrams about criteria for details).
 
-2. A Criterion is a broad condition that needs to be fulfilled for evaluation purposes. E.g. Has the Economic Operator been convicted of corruption?; Average turnover of the Economic Operator for the past three years; the Most Economic and Advantageous Tender.
+2. A Criterion is a condition that needs to be answered for evaluation purposes. For example:  General average turnover for the past three years.
 
-3. All Criteria are codified via a Criteria Taxonomy. Thus, the examples above have an associated code as exclusion, selection and award criteria (see Criteria Taxonomy). You will notice that this ePO does not specialise the criterion sub-model for the Exclusion Grounds criteria, whilst Selection and Award criteria do extend the classes and properties of Criterion. The reason is that Exclusion Grounds do not add any additional property and the other two need to link the Criterion and Criterion Property classes to Lot.
+3. All Criteria are codified via a Criteria Taxonomy. Thus, the examples above have an associated code as exclusion, selection and award criteria (see Criteria Taxonomy). Exclusion, Selection and Award criteria do extend the classes and properties of Criterion.
 
-4. In general, Criteria are evaluated using a pass/fail method, meaning that the Tenderer or the Tender meets or does not meet the Criterion. However, selection and award criteria may be weighted (see Evaluation Method Type).
+4. In general, Criteria are evaluated using a pass/fail method, meaning that the Tenderer or the Tender meet or do not meet the Criterion. However, selection and award criteria may be weighted (see Evaluation Method Type).
 
 5. A Criterion may contain sub-criteria. Thus, the exclusion criteria defined in the European Directives may be further detailed in national sub-criteria, e.g. national professional misconduct-related criteria.
 
-6. The broad condition of a Criterion is broken down into simpler elements named "Criterion Property", which are always grouped into Criterion Property Groups.
+6. The condition described in a Criterion may be broken down into simpler elements named "Criterion Property", which are always grouped into Criterion Property Groups.
 
-7. A Criterion Property can be:
-	(I) A REQUIREMENT: rule or restriction issued by the Procuring Entity that the Tenderer or its Tender needs to comply with or conform to; or
-	(II) A QUESTION: a specific datum that in response to a question asked by the Procuring Entity, needs to be provided by the Tenderer; or
-	(III) A CAPTION: an additional information provided by the Procuring Entity to clarify the criterion (see also diagram Evaluation Result).
+7. A Criterion Property is a more specific information needed to measure a criterion. It is a question that usually goes hand in hand with a specific requirement.  For example which follows on from the example given for criterion: Question: Amount? Requirement: The text explaining what the procuring entity is interested in measuring i.e. minimum turnover.
 
-8. Criterion Property Groups are solely used to put together sequences of questions that are logically linked. The figure below illustrates this: ConditionalCriteriaGroups.PNG
+8. Criterion Property Groups are organised structures or related criterion properties. Following on from the example of Criterion property.  In the case of a yearly general turnover that needs to specify three turnovers for three specific years, a group of properties would be:  turnover 1987, turnover 1988, turnover 1989.
 
-9. As illustrated in the figure above, Criterion Property Groups are a convenient way of organising questions that follow a previous question that needs to be answered with a yes / no response. Thus, if the Tenderer has been convicted of participation in a criminal organisation (as in the example above), it will have to provide the date of conviction, the reason, who was convicted, for how long, and all these data are logically presented together. For this specific purpose, it is necessary to specify which is the Criterion Group Property Type to determine how to process the group of properties.
+9. One criterion property is normally associated to a value (Criterion Property Datum). The value may be an economic amount, a text, a date or a period, etc.
 
-10. Complex criteria with many properties may structure these properties into groups and subgroups of properties (Criterion Property Group and "hasPropertySubgroup"). Hence the nesting of groups into subgroups. This also explains why a group may not contain properties (Criterion Property, with cardinality 0..n) but subgroups of properties (Criterion Property Group).
+10. The responses to one Criterion may be supported by one or more evidences (property "provides evidence"). This evidence might have to be based on a template specified by the Procuring Entity (property "base on evidence template"). The fact that one individual of an evidence is linked to one Criterion does not preclude the possibility of linking this same individual (or instance) to other Criteria.
 
-11. REQUIREMENT and QUESTION properties (see Criterion Property Type) are associated to a Value. E.g. The Procuring Entity requires a minimum turnover (REQUIREMENT) of 100,000€ (Value); the Tenderer provides three periods and amounts (Values) in response to a QUESTION of the type "Which was your yearly turnover for last 3 years?".
+11. In the domain of public procurement, exclusion grounds, selection criteria and award criteria are normally based on a specific legal framework (see class Legislation).
 
-12. This is well illustrated in the figures below: Selfcontained_Yearly_Turnovers_CA_mockup.png Selfcontained_Yearly_Turnovers_EO_mock-up.png
-
-13. Implementations of this ontology should ensure that the values provided by the Economic Operator are consistent with the type of values expected by the Procuring Entity. E.g. if the Procuring Entity is expecting an amount and a period to express a turnover, the response cannot be a quantity without a currency nor one date or a description.
-
-14. The responses to one Criterion may be supported by one or more evidences (property "provide evidence"). This evidence might have to be based on a template specified by the Procuring Entity (property "base on evidence template"). The fact that one individual of an evidence is linked to one Criterion does not preclude the possibility of linking this same individual (or instance) to other Criteria.
-
-15. In the domain of public procurement, exclusion grounds, selection criteria and award criteria are normally based on a specific legal framework (see class Legislation).
 
 === Award Criterion
 
 .Award Criterion
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Award Criterion.jpg[Award Criterion, align="center"]
 
-1. Award Criteria are used to identify the most economically advantageous Tenders. They may include the best price-quality ratio, including qualitative, environmental and/or social aspects, linked to the subject-matter of the public contract in question.
+1. Award Criteria are used to evaluate Tenders. They may include the best price-quality ratio, including qualitative, environmental and/or social aspects, linked to the subject-matter of the public contract in question.
 
 2. Thus, an Award Criterion needs to be codified as lowest, most economic tender, mixed or other (for non-objective / qualitative criteria - see Criteria Taxonomy).
 
-3. Award Criterion is a class that specialises Criterion. The specialisation consists in providing a property to link the Criterion to Lot.
+3. In two-phase procedures technical and financial criteria, used in the first phase for the selection, can be reused as weighted criteria to evaluate the Tenders.
 
-4. Award Criterion and Award Criterion Property, both need to link to Lot.
+4. Award Criterion is a class that specialises Criterion. The specialisation consists in providing a property to link the Criterion to Lot.
 
-5. This is why the class Award Criterion needs to provide specialised sub-classes for the Criterion Property Group and Criterion Property, as well as the properties linking them.
+5. Award Criterion and Award Criterion Property, both need to link to Lot.
+
+6. This is why the class Award Criterion needs to provide specialised sub-classes for the Criterion Property Group and Criterion Property, as well as the properties linking them.
+
+
+=== Exclusion Grounds
+
+.Exclusion Grounds
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Exclusion Grounds.jpg[Exclusion Grounds, align="center"]
+
+1. Tenderers may be excluded from participate in a Procurement Procedure, in case they bridge any of the legal criteria established in the Directives. This criteria are named Exclusion Grounds.
+
+2. Exclusion Ground extends the generic Criterion class by adding a new property ("applies to") to refer to the Tenderers that are excluded in a procedure.
+
+3. The ePO allows to determine the exact Exclusion Grounds were not met by the Tenderer for specific Procurement Procedure. To see how the Tenderer related to Procurement Procedure, please see the diagram "Evaluation Result".
+
 
 === Selection Criterion
 
@@ -234,46 +268,46 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 5. This is why the class Selection Criterion needs to provide specialised sub-classes for the Criterion Property Group and Criterion Property, as well as the properties linking them.
 
+
 === Documents
 
 .Documents
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Documents.jpg[Documents, align="center"]
 
-1. Any Document can be seen as particular expression and manifestation of a Work, as defined in the IFLA Library Reference Model (LRM). Thus a Notice, for example, could be a "Work" expressed in French and received as an XML file (i.e. manifested as an XML). See IFLA LRM ontology for more details.
+1. The ePO sees Documents as aggregators of the business domain data. In other words, the content of a Document are individuals that exist in the data graphs. A such (aggregators of individuals) they are ideal artifacts for the interoperability.
 
-2. The ePO sees Documents as aggregators of the business domain data. In other words, the content of a Document are individuals that exist in the data graphs. A such (aggregators of individuals) they are ideal artifacts for the interoperability.
+2. In the scope of the e-Notification and e-Access time, we can identify "Procurement Documents", whilst during the e-Submission, the Tenderer prepares and sends "Tender Documents".
 
-3. In the scope of the e-Notification and e-Access time, we can identify "Procurement Documents", whilst during the e-Submission, the Tenderer prepares and sends "Tender Documents".
+3. Procurement Documents are prepared by the Procuring Entity and are always particular to a Procurement Procedure.
 
-4. Procurement Documents are prepared by the Procuring Entity and are always particular to a Procurement Procedure.
+4. Several groups of Notices can be distinguished: Prior Information Notice, Contract Notice, Contract Award Notice and Call for Expression of Interest.
 
-5. The very first activity in a Procurement Procedure consist in issuing Calls for Competition, which are typically notified through Prior Information Notices (PIN) or Contract Notices (CN).
+5. Prior Information Notices are often drafted prior to the existence of the Procurement Procedure and in some cases may refer to more than one Procurement Procedure.
 
-6. Three main groups of Notices can be distinguished: Prior Information Notice (and variants of it), Contract Notice and Contract Award Notice.
+6. Prior Information Notices (PIN) announce Procurement Projects.
 
-7. Beware that Prior Information Notices are drafted prior to the existence of the Procurement Procedure and in some cases may refer to more than one Procurement Procedure.
+7. Contract Notices (CN) announce the initiation of Procurement Procedures as do certain PINs. If the CN follows a PIN previously published, the CN should refer to that PIN.
 
-8. Thus Prior Information Notices (PIN) announce Procurement Projects. Because at PIN publication the Procurement Procedures do not exist yet, the PINs normally cannot refer to one or more Procurement Procedures.
+8. Contract Award Notices (CAN) in turn announce the award of a Contract(s). In the case that a CN has been published prior to the CAN the CN should be referenced in the CAN.  In the case where neither a PIN or CAN have been published prior to the CAN then a justification should be provided.
 
-9. Contract Notices (CN) announce the initiation of Procurement Procedures. If the CN follows a PIN previously published, the CN should refer to that PIN.
+9. In restricted procedures the need of limiting the number of candidates to a short list may appear and for these cases Invitations to Tender are forward to each one of the candidates. Candidates interested in participating may submit a Request for Participation. The Invitation to Tender may refer to the Notices previously published in the context of the Procurement Procedure.
 
-10. Contract Award Notices (CAN) in turn announce the resolution about the awarding of the Contract(s). They should always refer to the Contract Notice previously published.
+10. At tendering time, the Tenderer submits its own Tender Documents, which normally encompass a Financial Tender and a Technical Tender among other possible annexes and additional documents.
 
-11. In restricted procedures the need of limiting the number of candidates to a short list may appear and for these cases Invitations to Tender are forward to each one of the candidates. Candidates interested in participating may submit a Request for Participation. The Invitation to Tender may refer to the Notices previously published in the context of the Procurement Procedure.
+11. Contracts can experience minor modifications (Contract Modification), otherwise they may carry out new Procurement Procedures. Each modification has to be duly identified (see Contract Modification Type) and justified. These Modifications are to be published via Contract Modification Notices.
 
-12. At tendering time, the Tenderer submits its own Tender Documents, which normally encompass a Financial Tender and a Technical Tender among other possible annexes and additional documents.
-
-13. Contracts can experience minor modifications (Contract Modification), otherwise they may carry out new Procurement Procedures. Each modification has to be duly identified (see Contract Modification Type) and justified. These Modifications are to be published via Contract Modification Notices.
 
 === Contract Award Notice
 
 .Contract Award Notice
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Contract Award Notice.jpg[Contract Award Notice, align="center"]
 
-1. Procuring Entities intending to award a Contract shall make known their intention by means of Contract Notices.
+1. Procuring Entities shall publish the award of a contract by means of Contract Award Notices.
 
-2. Instances of Contract Notices are Procurement Documents particular to one Procurement Procedure.
+2. In the case of negotiated procedures without prior publication of a call for competition or for concession, a justification must be provided (Negotiated Procedure Justification Type)
 
-3. The information contained in the Contract Notice may cover:
-	(I) Data resulting from the study of the Procurement Procedure (class Procedure Statistics). E.g. Number of tenders received, number of request for participation received, variants awarded, etc.
 
+
+=== Data Types
+
+.Data Types
