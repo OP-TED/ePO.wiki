@@ -57,6 +57,9 @@
 ### **Working Group Meetings**
 
 * 20180614 - 7th WGM Report
+* **20180614**
+	* 7th WGM Report
+	* [7th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/7th_WGM/AO10649_ePO_WGM7_20180621.pdf)
 
 * **20180516**
 	* [6th WGM Report](https://eprocurementontology.github.io/WGM_Reports/6th_WGM/6th_eProcurement_WGM.html)
