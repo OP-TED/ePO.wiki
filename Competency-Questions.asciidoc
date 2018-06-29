@@ -6,7 +6,7 @@ Beware that the questions are aimed to check that the objectives of the Use Case
 
 In the scope of the ePO v2.0.0 we are using the link:https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Transparency-and-Monitoring[Use Case 1: transparency and monitoring] and the link:https://github.com/eprocurementontology/eprocurementontology/issues/11[Use Case 4: Analyzing procurement procedures].
 
-The list below are examples of such possible competency questions drafted taking into account the objectives of those two Use Cases:
+The list below are examples of such possible competency questions drafted taking into account the objectives of those two Use Cases (To see some examples of how to implement questions as SPARQL queries click on this https://eprocurementontology.github.io/Competency_questions/Competency%20Questions_description.html[SPARQL examples]).
 
 * For a given period of time, the number of SMEs awarded
 * Yearly number of procurement procedures not awarded
