@@ -83,9 +83,6 @@
 
   * [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
 	
-* Results
-
-* Technical resources
 ***
 
 ## [**ePO - v1.00**](https://github.com/eprocurementontology/eprocurementontology/wiki/Welcome-to-the-ePO-v1.00-Wiki!)
