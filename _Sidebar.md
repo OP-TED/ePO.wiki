@@ -1,6 +1,6 @@
 ## **Glossary**  
 
-* [ePO Glossary (spread-sheet)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary_and%20DED.xlsx)
+* [ePO Glossary (spread-sheet)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary_v147.xlsx)
 * [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
 * [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
 * [Improve term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=improve_template.md&labels=glossary&title=GLOSSARY+-)
@@ -37,6 +37,7 @@
 * [OWL-TTL](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/05_Implementation/ttl)
 
 * SPARQL End-point
+      * Monday to Friday, from 09:00 to 21:00
 
 **Proof of Concept** 
 
