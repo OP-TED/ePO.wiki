@@ -37,7 +37,6 @@
 * [OWL-TTL](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/05_Implementation/ttl)
 
 * SPARQL End-point
-      ** Monday to Friday, from 09:00 to 21:00
 
 **Proof of Concept** 
 
