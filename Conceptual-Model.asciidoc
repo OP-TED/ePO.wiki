@@ -311,3 +311,5 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Data Types
 
 .Data Types
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Data Types.jpg[Data Types, align="center"]
+
