@@ -36,7 +36,7 @@
 
 * [OWL-TTL](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/05_Implementation/ttl)
 
-* SPARQL End-point
+* [SPARQL End-point](http://34.249.1.15:7200/sparql)
 
 **Proof of Concept** 
 
