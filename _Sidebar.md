@@ -46,7 +46,7 @@
 
 * [Competency questions](https://github.com/eprocurementontology/eprocurementontology/wiki/Competency-Questions)
 
-* [SPARQL query examples](https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.htm)
+* [SPARQL query examples](https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html)
 
 * [Add a new competency question](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_competency_question.md&labels=new%20competency%20question&title=COMPETENCY+QUESTION+-)
 
