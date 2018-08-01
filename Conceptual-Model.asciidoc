@@ -1,6 +1,6 @@
 The figure below provides an general view of the Classes and relations of the ePO v2.0.0 Ontology. Keep in mind that for this version the focus was put on e-Notification and e-Access.   
 
-The conceptual data model is available both as an link:https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml[XMI format - version 2.1] and link:https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap[Enterprise Architect] project file.
+The conceptual data model is available both as an link:https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.0.xml[XMI format - version 2.1] and link:https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap[Enterprise Architect] project file (version 2.0.0). A new link:https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.1.eap[version 2.0.1] is currently under revision by the Working Group.
 
 The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies. Furthermore, a brief description for each model is provided in order to make it more understandable.
 
@@ -120,7 +120,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 1. In any Procurement Procedure, there is at least one Procuring Entity;
 
-2. Procuring Entities are ìOrganizationsî, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
+2. Procuring Entities are ‚ÄúOrganizations‚Äù, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
 
 3. Depending on its nature and main activity a Procuring Entity may be identified simply as a Contracting Authority (general procurement) or as a Contracting Entity pursuing the procurement of gas and heat, electricity, water, transport services, ports and airports, postal services and extraction of oil and gas and exploration for, or extraction of, coal or other solid fuels. A Contracting Entity may in turn be a Contracting Authority, a Public Undertaking or entities with special or exclusive rights (Procuring Entity Type code list);
 
