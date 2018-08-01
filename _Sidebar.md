@@ -24,9 +24,9 @@
 
 * [Add a new information requirement](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-new-information-requirements) 
 
-**Conceptual model**
+**Conceptual Model (CM)**
 
-* [CM - Visualisation](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
+* [CM - v2.0.0](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
 
 * [CM - Images](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img) 
 
