@@ -34,6 +34,8 @@
 
 * [CM - v2.0.1 (revision)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.1.eap)
 
+* CM - v2.0.2 (images)
+
 **OWL** 
 
 * [OWL-TTL](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/05_Implementation/ttl)
