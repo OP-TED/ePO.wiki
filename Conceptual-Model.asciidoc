@@ -17,6 +17,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 * "Data properties", i.e. links between the Class and more primitive/basic elements, are represented as attributes of the Classes, e.g. Text, Indicator, Date, etc.;
   * Data properties define what kind of value the attributes of the classes should have. For example, the class "Procurement Project" has three attributes: Description, ID and Title. Each attribute has one type of data assigned. The descriptions and titles should be expressed as a “Text”, and the ID should be an “Identifier”.
+
 .Procurement Project Attributes
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement%20Project%20Attributes.jpg[Legend, align="center"]
 
