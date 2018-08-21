@@ -69,7 +69,7 @@ To discuss about definition changes or new entries requests search for the issue
 
 ## Maintenance of the ePO Glossary final version
 
-The final decisions will be gathered in the [ePO Glossary spread-sheet](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary_and%20DED.xlsx) (tab _"ePO Dictionary"_ of the spread-sheet).
+The final decisions will be gathered in the [ePO Glossary spread-sheet](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary.xlsx) (tab _"ePO Dictionary"_ of the spread-sheet).
 
 The ePO team in charge of the development and maintenance of the Ontology, and only them, will regularly peruse all the closed issues and will ensure that the entries in the ePO Glossary spread-sheet are correct and up to the date.
 
