@@ -2,4 +2,4 @@ With all the materials developed, namely the Conceptual Data Model, the OWL-TLL 
 
 If prompted for a user sign in, use "**guest**" for both, the **username** and the **password**.
 
-You can also access by introducing the following IP in your preferred browser: 34.249.1.15:7200/sparql
+You can also access by introducing the following IP in your preferred browser: [34.249.1.15:7200/sparql](34.249.1.15:7200/sparql)
