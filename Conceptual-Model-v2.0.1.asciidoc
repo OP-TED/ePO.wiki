@@ -248,10 +248,10 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 11. In the domain of public procurement, exclusion grounds, selection criteria and award criteria are normally based on a specific legal framework (see class Legislation).
 
 
-=== Award Criterion
+=== Procurement Criterion
 
 .Award Criterion
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Award%20Criterion.jpg[Award Criterion, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Criterion.jpg[Procurement Criterion, align="center"]
 
 1. Award Criteria are used to evaluate Tenders. They may include the best price-quality ratio, including qualitative, environmental and/or social aspects, linked to the subject-matter of the public contract in question.
 
@@ -264,34 +264,6 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 5. Award Criterion and Award Criterion Property, both need to link to Lot.
 
 6. This is why the class Award Criterion needs to provide specialised sub-classes for the Criterion Property Group and Criterion Property, as well as the properties linking them.
-
-
-=== Exclusion Grounds
-
-.Exclusion Grounds
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Exclusion%20Grounds.jpg[Exclusion Grounds, align="center"]
-
-1. Tenderers may be excluded from participate in a Procurement Procedure, in case they bridge any of the legal criteria established in the Directives. These criteria are named Exclusion Grounds.
-
-2. Exclusion Ground extends the generic Criterion class by adding a new property ("applies to") to refer to the Tenderers that are excluded in a procedure.
-
-3. The ePO allows to determine the exact Exclusion Grounds were not met by the Tenderer for specific Procurement Procedure. To see how the Tenderer related to Procurement Procedure, please see the diagram "Evaluation Result".
-
-
-=== Selection Criterion
-
-.Selection Criterion
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Selection%20Criterion.jpg[Selection Criterion, align="center"]
-
-1. Selection Criteria aim at ensuring that a candidate or tenderer has the legal and financial capacities and the technical and professional abilities to perform the contract to be awarded (see ePO Glossary for the difference between Candidate and Tenderer).
-
-2. Thus, a Selection Criterion is to be classified using the Criteria Taxonomy (e.g. CRITERION.SELECTION.ECONOMIC_FINANCIAL_STANDING.TURNOVER.GENERAL_YEARLY, CRITERION.SELECTION.ECONOMIC_FINANCIAL_STANDING.TURNOVER.SPECIFIC_AVERAGE, etc.).
-
-3. Selection Criterion is a class that specialises Criterion. The specialisation consists in providing a property to link the Criterion to Lot.
-
-4. Selection Criterion and Selection Criterion Property, both need to link to Lot.
-
-5. This is why the class Selection Criterion needs to provide specialised sub-classes for the Criterion Property Group and Criterion Property, as well as the properties linking them.
 
 
 === Documents
