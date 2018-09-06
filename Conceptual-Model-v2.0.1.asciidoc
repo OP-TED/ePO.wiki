@@ -250,7 +250,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 === Procurement Criterion
 
-.Award Criterion
+.Procurement Criterion
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Criterion.jpg[Procurement Criterion, align="center"]
 
 1. Award Criteria are used to evaluate Tenders. They may include the best price-quality ratio, including qualitative, environmental and/or social aspects, linked to the subject-matter of the public contract in question.
