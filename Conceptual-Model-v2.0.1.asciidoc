@@ -128,10 +128,10 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 5. The Procuring Entity apply Selection and Award Criteria to one or more Lots or Group of Lots.
 
 
-=== Technique
+=== Instrument and Techniques
 
-.Technique
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Technique.jpg[Technique, align="center"]
+.Instrument and Techniques
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Instrument%20and%20Techniques.jpg[Techniques, align="center"]
 
 1. Techniques are specific methods of carrying out a purchase. E.g. Framework Agreement, e-Auction or Dynamic Purchase System.
 
