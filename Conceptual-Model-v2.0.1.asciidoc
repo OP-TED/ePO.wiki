@@ -13,13 +13,13 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 ** Classes may contain codes. In this representation, the ePO codes are not included inside the Class but are represented as associations of the Class to a specific enumeration element. The name of the code is built upon the verb "uses" and the name of the enumeration. Thus the triple used to say that a _Procurement Procedure is of type Open_ is expressed like this in the OWL-TTL:
 
-*** _:ProcurementProcedure :usesProcurementProcedureType epo-rd:ProcurementProcedureType_, where : is the default prefix representing the ePO ontology and epo-rd: is the prefix reserved for the namespace representing all the codes defined in ePO (eProcurement-specific, to be located in the OP’s Metadata Registry (https://publications.europa.eu/en/web/eu-vocabularies[MDR])).
+*** _:ProcurementProcedure :usesProcurementProcedureType epo-rd:ProcurementProcedureType_, where : is the default prefix representing the ePO ontology and epo-rd: is the prefix reserved for the namespace representing all the codes defined in ePO (eProcurement-specific, to be located in the OPâ€™s Metadata Registry (https://publications.europa.eu/en/web/eu-vocabularies[MDR])).
 
 * Classes associate other classes via "object properties", i.e. directed association arrows ("predicates", from the ontology perspective) that have a class at the origin (the subject of a triple, in the ontology) and another class at the end of the link (the "object" of the triple).
 
 * "Data properties", i.e. links between the Class and more primitive/basic elements, are represented as attributes of the Classes, e.g. Text, Indicator, Date, etc.;
 
-** Data properties define what kind of value the attributes of the classes should have. For example, the class "Procurement Project" has three attributes: Description, ID and Title. Each attribute has one type of data assigned. The descriptions and titles should be expressed as a “Text”, and the ID should be an “Identifier”.
+** Data properties define what kind of value the attributes of the classes should have. For example, the class "Procurement Project" has three attributes: Description, ID and Title. Each attribute has one type of data assigned. The descriptions and titles should be expressed as a â€œTextâ€�, and the ID should be an â€œIdentifierâ€�.
 
 .Procurement Project Attributes
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Project%20Attributes.jpg[Legend, align="center"]
@@ -34,24 +34,21 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 === Procurement Project
 
-.Procurement Project
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Project.jpg[Procurement Project, align="center"]
+.Project Procurement
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Project%20Procurement.png[Project Procurement, align="center"]
 
-1. Procurement is the acquisition by means of a public contract of works, supplies or services by one or more contracting authorities from economic operators chosen by those contracting authorities, whether or not the works, supplies or services are intended for a public purpose. (Directive 2014/24/EU, Article 1(2)).
+Project Procurement is defined in the ePO Glossary as "a set of linked procurement activities".
 
-2. At its inception phase, the Procurement can be thought as a "Procurement Project".
+It makes sense to distinguish the project as an entity in its own, since the localization of the project can be broader than the localization of the single procedures, the project can span a much longer period of time and the object of the procurement project is in general broader that the object of the procedures that are part of it. The project is more than the sum of the procurement procedures, since it describes the value of the investments for the stakeholders and beneficiaries.
 
-3. Procurement Projects are implemented through a Procurement Procedure or through the Lots of a Procurement Procedure.
+For example, an airport is much more than a set of Hangars, a Terminal, a Control Tower, some taxiways and a runway since each of these components would have no value if it is not placed in the coordinated context of the airport.
 
-4. Procurement projects have a purpose which include aspects such as the subject-matter, the place of performance, contract nature, estimated duration, and other elements.
+Possible use cases:
+Public Open Data: the existence of a Procurement Project makes it easier to follow financial flows and public investments, since it makes evident the conceptual links between different procedures - this information would not be available elsewhere in a structured format if we do not let the CA specify that a procedure is launched in the context of some project.
 
-5. The Procurement Project has an estimated value. These estimations are later on confirmed or finally established and reflected in the Contract and announced through the Contract Award Notice.
+Oversight of Public procurement: the existence of a procurement project makes easier to oversight and catch interferences between different procedures that are part of a project but are executed by different contractors. It provides also a connection between procedures that are set up in different periods.
 
-6. The Procurement Project may use  Techniques (see Technique Type).
-
-7. The Procurement Project may use Funds provided by the European Union.
-
-
+Connections between public procurement and funding: procedures that are part of the same EU programme can be put under the same Procurement project, that will act as an umbrella.
 
 === Procurement Procedure
 
@@ -145,7 +142,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 1. In any Procurement Procedure, there is at least one Procuring Entity;
 
-2. Procuring Entities are “Organizations”, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
+2. Procuring Entities are â€œOrganizationsâ€�, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
 
 3. Depending on its nature and main activity a Procuring Entity may be identified simply as a Contracting Authority (general procurement) or as a Contracting Entity pursuing the procurement of gas and heat, electricity, water, transport services, ports and airports, postal services and extraction of oil and gas and exploration for, or extraction of, coal or other solid fuels. A Contracting Entity may in turn be a Contracting Authority, a Public Undertaking or entities with special or exclusive rights (Procuring Entity Type code list);
 
