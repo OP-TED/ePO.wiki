@@ -19,7 +19,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 * "Data properties", i.e. links between the Class and more primitive/basic elements, are represented as attributes of the Classes, e.g. Text, Indicator, Date, etc.;
 
-** Data properties define what kind of value the attributes of the classes should have. For example, the class "Procurement Project" has three attributes: Description, ID and Title. Each attribute has one type of data assigned. The descriptions and titles should be expressed as a â€œTextâ€�, and the ID should be an â€œIdentifierâ€�.
+** Data properties define what kind of value the attributes of the classes should have. For example, the class "Procurement Project" has three attributes: Description, ID and Title. Each attribute has one type of data assigned. The descriptions and titles should be expressed as a Text, and the ID should be an Identifier.
 
 .Procurement Project Attributes
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Project%20Attributes.jpg[Legend, align="center"]
@@ -142,7 +142,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 1. In any Procurement Procedure, there is at least one Procuring Entity;
 
-2. Procuring Entities are â€œOrganizationsâ€�, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
+2. Procuring Entities are Organizations, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
 
 3. Depending on its nature and main activity a Procuring Entity may be identified simply as a Contracting Authority (general procurement) or as a Contracting Entity pursuing the procurement of gas and heat, electricity, water, transport services, ports and airports, postal services and extraction of oil and gas and exploration for, or extraction of, coal or other solid fuels. A Contracting Entity may in turn be a Contracting Authority, a Public Undertaking or entities with special or exclusive rights (Procuring Entity Type code list);
 
