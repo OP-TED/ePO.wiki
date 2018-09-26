@@ -150,7 +150,6 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 5. In these cases, the Procuring Entities participating in the Joint Procurement adopt one role (Procuring Entity Role Type code list), e.g. the lead of the group;
 
-6. Procuring Entities are in general responsible for both the management of the procurement procedure and the purchase.  However, in some cases procuring entities may buy on behalf of other procuring entities or through other procuring entities ("Procuring Entity Role Type").
 
 
 === Economic Operator
