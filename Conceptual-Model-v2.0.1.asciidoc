@@ -5,7 +5,7 @@ The conceptual data model is available as an link:https://github.com/eprocuremen
 The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies. Furthermore, a brief description for each model is provided in order to make it more understandable.
 
 .Legend
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/1_Legend.png[Legend, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img/Legend.PNG[Legend, align="center"]
 
 * Boxes in colour beige are Classes, i.e. main entities of the ontology, like "Procurement Procedure", "Procuring Entity", "Economic Operator", etc.;
 
@@ -19,7 +19,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 * "Data properties", i.e. links between the Class and more primitive/basic elements, are represented as attributes of the Classes, e.g. Text, Indicator, Date, etc.;
 
-** Data properties define what kind of value the attributes of the classes should have. For example, the class "Procurement Project" has three attributes: Description, ID and Title. Each attribute has one type of data assigned. The descriptions and titles should be expressed as a â€œTextâ€�, and the ID should be an â€œIdentifierâ€�.
+** Data properties define what kind of value the attributes of the classes should have. For example, the class "Procurement Project" has three attributes: Description, ID and Title. Each attribute has one type of data assigned. The descriptions and titles should be expressed as a Text, and the ID should be an Identifier.
 
 .Procurement Project Attributes
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Project%20Attributes.jpg[Legend, align="center"]
@@ -50,28 +50,28 @@ Oversight of Public procurement: the existence of a procurement project makes ea
 
 Connections between public procurement and funding: procedures that are part of the same EU programme can be put under the same Procurement project, that will act as an umbrella.
 
-=== Procurement Procedure
+=== Procedure
 
-.Procurement Procedure
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Procedure.jpg[Procurement Procedure, align="center"]
+.Procedure
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procedure.png[Procedure, align="center"]
 
-1. Procurement Procedures is a series of activities leading to the conclusion of a public contract.
+1. Procedures is a series of activities leading to the conclusion of a public contract.
 
 2. Pay attention to the fact that the Procuring Procedure is not directly linked to the Contract. Instead, this connection is made through the Procuring Entities involved in the Procedure. There are different reasons for this: e.g. if no Tenders are submitted for a Procedure, no Contract is issued, which also entails that the link could not be established through the Tender. This also explains why Economic Operator is not directly related to the Procurement Procedure.
 
-3. Different types of Procurement Procedures are carried out according to the EU Legislation (see Procurement Procedure Type).
+3. Different types of Procedures are carried out according to the EU Legislation (see Procurement Procedure Type).
 
-4. Some Procurement Procedures apply specific legal regimes and instruments for the awarding of certain services or the acquisition of designs (see Procurement Regime Type).
+4. Some Procedures apply specific legal regimes and instruments for the awarding of certain services or the acquisition of designs (see Procurement Regime Type).
 
-5. Procurement Procedures are divided in one or more Lots (see diagram Lots).
+5. Procedures are divided in one or more Lots (see diagram Lots).
 
-6. Procurement Procedures usually generate, collect or refer to different documents. Two of the most relevant groups of documents are represented by the classes Procurement Document and Tender Document (see diagram Documents).
+6. Procedures usually generate, collect or refer to different documents. Two of the most relevant groups of documents are represented by the classes Procurement Document and Tender Document (see diagram Documents).
 
-7. All Procurement Procedures are conducted by at least one Procuring Entity, in some cases Procuring Entities carry out join procurement (see diagram Procuring Entity).
+7. All Procedures are conducted by at least one Procuring Entity, in some cases Procuring Entities carry out join procurement (see diagram Procuring Entity).
 
-8. Procurement Procedures may need to refer to certain types of organisations responsible for the management or control of a number of aspects of the procedure, e.g. environmental party, tax party.
+8. Procedures may need to refer to certain types of organisations responsible for the management or control of a number of aspects of the procedure, e.g. environmental party, tax party.
 
-9. In some types of Procurement Procedures (e.g. restricted, competitive with negotiation, other), Procuring Entities may limit the number of candidates accessing the award criteria phase. When this is the case, certain information must be notified by the Procuring Entity, e.g. expected maximum and minimum number of candidates, justification / description of the limitation, etc. (Tender Short List).
+9. In some types of Procedures (e.g. restricted, competitive with negotiation, other), Procuring Entities may limit the number of candidates accessing the award criteria phase. When this is the case, certain information must be notified by the Procuring Entity, e.g. expected maximum and minimum number of candidates, justification / description of the limitation, etc. (Tender Short List).
 
 
 
@@ -142,7 +142,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 1. In any Procurement Procedure, there is at least one Procuring Entity;
 
-2. Procuring Entities are â€œOrganizationsâ€�, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
+2. Procuring Entities are Organizations, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
 
 3. Depending on its nature and main activity a Procuring Entity may be identified simply as a Contracting Authority (general procurement) or as a Contracting Entity pursuing the procurement of gas and heat, electricity, water, transport services, ports and airports, postal services and extraction of oil and gas and exploration for, or extraction of, coal or other solid fuels. A Contracting Entity may in turn be a Contracting Authority, a Public Undertaking or entities with special or exclusive rights (Procuring Entity Type code list);
 
