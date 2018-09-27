@@ -1,7 +1,7 @@
 === Conceptual Models
 
-* link:#overview-[Overview] 
-* link:#project-procurement-[Project Procurement] 
+link:#overview-[Overview] 
+link:#project-procurement-[Project Procurement] 
 * link:#procedure-[Procedure]
 * link:#accelerated-procedure-[Accelerated Procedure]
 * link:#procurement-terms-[Procurement Terms]  
