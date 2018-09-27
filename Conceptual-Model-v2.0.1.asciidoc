@@ -1,3 +1,5 @@
+=== Conceptual Models
+
 * https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#overview[Overview] 
 * https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#classes-and-properties[Classes and properties]
 * https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#project-procurement[Project Procurement] 
@@ -50,16 +52,16 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 ** "_One Lot belongs to one Procurement Procedure_".
 
-== Overview
+== Overview https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 General view of the Classes and relations of the ePO v2.0.1 Ontology. 
 
 .ePO v.2.0.1 - Conceptual Data Model, overview
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Conceptual%20Model%20Overview.jpg[Overview, align="center"]
 
-== Classes and properties
+== Classes and properties https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
-=== Project Procurement
+=== Project Procurement https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Project Procurement
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/ProjectProcurement.png[Project Procurement, align="center"]
@@ -77,7 +79,7 @@ Oversight of Public procurement: the existence of a procurement project makes ea
 
 Connections between public procurement and funding: procedures that are part of the same EU programme can be put under the same Procurement project, that will act as an umbrella.
 
-=== Procedure
+=== Procedure https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Procedure
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procedure.png[Procedure, align="center"]
@@ -102,7 +104,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 
 
-=== Accelerated Procedure
+=== Accelerated Procedure https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Accelerated Procedure
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Accelerated%20Procedure.jpg[Accelerated Procedure, align="center"]
@@ -116,7 +118,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 4. For example see Directive 2014/24/EU Article 27(3) and 28(6).
 
 
-=== Procurement Terms
+=== Procurement Terms https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Procurement Terms
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Terms.jpg[Procurement Terms, align="center"]
@@ -136,7 +138,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 .. Award Terms: conditions and stipulations to determine how the procurement procedure is awarded.
 
 
-=== Lots
+=== Lots https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Lots
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Lots.jpg[Lots, align="center"]
@@ -152,7 +154,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 5. The Procuring Entity apply Selection and Award Criteria to one or more Lots or Group of Lots.
 
 
-=== Instrument and Techniques
+=== Instrument and Techniques https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Instrument and Techniques
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Instrument%20and%20Techniques.jpg[Techniques, align="center"]
@@ -162,7 +164,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 2. Each Technique has its own properties, thus Framework Agreement can be typified, has a duration, its own values, etc.
 
 
-=== Procuring Entity
+=== Procuring Entity https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Procuring Entity
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procuring%20Entity.jpg[Procuring Entity, align="center"]
@@ -179,7 +181,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 
 
-=== Economic Operator
+=== Economic Operator https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Economic Operator
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Economic%20Operator.jpg[Economic Operator, align="center"]
@@ -197,7 +199,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 6. When guarantees are required by the Procuring Entity, Economic Operators may have to provide Financial Account details (e.g. a bank account data).
 
 
-=== Tender
+=== Tender https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Tender
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Tender.jpg[Tender, align="center"]
@@ -211,7 +213,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 4. Procurement Procedures are always considered to have at least one lot.
 
 
-=== Evaluation Result
+=== Evaluation Result https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Evaluation Result
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Evaluation%20Result.jpg[Evaluation Result, align="center"]
@@ -225,7 +227,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 4. In the case of contest design competitions, the board is formed by a Jury, whose decision may be binding for the Procuring Entity (see Evaluation Board Type).
 
 
-=== Contract
+=== Contract https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Contract
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Contract.jpg[Contract, align="center"]
@@ -243,7 +245,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 6. In case the Procurement Procedure uses the Framework Agreement as Technique, the contract refers to it.
 
 
-=== Criterion
+=== Criterion https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Criterion
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Criterion.jpg[Criterion, align="center"]
@@ -271,7 +273,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 11. In the domain of public procurement, exclusion grounds, selection criteria and award criteria are normally based on a specific legal framework (see class Legislation).
 
 
-=== Procurement Criterion
+=== Procurement Criterion https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Procurement Criterion
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Criterion.jpg[Procurement Criterion, align="center"]
@@ -289,7 +291,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 6. This is why the class Award Criterion needs to provide specialised sub-classes for the Criterion Property Group and Criterion Property, as well as the properties linking them.
 
 
-=== Documents
+=== Documents https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Documents
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Documents.jpg[Documents, align="center"]
@@ -317,7 +319,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 11. Contracts can experience minor modifications (Contract Modification), otherwise, they may carry out new Procurement Procedures. Each modification has to be duly identified (see Contract Modification Type) and justified. These Modifications are to be published via Contract Modification Notices.
 
 
-=== Contract Award Notice
+=== Contract Award Notice https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Contract Award Notice
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Contract%20Award%20Notice.jpg[Contract Award Notice, align="center"]
@@ -328,7 +330,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 
 
-=== Data Types
+=== Data Types https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
 .Data Types
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Data%20Types.jpg[Data Types, align="center"]
