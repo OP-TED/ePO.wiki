@@ -168,7 +168,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 .Buyer
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Buyer.jpg[Buyer, align="center"]
 
-Buyeris defined in the ePO Glossary as "Organisation that manages the budget allocated for the procedure and pays for the items being procured.".
+Buyer is defined in the ePO Glossary as "Organisation that manages the budget allocated for the procedure and pays for the items being procured.".
 
 
 === Economic Operator link:#conceptual-model-diagrams[↑]
