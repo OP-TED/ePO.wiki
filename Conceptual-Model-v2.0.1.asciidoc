@@ -164,21 +164,12 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 2. Each Technique has its own properties, thus Framework Agreement can be typified, has a duration, its own values, etc.
 
 
-=== Procuring Entity 
+=== Buyer 
 
-.Procuring Entity
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procuring%20Entity.jpg[Procuring Entity, align="center"]
+.Buyer
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Buyer.jpg[Buyer, align="center"]
 
-1. In any Procurement Procedure, there is at least one Procuring Entity;
-
-2. Procuring Entities are Organizations, appropriately identified and described (IDs, Names, Addresses, Contact Points, etc.);
-
-3. Depending on its nature and main activity a Procuring Entity may be identified simply as a Contracting Authority (general procurement) or as a Contracting Entity pursuing the procurement of gas and heat, electricity, water, transport services, ports and airports, postal services and extraction of oil and gas and exploration for, or extraction of, coal or other solid fuels. A Contracting Entity may in turn be a Contracting Authority, a Public Undertaking or entities with special or exclusive rights (Procuring Entity Type code list);
-
-4. For some Procurement Procedures, a Procuring Entity can join other Procuring Entities (Joint Procurement);
-
-5. In these cases, the Procuring Entities participating in the Joint Procurement adopt one role (Procuring Entity Role Type code list), e.g. the lead of the group;
-
+Buyeris defined in the ePO Glossary as "Organisation that manages the budget allocated for the procedure and pays for the items being procured.".
 
 
 === Economic Operator 
