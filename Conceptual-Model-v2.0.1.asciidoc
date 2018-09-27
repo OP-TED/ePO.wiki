@@ -1,6 +1,6 @@
 === Conceptual Models
 
-* link:#overview[Overview] 
+* link:#overview-[Overview] 
 * https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#classes-and-properties[Classes and properties]
 * https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#project-procurement[Project Procurement] 
 * https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#procedure[Procedure]
