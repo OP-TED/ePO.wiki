@@ -1,7 +1,6 @@
 === Conceptual Models
 
 * link:#overview-[Overview] 
-* link:#classes-and-properties-[Classes and properties]
 * link:#project-procurement-[Project Procurement] 
 * link:#procedure-[Procedure]
 * link:#accelerated-procedure-[Accelerated Procedure]
@@ -59,7 +58,7 @@ General view of the Classes and relations of the ePO v2.0.1 Ontology.
 .ePO v.2.0.1 - Conceptual Data Model, overview
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Conceptual%20Model%20Overview.jpg[Overview, align="center"]
 
-== Classes and properties link:#conceptual-models[↑]
+== Classes and properties
 
 === Project Procurement link:#conceptual-models[↑]
 
