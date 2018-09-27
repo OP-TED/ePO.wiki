@@ -51,7 +51,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 ** "_One Lot belongs to one Procurement Procedure_".
 
-== Overview link:#conceptual-models-diagrams[↑]
+== Overview link:#conceptual-model-diagrams[↑]
 
 General view of the Classes and relations of the ePO v2.0.1 Ontology. 
 
@@ -60,7 +60,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 == Classes and properties
 
-=== Project Procurement link:#conceptual-models-diagrams[↑]
+=== Project Procurement link:#conceptual-model-diagrams[↑]
 
 .Project Procurement
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/ProjectProcurement.png[Project Procurement, align="center"]
@@ -78,7 +78,7 @@ Oversight of Public procurement: the existence of a procurement project makes ea
 
 Connections between public procurement and funding: procedures that are part of the same EU programme can be put under the same Procurement project, that will act as an umbrella.
 
-=== Procedure link:#conceptual-models-diagrams[↑]
+=== Procedure link:#conceptual-model-diagrams[↑]
 
 .Procedure
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procedure.png[Procedure, align="center"]
@@ -103,7 +103,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 
 
-=== Accelerated Procedure link:#conceptual-models-diagrams[↑]
+=== Accelerated Procedure link:#conceptual-model-diagrams[↑]
 
 .Accelerated Procedure
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Accelerated%20Procedure.jpg[Accelerated Procedure, align="center"]
@@ -117,7 +117,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 4. For example see Directive 2014/24/EU Article 27(3) and 28(6).
 
 
-=== Procurement Terms link:#conceptual-models-diagrams[↑]
+=== Procurement Terms link:#conceptual-model-diagrams[↑]
 
 .Procurement Terms
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Terms.jpg[Procurement Terms, align="center"]
@@ -137,7 +137,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 .. Award Terms: conditions and stipulations to determine how the procurement procedure is awarded.
 
 
-=== Lots link:#conceptual-models-diagrams[↑]
+=== Lots link:#conceptual-model-diagrams[↑]
 
 .Lots
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Lots.jpg[Lots, align="center"]
@@ -153,7 +153,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 5. The Procuring Entity apply Selection and Award Criteria to one or more Lots or Group of Lots.
 
 
-=== Instrument and Techniques link:#conceptual-models-diagrams[↑]
+=== Instrument and Techniques link:#conceptual-model-diagrams[↑]
 
 .Instrument and Techniques
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Instrument%20and%20Techniques.jpg[Techniques, align="center"]
@@ -163,7 +163,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 2. Each Technique has its own properties, thus Framework Agreement can be typified, has a duration, its own values, etc.
 
 
-=== Buyer link:#conceptual-models-diagrams[↑]
+=== Buyer link:#conceptual-model-diagrams[↑]
 
 .Buyer
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Buyer.jpg[Buyer, align="center"]
@@ -171,7 +171,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 Buyeris defined in the ePO Glossary as "Organisation that manages the budget allocated for the procedure and pays for the items being procured.".
 
 
-=== Economic Operator link:#conceptual-models-diagrams[↑]
+=== Economic Operator link:#conceptual-model-diagrams[↑]
 
 .Economic Operator
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Economic%20Operator.jpg[Economic Operator, align="center"]
@@ -189,7 +189,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 6. When guarantees are required by the Procuring Entity, Economic Operators may have to provide Financial Account details (e.g. a bank account data).
 
 
-=== Tender link:#conceptual-models-diagrams[↑]
+=== Tender link:#conceptual-model-diagrams[↑]
 
 .Tender
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Tender.jpg[Tender, align="center"]
@@ -203,7 +203,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 4. Procurement Procedures are always considered to have at least one lot.
 
 
-=== Evaluation Result link:#conceptual-models-diagrams[↑]
+=== Evaluation Result link:#conceptual-model-diagrams[↑]
 
 .Evaluation Result
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Evaluation%20Result.jpg[Evaluation Result, align="center"]
@@ -217,7 +217,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 4. In the case of contest design competitions, the board is formed by a Jury, whose decision may be binding for the Procuring Entity (see Evaluation Board Type).
 
 
-=== Contract link:#conceptual-models-diagrams[↑]
+=== Contract link:#conceptual-model-diagrams[↑]
 
 .Contract
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Contract.jpg[Contract, align="center"]
@@ -235,7 +235,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 6. In case the Procurement Procedure uses the Framework Agreement as Technique, the contract refers to it.
 
 
-=== Criterion link:#conceptual-models-diagrams[↑]
+=== Criterion link:#conceptual-model-diagrams[↑]
 
 .Criterion
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Criterion.jpg[Criterion, align="center"]
@@ -263,7 +263,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 11. In the domain of public procurement, exclusion grounds, selection criteria and award criteria are normally based on a specific legal framework (see class Legislation).
 
 
-=== Procurement Criterion link:#conceptual-models-diagrams[↑]
+=== Procurement Criterion link:#conceptual-model-diagrams[↑]
 
 .Procurement Criterion
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Criterion.jpg[Procurement Criterion, align="center"]
@@ -281,7 +281,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 6. This is why the class Award Criterion needs to provide specialised sub-classes for the Criterion Property Group and Criterion Property, as well as the properties linking them.
 
 
-=== Documents link:#conceptual-models-diagrams[↑]
+=== Documents link:#conceptual-model-diagrams[↑]
 
 .Documents
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Documents.jpg[Documents, align="center"]
@@ -309,7 +309,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 11. Contracts can experience minor modifications (Contract Modification), otherwise, they may carry out new Procurement Procedures. Each modification has to be duly identified (see Contract Modification Type) and justified. These Modifications are to be published via Contract Modification Notices.
 
 
-=== Contract Award Notice link:#conceptual-models-diagrams[↑]
+=== Contract Award Notice link:#conceptual-model-diagrams[↑]
 
 .Contract Award Notice
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Contract%20Award%20Notice.jpg[Contract Award Notice, align="center"]
@@ -320,7 +320,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 
 
-=== Data Types link:#conceptual-models-diagrams[↑]
+=== Data Types link:#conceptual-model-diagrams[↑]
 
 .Data Types
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Data%20Types.jpg[Data Types, align="center"]
