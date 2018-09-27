@@ -52,14 +52,14 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 ** "_One Lot belongs to one Procurement Procedure_".
 
-== Overview link::https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
+== Overview https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#conceptual-models[↑]
 
 General view of the Classes and relations of the ePO v2.0.1 Ontology. 
 
 .ePO v.2.0.1 - Conceptual Data Model, overview
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Conceptual%20Model%20Overview.jpg[Overview, align="center"]
 
-== Classes and properties https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
+== Classes and properties 
 
 === Project Procurement https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1#coneptual-models[↑]
 
