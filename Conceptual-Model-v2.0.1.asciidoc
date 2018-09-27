@@ -8,7 +8,7 @@
 * link:#procurement-terms-[Procurement Terms]  
 * link:#lots-[Lots]
 * link:#instrument-and-techniques-[Instrument and Techniques]
-* link:#procuring-entity-[Procuring Entity]
+* link:#buyer-[Buyer]
 * link:#economic-operator-[Economic Operator]
 * link:#tender-[Tender]
 * link:#evaluation-result-[Evaluation Result]
