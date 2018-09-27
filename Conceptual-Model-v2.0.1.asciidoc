@@ -52,7 +52,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 ** "_One Lot belongs to one Procurement Procedure_".
 
-== Overview 
+== Overview link:[↑]
 
 General view of the Classes and relations of the ePO v2.0.1 Ontology. 
 
