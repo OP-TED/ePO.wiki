@@ -1,23 +1,22 @@
 === Conceptual Model Diagrams
 
-* link:#overview-[Overview] 
-* link:#project-procurement-[Project Procurement] 
-* link:#procedure-[Procedure]
+* link:#overview-[Overview]
 * link:#accelerated-procedure-[Accelerated Procedure]
-* link:#procurement-terms-[Procurement Terms]  
-* link:#lots-[Lots]
-* link:#instrument-and-techniques-[Instrument and Techniques]
 * link:#buyer-[Buyer]
-* link:#economic-operator-[Economic Operator]
-* link:#tender-[Tender]
-* link:#evaluation-result-[Evaluation Result]
 * link:#contract-[Contract]
-* link:#criterion-[Criterion]
-* link:#procurement-criterion-[Procurement Criterion]
-* link:#documents-[Documents]
 * link:#contract-award-notice-[Contract Award Notice]
+* link:#criterion-[Criterion]
 * link:#data-types-[Data Types]
-
+* link:#documents-[Documents]
+* link:#economic-operator-[Economic Operator]
+* link:#evaluation-result-[Evaluation Result]
+* link:#instrument-and-techniques-[Instrument and Techniques]
+* link:#lots-[Lots]
+* link:#procedure-[Procedure]
+* link:#procurement-criterion-[Procurement Criterion]
+* link:#procurement-terms-[Procurement Terms]   
+* link:#project-procurement-[Project Procurement] 
+* link:#tender-[Tender]
 
 The figure below provides a general view of the Classes and relations of the ePO v2.0.1 Ontology. As well as the previous version, this version focuses on e-Notification and e-Access.   
 
