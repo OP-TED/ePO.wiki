@@ -1,6 +1,6 @@
 ## **Glossary**  
 
-* [ePO Glossary (spread-sheet)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary_v150.xlsx)
+* [ePO Glossary (spread-sheet)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary.xlsx)
 * [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
 * [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
 * [Improve term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=improve_template.md&labels=glossary&title=GLOSSARY+-)
@@ -32,17 +32,25 @@
 
 * [CM - v2.0.0](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
 
-* [CM - Images](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img) 
+* [CM - Images (v2.0.0)](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img) 
 
-* [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---XMI)
+* [CM - XMI file (v2.0.0)](https://github.com/eprocurementontology/eprocurementontology/wiki/CM---XMI)
 
-* [CM - v2.0.1 (revision)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.1.eap)
+* [CM - EA file (v2.0.0)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.0.eap)
+
+* [CM - v2.0.1 (under revision)](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
+
+* [CM - Images (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1)
+
+* [CM - XMI file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.1.xml)
+
+* [CM - EA file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.1.eap)
 
 **OWL** 
 
 * [OWL-TTL](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/05_Implementation/ttl)
 
-* [SPARQL End-point](http://34.249.1.15:7200/sparql)
+* [SPARQL End-point](https://github.com/eprocurementontology/eprocurementontology/wiki/SPARQL-End-point)
 
 **Proof of Concept** 
 
@@ -61,7 +69,7 @@
 ### **Working Group Meetings**
 
 * **20180614**
-	* 7th WGM Report
+	* [7th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/7th_WGM/Report%20on%20the%207th%20eProcurement%20WG%20meeting_v4.pdf)
 	* [7th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/7th_WGM/AO10649_ePO_WGM7_20180621.pdf)
 
 * **20180516**
