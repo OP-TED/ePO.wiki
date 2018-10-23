@@ -18,6 +18,10 @@
 
 ### **Development**
 
+**Online documentation**
+
+* [Development Report](https://eprocurementontology.github.io/index.html)
+
 **Information requirements**
 
 * [Information requirements](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v2.0.0)
