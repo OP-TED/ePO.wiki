@@ -62,7 +62,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Project Procurement link:#conceptual-model-diagrams[↑]
 
 .Project Procurement
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/ProjectProcurement.png[Project Procurement, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Project%20Procurement.jpg[Project Procurement, align="center"]
 
 Project Procurement is defined in the ePO Glossary as "a set of linked procurement activities".
 
