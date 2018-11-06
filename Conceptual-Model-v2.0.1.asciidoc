@@ -80,7 +80,7 @@ Connections between public procurement and funding: procedures that are part of 
 === Procedure link:#conceptual-model-diagrams[↑]
 
 .Procedure
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procedure.png[Procedure, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procedure.jpg[Procedure, align="center"]
 
 1. Procedures is a series of activities leading to the conclusion of a public contract.
 
