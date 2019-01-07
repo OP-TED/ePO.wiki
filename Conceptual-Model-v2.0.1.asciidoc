@@ -55,7 +55,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 General view of the Classes and relations of the ePO v2.0.1 Ontology. 
 
 .ePO v.2.0.1 - Conceptual Data Model, overview
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Conceptual%20Model%20Overview.jpg[Overview, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/ePO%20Overview.jpg[Overview, align="center"]
 
 == Classes and properties
 
