@@ -102,20 +102,6 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 
 
 
-=== Accelerated Procedure link:#conceptual-model-diagrams[↑]
-
-.Accelerated Procedure
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Accelerated%20Procedure.jpg[Accelerated Procedure, align="center"]
-
-1. An accelerated procedure takes place when the time limits within the procedure are reduced.
-
-2. Time limits can be reduced due to as state of urgency (Accelerated Procedure Justification Type) in which case a justification must be provided (Accelerated Procedure Further Justification).  
-
-3. They can also be reduced by a Prior Information Notice (PIN) published specifically for reducing the time limits.
-
-4. For example see Directive 2014/24/EU Article 27(3) and 28(6).
-
-
 === Procurement Terms link:#conceptual-model-diagrams[↑]
 
 .Procurement Terms
