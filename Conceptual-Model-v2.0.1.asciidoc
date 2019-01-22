@@ -1,7 +1,6 @@
 === Conceptual Model Diagrams
 
 * link:#overview-[Overview]
-* link:#accelerated-procedure-[Accelerated Procedure]
 * link:#buyer-[Buyer]
 * link:#contract-[Contract]
 * link:#contract-award-notice-[Contract Award Notice]
