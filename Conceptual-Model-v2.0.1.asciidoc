@@ -140,7 +140,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Instrument and Techniques link:#conceptual-model-diagrams[↑]
 
 .Instrument and Techniques
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Instrument%20and%20Techniques.jpg[Techniques, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Techniques%20and%20Instruments.jpg[Techniques, align="center"]
 
 1. Techniques are specific methods of carrying out a purchase. E.g. Framework Agreement, e-Auction or Dynamic Purchase System.
 
