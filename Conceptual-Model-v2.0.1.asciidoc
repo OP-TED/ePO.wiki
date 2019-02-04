@@ -9,7 +9,7 @@
 * link:#documents-[Documents]
 * link:#economic-operator-[Economic Operator]
 * link:#evaluation-result-[Evaluation Result]
-* link:#instrument-and-techniques-[Instrument and Techniques]
+* link:#techniques-and-instruments-[Techniques and Instruments]
 * link:#lots-[Lots]
 * link:#procedure-[Procedure]
 * link:#procurement-criterion-[Procurement Criterion]
@@ -137,9 +137,9 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 5. The Procuring Entity apply Selection and Award Criteria to one or more Lots or Group of Lots.
 
 
-=== Instrument and Techniques link:#conceptual-model-diagrams[↑]
+=== Techniques and Instruments link:#conceptual-model-diagrams[↑]
 
-.Instrument and Techniques
+.Techniques and Instruments
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Techniques%20and%20Instruments.jpg[Techniques, align="center"]
 
 1. Techniques are specific methods of carrying out a purchase. E.g. Framework Agreement, e-Auction or Dynamic Purchase System.
