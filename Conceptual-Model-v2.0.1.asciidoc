@@ -5,7 +5,6 @@
 * link:#contract-[Contract]
 * link:#contract-award-notice-[Contract Award Notice]
 * link:#criterion-[Criterion]
-* link:#data-types-[Data Types]
 * link:#documents-[Documents]
 * link:#economic-operator-[Economic Operator]
 * link:#evaluation-result-[Evaluation Result]
@@ -16,6 +15,7 @@
 * link:#project-procurement-[Project Procurement] 
 * link:#techniques-and-instruments-[Techniques and Instruments]
 * link:#tender-[Tender]
+* link:#data-types-[Data Types]
 
 The figure below provides a general view of the Classes and relations of the ePO v2.0.1 Ontology. As well as the previous version, this version focuses on e-Notification and e-Access.   
 
@@ -121,12 +121,6 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 10. The responses to one Criterion may be supported by one or more evidences (property "provides evidence"). This evidence might have to be based on a template specified by the Procuring Entity (property "base on evidence template"). The fact that one individual of an evidence is linked to one Criterion does not preclude the possibility of linking this same individual (or instance) to other Criteria.
 
 11. In the domain of public procurement, exclusion grounds, selection criteria and award criteria are normally based on a specific legal framework (see class Legislation).
-
-
-=== Data Types link:#conceptual-model-diagrams[↑]
-
-.Data Types
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Data%20Types.jpg[Data Types, align="center"]
 
 
 === Documents link:#conceptual-model-diagrams[↑]
@@ -308,3 +302,10 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 3. In Procurement Procedures divided into Lots, one Economic Operator submits one  Tender.  The tender specifies to which Lots it applies.
 
 4. Procurement Procedures are always considered to have at least one lot.
+
+
+=== Data Types link:#conceptual-model-diagrams[↑]
+
+.Data Types
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Data%20Types.jpg[Data Types, align="center"]
+
