@@ -192,6 +192,12 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 4. In the case of contest design competitions, the board is formed by a Jury, whose decision may be binding for the Procuring Entity (see Evaluation Board Type).
 
 
+=== Framework Agreement Terms link:#conceptual-model-diagrams[↑]
+
+.Framework Agreement Terms
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Framework%20Agreement%20Terms.jpg[Framework Agreements Terms, align="center"]
+
+
 === Lots link:#conceptual-model-diagrams[↑]
 
 .Lots
