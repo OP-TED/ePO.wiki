@@ -1,6 +1,7 @@
 === Conceptual Model Diagrams
 
 * link:#overview-[Overview]
+* link:#access-tool-[Access Tool]
 * link:#buyer-[Buyer]
 * link:#contract-[Contract]
 * link:#contract-award-notice-[Contract Award Notice]
@@ -8,6 +9,7 @@
 * link:#documents-[Documents]
 * link:#economic-operator-[Economic Operator]
 * link:#evaluation-result-[Evaluation Result]
+* link:#framework-agreement-terms-[Framework Agreement Terms]
 * link:#lots-[Lots]
 * link:#procedure-[Procedure]
 * link:#procurement-criterion-[Procurement Criterion]
@@ -57,6 +59,13 @@ General view of the Classes and relations of the ePO v2.0.1 Ontology.
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/ePO%20Overview.jpg[Overview, align="center"]
 
 == Classes and properties
+
+=== Access Tool link:#conceptual-model-diagrams[↑]
+
+.Access Tool
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Access%20Tool.jpg[Access Tool, align="center"]
+
+Access Tool is defined in the ePO Glossary as "Software solutions and electronic devices for communication and exchange of information between contracting authorities and economic operators".
 
 
 === Buyer link:#conceptual-model-diagrams[↑]
