@@ -1,13 +1,13 @@
 === Conceptual Model Diagrams
 
 * link:#overview-[Overview]
-* link:#access-tool-[Access Tool]
 * link:#buyer-[Buyer]
 * link:#contract-[Contract]
 * link:#contract-award-notice-[Contract Award Notice]
 * link:#criterion-[Criterion]
 * link:#documents-[Documents]
 * link:#economic-operator-[Economic Operator]
+* link:#electronic-means-of-communication-[Electronic Means of Communication]
 * link:#evaluation-result-[Evaluation Result]
 * link:#framework-agreement-terms-[Framework Agreement Terms]
 * link:#lots-[Lots]
@@ -59,13 +59,6 @@ General view of the Classes and relations of the ePO v2.0.1 Ontology.
 image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/ePO%20Overview.jpg[Overview, align="center"]
 
 == Classes and properties
-
-=== Access Tool link:#conceptual-model-diagrams[↑]
-
-.Access Tool
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Access%20Tool.jpg[Access Tool, align="center"]
-
-Access Tool is defined in the ePO Glossary as "Software solutions and electronic devices for communication and exchange of information between contracting authorities and economic operators".
 
 
 === Buyer link:#conceptual-model-diagrams[↑]
@@ -176,6 +169,14 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 5. Tenderers may rely on other Economic Operator that are subcontractors but not tenderers.
 
 6. When guarantees are required by the Procuring Entity, Economic Operators may have to provide Financial Account details (e.g. a bank account data).
+
+
+=== Electronic Means of Communication link:#conceptual-model-diagrams[↑]
+
+.Electronic Means of Communication
+image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Electronic%20Means%20of%20Communication.jpg[Electronic Means of Communication, align="center"]
+
+Electronic Means of Communication is defined in the ePO Glossary as "Software solutions and electronic devices for communication and exchange of information between contracting authorities and economic operators".
 
 
 === Evaluation Result link:#conceptual-model-diagrams[↑]
