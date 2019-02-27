@@ -22,11 +22,10 @@ In the following [document](https://github.com/eprocurementontology/eprocurement
 * [Call for Expression of Interest](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA127.htm)
 
 # D[↑](#concepts)
-* [Dynamic Purchasing System (DPS)](https://eprocurementontology.github.io/CDM_Report/HTML%20report/index.htm)
+* [Dynamic Purchasing System (DPS)](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA152.htm)
 
 # E[↑](#concepts)
-* [eAuction](https://eprocurementontology.github.io/CDM_Report/HTML%20report/index.htm)
-* [eCatalogue](https://eprocurementontology.github.io/CDM_Report/HTML%20report/index.htm)
+* [eAuction](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA153.htm)
 
 # F[↑](#concepts)
 * [Financial Account](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA175.htm)
