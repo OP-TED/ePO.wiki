@@ -68,7 +68,8 @@
 ### **Working Group Meetings**
 
 * **20190212**
-	* [8th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/8th%20WGM/8th%20working%20group%20meeting.pptx)
+     * [8th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/8th%20WGM/Report%20on%20the%208th%20eProcurement%20WG%20meeting.pdf)
+     * [8th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/8th%20WGM/8th%20working%20group%20meeting.pptx)
      * [8th Workshop-on-eSubmissioneEvaluation.v2.0.](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/8th%20WGM/Workshop-on-eSubmissioneEvaluation.v2.0.pptx)
      * [8th eForms_Ontology Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/8th%20WGM/eForms_Ontology_J_Hercher.pptx)
 
