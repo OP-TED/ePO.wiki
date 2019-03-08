@@ -43,7 +43,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 ** Data properties define what kind of value the attributes of the classes should have. For example, the class "Procurement Project" has three attributes: Description, ID and Title. Each attribute has one type of data assigned. The descriptions and titles should be expressed as a Text, and the ID should be an Identifier.
 
 .Project Procurement Attributes
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Project%20Attributes.jpg[Legend, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement%20Project%20Attributes.jpg[Legend, align="center"]
 
 * Associations between Classes are represented as unidirectional arrows to keep the diagrams simple. However, when the association is bi-directional it is indicated with two predicates and the second one is enclosed with parenthesis "()". In the OWL-TTL these are declared as "inverse" properties. Examples: "_Procurement Procedure includes lots (belongs to) Lots_", in the diagram, is to be read as:
 
@@ -56,7 +56,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 General view of the Classes and relations of the ePO v2.0.1 Ontology. 
 
 .ePO v.2.0.1 - Conceptual Data Model, overview
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/ePO%20Overview.jpg[Overview, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/ePO%20Overview.jpg[Overview, align="center"]
 
 == Classes and properties
 
@@ -64,7 +64,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Buyer link:#conceptual-model-diagrams[↑]
 
 .Buyer
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Buyer.jpg[Buyer, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Buyer.jpg[Buyer, align="center"]
 
 Buyer is defined in the ePO Glossary as "Organisation that manages the budget allocated for the procedure and pays for the items being procured.".
 
@@ -72,7 +72,7 @@ Buyer is defined in the ePO Glossary as "Organisation that manages the budget al
 === Contract link:#conceptual-model-diagrams[↑]
 
 .Contract
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Contract.jpg[Contract, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Contract.jpg[Contract, align="center"]
 
 1. One of the activities that take place in the Procurement Procedure life-cycle is the evaluation of Tenderers and Tenders, and the awarding of a contract to one or more Tenderer. The awarded Tenderer(s) is the "Winner(s)".
 
@@ -90,7 +90,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Contract Award Notice link:#conceptual-model-diagrams[↑]
 
 .Contract Award Notice
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Contract%20Award%20Notice.jpg[Contract Award Notice, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Contract%20Award%20Notice.jpg[Contract Award Notice, align="center"]
 
 1. Procuring Entities shall publish the award of a contract by means of Contract Award Notices.
 
@@ -100,7 +100,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Criterion link:#conceptual-model-diagrams[↑]
 
 .Criterion
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Criterion.jpg[Criterion, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Criterion.jpg[Criterion, align="center"]
 
 1. Criterion is a generic business-agnostic class. This eProcurement ontology (ePO) uses this as a base class to extend Award Criterion, Exclusion Grounds and Selection Criterion (see the rest of diagrams about criteria for details).
 
@@ -128,7 +128,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Documents link:#conceptual-model-diagrams[↑]
 
 .Documents
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Documents.jpg[Documents, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Documents.jpg[Documents, align="center"]
 
 1. The ePO sees Documents as aggregators of the business domain data. In other words, the content of a Document are individuals that exist in the data graphs. A such (aggregators of individuals) they are ideal artifacts for the interoperability.
 
@@ -156,7 +156,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Economic Operator link:#conceptual-model-diagrams[↑]
 
 .Economic Operator
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Economic%20Operator.jpg[Economic Operator, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Economic%20Operator.jpg[Economic Operator, align="center"]
 
 1. An Economic Operator is an organisation.
 
@@ -174,7 +174,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Electronic Means of Communication link:#conceptual-model-diagrams[↑]
 
 .Electronic Means of Communication
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Electronic%20Means%20of%20Communication.jpg[Electronic Means of Communication, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Electronic%20Means%20of%20Communication.jpg[Electronic Means of Communication, align="center"]
 
 Electronic Means of Communication is defined in the ePO Glossary as "Software solutions and electronic devices for communication and exchange of information between contracting authorities and economic operators".
 
@@ -182,7 +182,7 @@ Electronic Means of Communication is defined in the ePO Glossary as "Software so
 === Evaluation Result link:#conceptual-model-diagrams[↑]
 
 .Evaluation Result
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Evaluation%20Result.jpg[Evaluation Result, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Evaluation%20Result.jpg[Evaluation Result, align="center"]
 
 1. The Evaluation Result is presented in the form of a report showing the assessment of the tenders by the evaluation board.
 
@@ -196,13 +196,13 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Framework Agreement Terms link:#conceptual-model-diagrams[↑]
 
 .Framework Agreement Terms
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Framework%20Agreement%20Terms.jpg[Framework Agreements Terms, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Framework%20Agreement%20Terms.jpg[Framework Agreements Terms, align="center"]
 
 
 === Lots link:#conceptual-model-diagrams[↑]
 
 .Lots
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Lots.jpg[Lots, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Lots.jpg[Lots, align="center"]
 
 1. A Lot is one of the parts into which a Procurement Procedure is divided.
 
@@ -218,7 +218,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Procedure link:#conceptual-model-diagrams[↑]
 
 .Procedure
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procedure.jpg[Procedure, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Procedure.jpg[Procedure, align="center"]
 
 1. Procedures is a series of activities leading to the conclusion of a public contract.
 
@@ -242,7 +242,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Procurement Criterion link:#conceptual-model-diagrams[↑]
 
 .Procurement Criterion
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Criterion.jpg[Procurement Criterion, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement%20Criterion.jpg[Procurement Criterion, align="center"]
 
 1. Award Criteria are used to evaluate Tenders. They may include the best price-quality ratio, including qualitative, environmental and/or social aspects, linked to the subject-matter of the public contract in question.
 
@@ -260,7 +260,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Procurement Terms link:#conceptual-model-diagrams[↑]
 
 .Procurement Terms
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Procurement%20Terms.jpg[Procurement Terms, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Procurement%20Terms.jpg[Procurement Terms, align="center"]
 
 1. The Procurement Terms are "conditions or stipulations established by the Procuring  Entity:
 
@@ -280,7 +280,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Project Procurement link:#conceptual-model-diagrams[↑]
 
 .Project Procurement
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Project%20Procurement%20.jpg[Project Procurement, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Project%20Procurement%20.jpg[Project Procurement, align="center"]
 
 Project Procurement is defined in the ePO Glossary as "a set of linked procurement activities".
 
@@ -299,7 +299,7 @@ Connections between public procurement and funding: procedures that are part of 
 === Techniques and Instruments link:#conceptual-model-diagrams[↑]
 
 .Techniques and Instruments
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Techniques%20and%20Instruments.jpg[Techniques, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Techniques%20and%20Instruments.jpg[Techniques, align="center"]
 
 1. Techniques are specific methods of carrying out a purchase. E.g. Framework Agreement, e-Auction or Dynamic Purchase System.
 
@@ -309,7 +309,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Tender link:#conceptual-model-diagrams[↑]
 
 .Tender
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Tender.jpg[Tender, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Tender.jpg[Tender, align="center"]
 
 1. Tenders are submitted by Tenderers, who are Economic Operators.
 
@@ -323,5 +323,5 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/master/
 === Data Types link:#conceptual-model-diagrams[↑]
 
 .Data Types
-image::https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1/Data%20Types.jpg[Data Types, align="center"]
+image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Data%20Types.jpg[Data Types, align="center"]
 
