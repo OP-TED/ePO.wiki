@@ -40,11 +40,11 @@
 
 * [CM - v2.0.1 (under revision)](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
 
-* [CM - Images (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/img_v2.0.1)
+* [CM - Images (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img)
 
-* [CM - XMI file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.1.xml)
+* [CM - XMI file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM_v2.0.1.xml)
 
-* [CM - EA file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.1.eap)
+* [CM - EA file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM.eap)
 
 **OWL** 
 
