@@ -4,7 +4,7 @@
 
 * [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary-v2.0.1)
 
-###Development
+### Development
 
 **Conceptual Model (CM)**
 
