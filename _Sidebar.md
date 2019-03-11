@@ -1,13 +1,3 @@
-## **Glossary**  
-
-* [ePO Glossary (spread-sheet)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary.xlsx)
-* [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
-* [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
-* [Improve term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=improve_template.md&labels=glossary&title=GLOSSARY+-)
-* [Add new term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
-
-***
-
 ## [**ePO v2.0.1**](https://github.com/eprocurementontology/eprocurementontology/wiki)
 
 **Conceptual Model (CM)**
@@ -26,6 +16,14 @@
 
 <details><summary>see more</summary>
 <p>
+
+### Glossary 
+
+* [ePO Glossary (spread-sheet)](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/02_IR_DED/eProcurement_glossary.xlsx)
+* [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary)
+* [Glossary management](https://github.com/eprocurementontology/eprocurementontology/wiki/Glossary-Management)
+* [Improve term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=improve_template.md&labels=glossary&title=GLOSSARY+-)
+* [Add new term and definition](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
 
 ### Specification
 
