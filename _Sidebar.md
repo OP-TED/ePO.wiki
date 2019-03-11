@@ -1,5 +1,11 @@
 ## [**ePO v2.0.1**](https://github.com/eprocurementontology/eprocurementontology/wiki)
 
+### Glossary
+
+* [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary-v2.0.1)
+
+###Development
+
 **Conceptual Model (CM)**
 
 * [CM - v2.0.1 (under revision)](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
