@@ -21,7 +21,7 @@
 
 The figure below provides a general view of the Classes and relations of the ePO v2.0.1 Ontology. As well as the previous version, this version focuses on e-Notification and e-Access.   
 
-The conceptual data model is available as an link:https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/03_Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM_v2.0.1.eap[Enterprise Architect] project file (version 2.0.1) under revision by the Working Group.
+The conceptual data model is available as an link:https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM.eap[Enterprise Architect] project file (version 2.0.1) under revision by the Working Group and in link:https://eprocurementontology.github.io/CDM_Report/HTML%20report/index.htm[HTML] version.
 
 The subsections below provide further details on key Classes of the ePO and about how these Classes relate to other Ontologies. Furthermore, a brief description for each model is provided in order to make it more understandable.
 
