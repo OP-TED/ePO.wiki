@@ -16,7 +16,7 @@
 
 ***
 
-## [**ePO v2.0.0**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+## [**ePO v2.0.0**](https://eprocurementontology.github.io/release_notes.html#version-2-0-0-2018)
 
 <details><summary>see more</summary>
 <p>
