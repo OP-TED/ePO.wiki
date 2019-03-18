@@ -320,7 +320,7 @@ image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/
 4. Procurement Procedures are always considered to have at least one lot.
 
 
-=== link:https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA9.htmData Types] link:#conceptual-model-diagrams[↑]
+=== link:https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA9.htm[Data Types] link:#conceptual-model-diagrams[↑]
 
 .Data Types
 image::https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/img/Data%20Types.jpg[Data Types, align="center"]
