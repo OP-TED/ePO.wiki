@@ -75,16 +75,6 @@
 
 * [Add a new competency question](https://github.com/eprocurementontology/eprocurementontology/issues/new?template=new_competency_question.md&labels=new%20competency%20question&title=COMPETENCY+QUESTION+-)
 
-### **Project management**
-
-* [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
-
-* [Methodology](https://github.com/eprocurementontology/eprocurementontology/wiki/Methodology)
-
-* [Tools](https://github.com/eprocurementontology/eprocurementontology/wiki/Tools)
-
-  * [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
-
 </p>
 </details>
 	
