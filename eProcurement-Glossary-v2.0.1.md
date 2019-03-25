@@ -28,7 +28,7 @@ _Please review the proposed definitions, as well as the link of each concept wit
 * [Contract Award Notice](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA138.htm)
 * [Contract Conditions](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA139.htm)
 * [Contract Modification](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA140.htm)
-* [Contract Modification Notice](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA141.htm
+* [Contract Modification Notice](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA141.htm)
 * [Contract Notice](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA143.htm)
 * [Contract Template](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA144.htm)
 * [Contract Terms](https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA3/EA145.htm)
