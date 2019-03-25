@@ -23,7 +23,7 @@
 * link:https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA43.htm[Tender]
 * link:https://eprocurementontology.github.io/CDM_Report/HTML%20report/EARoot/EA1/EA9.htm[Data Types]
 
-==== Information of interest
+==== Relevant Information
 
 The figure below provides a general view of the Classes and relations of the ePO v2.0.1 Ontology. As well as the previous version, this version focuses on e-Notification and e-Access.   
 
