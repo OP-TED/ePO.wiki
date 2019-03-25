@@ -161,3 +161,17 @@
 	* [4th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/4th_WGM/AO10649_ePO_WGM4_20180223_v1_4.pdf)
 </p>
 </details>
+
+### **Project management**
+<details><summary>see more</summary>
+<p>
+
+* [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
+
+* [Methodology](https://github.com/eprocurementontology/eprocurementontology/wiki/Methodology)
+
+* [Tools](https://github.com/eprocurementontology/eprocurementontology/wiki/Tools)
+
+  * [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
+</p>
+</details>
