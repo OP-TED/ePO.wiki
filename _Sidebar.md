@@ -78,7 +78,7 @@
 	
 ***
 
-## [**ePO - v1.00**](https://github.com/eprocurementontology/eprocurementontology/wiki/Welcome-to-the-ePO-v1.00-Wiki!)
+## [**ePO - v1.00**](https://github.com/eprocurementontology/eprocurementontology/wiki/ePO-Wiki-v1.0.0)
 
 <details><summary>see more</summary>
 <p>
