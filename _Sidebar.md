@@ -14,7 +14,7 @@
 
 ***
 
-## [**ePO v2.0.0**](https://github.com/eprocurementontology/eprocurementontology/wiki/Home-v2.0.0)
+## [**ePO v2.0.0**](https://github.com/eprocurementontology/eprocurementontology/wiki/ePO-Wiki-v2.0.0)
 
 <details><summary>see more</summary>
 <p>
