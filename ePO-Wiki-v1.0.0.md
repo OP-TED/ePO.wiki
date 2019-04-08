@@ -15,4 +15,4 @@ The landscaping report on policy support for e-Procurement is available [here](h
 
 The OWL file created from the current data model is available from the [main page](https://github.com/eprocurementontology/eprocurementontology) of this GitHub repository or [here](https://github.com/eprocurementontology/eprocurementontology/blob/master/eproc_v0.6.owl).
 
-[**Release Notes**](https://eprocurementontology.github.io/release_notes.html#version-1-00-2017)
+[**Release Notes v1.0.0**](https://eprocurementontology.github.io/release_notes.html#version-1-00-2017)
