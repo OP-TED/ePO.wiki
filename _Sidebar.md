@@ -3,7 +3,7 @@
 ### Glossary
 
 * [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary-v2.0.1)
-* [Working Group Follow up](https://github.com/eprocurementontology/eprocurementontology/wiki/Working-Group-Follow-up)
+* [Working Group Follow-up](https://github.com/eprocurementontology/eprocurementontology/wiki/Working-Group-Follow-up)
 
 ### Conceptual Model (CM)
 
