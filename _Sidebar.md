@@ -14,7 +14,7 @@
 
 ***
 
-## **Working Group Meetings**
+## [**Working Group Meetings**](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/08-Project%20Management/WGM%20Reports)
 
 <details><summary>see more</summary>
 <p>
