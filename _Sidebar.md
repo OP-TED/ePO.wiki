@@ -58,6 +58,10 @@
 </p>
 </details>
 
+### **Development**
+
+* [Development Report](https://eprocurementontology.github.io/index.html)
+
 ***
 
 **Use Cases**
