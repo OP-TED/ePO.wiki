@@ -61,8 +61,12 @@
 </details>
 
 ### **Development**
+<details><summary>see more</summary>
+<p>
 
 * [Development Report](https://eprocurementontology.github.io/index.html)
+</p>
+</details>
 
 ***
 
