@@ -14,7 +14,8 @@
 
 ***
 
-### **Working Group Meetings**
+## **Working Group Meetings**
+
 <details><summary>see more</summary>
 <p>
 
@@ -44,7 +45,8 @@
 
 ***
 
-### **Project management**
+## **Project management**
+
 <details><summary>see more</summary>
 <p>
 
@@ -65,6 +67,7 @@
 ***
 
 **Use Cases**
+
 <details><summary>see more</summary>
 <p>
 
