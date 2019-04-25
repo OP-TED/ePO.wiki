@@ -60,8 +60,6 @@
 <details><summary>see more</summary>
 <p>
 
-* [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
-
 * [Methodology](https://github.com/eprocurementontology/eprocurementontology/wiki/Methodology)
 
 * [Tools](https://github.com/eprocurementontology/eprocurementontology/wiki/Tools)
@@ -103,6 +101,8 @@
 
 <details><summary>see more</summary>
 <p>
+
+### [Milestones](https://github.com/eprocurementontology/eprocurementontology/wiki/Milestones)
 
 ### Glossary 
 
