@@ -47,6 +47,9 @@
 
 * **20170426**
 	* [2nd WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/2nd_WGM/Report%20Second%20WG%20meeting%202017-04-26.docx)
+
+* **20170323**
+	* [1st WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/1st_WGM/Report_First%20WG%20meeting%202017-03-23.docx)
 </p>
 </details>
 
