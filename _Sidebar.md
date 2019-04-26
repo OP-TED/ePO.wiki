@@ -91,8 +91,6 @@
 
 * [Use case 4: Analyzing eProcurement procedures](https://github.com/eprocurementontology/eprocurementontology/wiki/Use--ase-4.-Analyzing-eProcurement-procedures)
 
-* [Use case 5: Transparency and monitoring](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Transparency-and-Monitoring)
-
 * [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 </p>
 </details>
