@@ -2,7 +2,8 @@
 
 The following list of eProcurement concepts have been detected through an analysis of the new procurement forms ([eForms](https://github.com/eForms/eForms/blob/master/README.md)) to be used soon by all tenderers in the EU. eForms are one of the actions in the Single Market Strategy, where the European Commission has 6 committed to "facilitate the collection, consolidation, management and analysis of procurement data, supporting Member States’ efforts towards better governance in public procurement. [Consult the HTLM version](https://eprocurementontology.github.io/CDM_Report/HTML/index.htm)
 
-### Dowload [here](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx) the ePO Glossary
+#### Dowload [here](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx) the ePO Glossary
+
 
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) H [I](#i) [J](#j) K [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) X Y Z
 
