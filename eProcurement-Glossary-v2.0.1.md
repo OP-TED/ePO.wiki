@@ -22,7 +22,7 @@ The following list of eProcurement concepts have been detected through an analys
 
 # C[↑](#concepts)
 * [Call for Competition](hhttps://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA3/EA133.htm)
-* [Call for Expression of Interest]https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA3/EA134.htm)
+* [Call for Expression of Interest](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA3/EA134.htm)
 * [Candidate Short List](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA3/EA135.htm)
 * [Central Purchasing Body](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA3/EA136.htm)
 * [Contact Point](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA7/EA279.htm)
