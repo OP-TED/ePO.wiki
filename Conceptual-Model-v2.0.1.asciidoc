@@ -21,6 +21,7 @@
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA39.htm[Project Procurement] 
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA41.htm[Techniques and Instruments]
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA43.htm[Tender]
+* link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA45.htm[Values]
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA9.htm[Data Types]
 
 ==== Relevant Information
