@@ -91,6 +91,8 @@
 
 * [Use case 4: Analyzing eProcurement procedures](https://github.com/eprocurementontology/eprocurementontology/wiki/Use--ase-4.-Analyzing-eProcurement-procedures)
 
+* [Use case 5: Monitor the money flow](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-5:-Monitor-the-money-flow)
+
 * [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 </p>
 </details>
