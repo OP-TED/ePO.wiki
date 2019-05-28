@@ -83,15 +83,15 @@
 <details><summary>see more</summary>
 <p>
 
-* [Use case 1: Data journalism](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Data-journalism)
+* [UC1: Data journalism](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-1.-Data-journalism)
 
-* [Use case 2: Automated matchmaking of procured services and products with businesses](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-2.-Automated-matchmaking-of-procured-services-and-products-with-businesses)
+* [UC2: Automated matchmaking of procured services and products with businesses](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-2.-Automated-matchmaking-of-procured-services-and-products-with-businesses)
 
-* [Use case 3: Verifying VAT payments on intracommunity service provision](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-3.-Verifying-VAT-payments-on-intracommunity-service-provision)
+* [UC3: Verifying VAT payments on intracommunity service provision](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-3.-Verifying-VAT-payments-on-intracommunity-service-provision)
 
-* [Use case 4: Analyzing eProcurement procedures](https://github.com/eprocurementontology/eprocurementontology/wiki/Use--ase-4.-Analyzing-eProcurement-procedures)
+* [UC4: Analyzing eProcurement procedures](https://github.com/eprocurementontology/eprocurementontology/wiki/Use--ase-4.-Analyzing-eProcurement-procedures)
 
-* [Use case 5: Monitor the money flow](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-5:-Monitor-the-money-flow)
+* [UC5: Monitor the money flow](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-5:-Monitor-the-money-flow)
 
 * [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 </p>
