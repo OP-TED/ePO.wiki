@@ -93,6 +93,8 @@
 
 * [UC5: Monitor the money flow](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-5:-Monitor-the-money-flow)
 
+* [UC6: Alerting services](https://github.com/eprocurementontology/eprocurementontology/wiki/Alerting-services)
+
 * [Add a new use case](https://github.com/eprocurementontology/eprocurementontology/wiki/Add-a-new-use-case)
 </p>
 </details>
