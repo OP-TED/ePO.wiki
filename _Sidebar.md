@@ -21,7 +21,7 @@
 <p>
 
 * **20190523**
-     * [9th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/9th%20WGM/9th%20working%20group%20meeting%20presentation.pptx)
+     * [9th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/9th%20WGM/Report%20on%20the%209th%20eProcurement%20WG%20meeting.docx)
      * [9th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/9th%20WGM/9th%20working%20group%20meeting%20presentation.pptx)
 
 * **20190212**
