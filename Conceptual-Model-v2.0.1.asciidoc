@@ -15,6 +15,7 @@
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA27.htm[Framework Agreement Terms]
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA29.htm[Lots]
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA31.htm[Organization]
+* link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA33.htm[Planning]
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA33.htm[Procedure]
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA35.htm[Procurement Criterion]
 * link:https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA37.htm[Procurement Terms]   
