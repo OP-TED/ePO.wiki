@@ -13,6 +13,8 @@
 
 * [CM - EA file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM.eap)
 
+* [CM - Mapping Ontology-eForms (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/Ontology_eForms_Mapping.xlsx)
+
 ***
 
 ## [**Working Group Meetings**](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/08-Project%20Management/WGM%20Reports)
