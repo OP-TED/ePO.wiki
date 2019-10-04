@@ -8,13 +8,13 @@ The following list of eProcurement concepts have been detected through an analys
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) H [I](#i) [J](#j) K [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) X Y Z
 
 # A[↑](#concepts)
-* [Additional Document](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA152.htm)
-* [Address Line](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA10/EA340.htm)
-* [Agent](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA153.htm)
-* [Award Criterion](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA157.htm)
-* [Award Decision](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA158.htm)
-* [Award Dimension](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA159.htm)
-* [Award Terms](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA161.htm)
+* [Additional Document](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA147.htm)
+* [Address Line](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA9/EA333.htm)
+* [Agent](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA148.htm)
+* [Award Criterion](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA152.htm)
+* [Award Decision](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA153.htm)
+* [Award Dimension](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA154.htm)
+* [Award Terms](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA156.htm)
 
 # B[↑](#concepts)
 * [Buyer](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA319.htm)
