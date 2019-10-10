@@ -96,7 +96,7 @@ The following list of eProcurement concepts have been detected through an analys
 * [Multiple-Stage Procedure Terms](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA241.htm)
 
 # N[↑](#concepts)
-* [Notice]https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA245.htm)
+* [Notice](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA245.htm)
 
 # O[↑](#concepts)
 * [Openning Terms](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA4/EA252.htm)
