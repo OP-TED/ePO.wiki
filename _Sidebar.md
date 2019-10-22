@@ -95,7 +95,7 @@
 
 * [UC3: Verifying VAT payments on intracommunity service provision](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-3.-Verifying-VAT-payments-on-intracommunity-service-provision)
 
-* [UC4: Analyzing eProcurement procedures](https://github.com/eprocurementontology/eprocurementontology/wiki/Use--ase-4.-Analyzing-eProcurement-procedures)
+* [UC4: Analyzing eProcurement procedures](https://github.com/eprocurementontology/eprocurementontology/wiki/Use--Case-4.-Analyzing-eProcurement-procedures)
 
 * [UC5: Monitor the money flow](https://github.com/eprocurementontology/eprocurementontology/wiki/Use-case-5:-Monitor-the-money-flow)
 
