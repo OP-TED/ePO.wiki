@@ -61,8 +61,9 @@
 
 ***
 
-## [**Working Group Meeting Minutes**]
+## [**Working Group Meeting Minutes  -  Summaries of conference calls**]
 
+* **Presentations**
 ***
 
 ## **Project management**
