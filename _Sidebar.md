@@ -63,6 +63,8 @@
 
 ### Working Group Meeting Minutes
 
+<details><summary>see more</summary>
+
 * **Presentations**
 
 * **Summaries of conference calls**
