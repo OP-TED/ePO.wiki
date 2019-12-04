@@ -79,6 +79,7 @@
  
 * **Summaries of conference calls**
 
+  * [Meeting minutes 21 and 22/11/2019](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes-21-11-2019-and-22-11-2019)
 ***
 
 ## **Project management**
