@@ -74,10 +74,7 @@
   * [Notice Types](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/NoticeTypes.pptx)
   * [ePO-LEX Resource Versioning and Identification](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/ePO-LEX-ResourceVersioningAndIDentification(2).pptx)
  
-* **Summaries of conference calls**
-
-  * [Meeting minutes 21 and 22/11/2019](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes-21-and-22-11-2019)
-  * [Meeting minutes 11 and 12/11/2019](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-minutes-11-and-12-11-2019)
+* [**Summaries of conference calls - last updated 05/12/2019**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes-21-and-22-11-2019)
 
 ***
 
