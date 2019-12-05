@@ -26,9 +26,6 @@
      * [Functional Requirements for Bibliographic Records](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/10th%20WGM/FRBR-ShortIntro.pdf)
      * [OCDS presentation](https://docs.google.com/presentation/d/1ef-OvHPK3yCoharfl3MpEDKGWD3_ReDk5sLAbgPQo1U/edit#slide=id.g51dbe530b6_0_49)
 
-
-
-
 * **20190523**
      * [9th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/9th%20WGM/Report%20on%20the%209th%20eProcurement%20WG%20meeting.pdf)
      * [9th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/9th%20WGM/9th%20working%20group%20meeting%20presentation.pptx)
@@ -80,6 +77,8 @@
 * **Summaries of conference calls**
 
   * [Meeting minutes 21 and 22/11/2019](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes-21-and-22-11-2019)
+  * [Meeting minutes 11 and 12/11/2019](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-minutes-11-and-12-11-2019)
+
 ***
 
 ## **Project management**
