@@ -12,19 +12,19 @@ Everis started the meeting with the mappings performed internally. Everis explai
 After the mapping status explanation, Enric continued the meeting with the IFLA presentation related to the versioning. Enric indicated that regarding the versioning, LEX has 2 types of versions: (1) Multi-version and (2) Single version. However, Enric indicated that in ePO the idea is to have only 1 version, a single version which means a new distinct object per version. This new object contains classes explicitly designed to indicate which parts of the documents have change, how, the reason, etc. 
 
 Enric continued the presentation explaining the kind of versioning used in LEX and the proposal for ePO: 
-•	LEX 
-o	Current: in-force version
-o	Self: this version
-o	Next: next version
-o	Previous: previous version
-o	First: Original version
-•	ePO
-o	Current: in-force
-o	Previous
+* •	LEX 
+* o	Current: in-force version
+* o	Self: this version
+* o	Next: next version
+* o	Previous: previous version
+* o	First: Original version
+* •	ePO
+* o	Current: in-force
+* o	Previous
 
 Enric proposed the following identification of the version in ePO: 
 
-o	CEN/BII (CEN TC440) versioning policy MajorVersionID.MinorVersionID.BugFixingID
+o	CEN/BII (CEN TC440) versioning policy--->MajorVersionID.MinorVersionID.BugFixingID
 
 After the versioning explanation, the meeting was focused on how to represent the attributes and properties in the ontology. This discussion came from the need of to have naming and design rules. Everis will work on the definition of the naming and design rules for ePO. 
 ***
