@@ -1,3 +1,23 @@
+Please find below a summary of the conference calls from 26/11/2019 and 28/11/2019:
+
+Meeting: 28/11/2019
+
+Participants: Paloma Arillo Aranda, Ana-Maria Babaligea, Cécile Guasch, Natalie Muric, Roberto Reale, Giampaolo Sellito, Juan Carlos Segura and Enric Staromiejski.
+
+The meeting of the 22nd November was focused on the mapping on the CAN in the “Result” stage. The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consult in the “Result” diagram:
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/28112019.JPG)
+***
+
+Meeting: 26/11/2019
+
+Participants: Ana-Maria Babaligea, Giorgia Lodi, Natalie Muric, Giampaolo Sellitto, Roberto Reale, Juan Carlos Segura and Enric Staromiejski.
+
+The meeting of the 22nd November was focused on the mapping on the CAN in the “Result” stage.  Work commenced on mapping BT-161 and BT-118 and how to treat the aggregation of the different lots per notice, the work will continue in the next meeting. The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consult in the “Result” diagram:
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/26112019.JPG)
+***
+
 Please find below a summary of the conference calls from  21/11/2019 and 22/11/2019:
 
 Meeting: 22/11/2019
