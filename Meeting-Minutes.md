@@ -84,3 +84,105 @@ Everis explained to the WG the situation detected during the mapping performed. 
 
 According to the situation explained by Everis, the WG decided to work in some BTs in order to find a solution. The WG took the BG-2 Purpose. The definition says: “the Information about the purpose. This information must be given for the whole procurement procedure and, if they exist, also per lot. In case of a prior information notice used only for in¬formation, this information may differ per part of the notice that may later become a lot or a self-standing procedure”. The WG said that this definition should also make reference to the Planned Procurement Part and not only to the Procedure and lot. 
 ***
+
+Meeting 07/11/2019
+
+Participants: Paloma Arillo Aranda, Ana-Maria Babaligea, Vibeke Engesaeth, Cécile Guasch, Thor Moeller, Natalie Muric, Juan Carlos Segura, Jalini Srisgantharajah and Enric Staromiejski.
+
+The meeting of 7th November was focused on the second part of the presentation about how to reuse the  FRBR model. The first presentation took place on 22nd October. Both presentations were made by Enric Staromiejski. 
+
+The presentation started highlighting the importance of understanding what is meant by the elements “Resource” and “Asset”. Enric came to the WG with two possible definitions for both terms. However, as they were not clear enough the WG worked on a new ones: 
+* Resource: 
+    * Enric’s proposal: a thing, possibly resulting from a work, that is available for its use
+    * WG definition: a well identified thing available for use Are you sure the word "thing was in the final definition?  What is more I see nothing on resource and asset in the slides Enric sent after the meeting.  I know he was writing on the screen do you have a copy of this?
+* Asset:
+    * Enric’s proposal: a valuable resource resulting from a work
+    * WG definition: a resource resulting from a work possibly bringing value
+
+After the decision of the definitions for Resource and Asset, Enric explained that during the analysis reusing the IFLA LRM specifications 2 challenges were encountered:
+
+1. How the ePO concept of “Document” can be implemented as an “information resource” in contrast  to the “bibliographic resource”; and
+2. How to implement “a volume resource” that aggregates or collects different “Documents”, e.g. a VCD (Virtual Company Dossier) containing different types of evidences.
+
+Enric explained that in order to reuse the IFLA model new concepts have to be introduced or re-define some of the existing ones. The concepts detected were “Resource”, “Asset”, “Information”, “Document”. The definitions of them have been discussed and new definitions have been created. Note that this concepts have to be represented in the ePO models accordingly: 
+* Resource: a well identified thing available for use.
+* Asset: A resource resulting from a work possibly bringing value.
+* Information resource: data, in a context of use. Additional information: in the case of electronic information resources they are accessible via a unique identifier.  Why are there 2 IRs there should be only one – 
+* Information resource (IR): a set of interrelated data, in a context of use, that is accessible via a unique identifier. Additional Information: 
+   * The context refers to (source 2009 DAMA International©,
+   * The Business meaning of data elements and related terms,
+   * The format in which the data is presented,
+   * The time-frame represented by the data,
+   * The relevance of the data to a given usage,
+   * The content retrieved from an information resource is to be considered an “Assset”. Thus, metadata on the provenance, authoring, versioning, etc., is also retrievable/accesible through the information resource.
+   * Examples of IRs are “a VCD exchanged via an electronic system”; “a de-referenceable URI returning an electronic certificate on the financial standing of an economic operator”;
+* Document: an information resource conveying a set of interrelated business information. Additional Information: examples of Documents within public procurement are: A Contract Notice, an ESPD Request, an electronic certificate such as a certification about the Qualification of an Economic Operator, an eInvoice, etc.
+
+After the creation of the new definitions, and due to not enough remaining time available, Enric explained briefly the rest of the presentation. 
+Enric showed to the WG how the ePO “Information Resource” is implemented:
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191107.png)
+
+The WG said that this way to represent the concepts is difficult to understand and representing the same concepts and model using our methodology would be better. Everis agreed to do so.
+
+Enric indicated very briefly the “aggregate” element which has to be understood as “a manifestation embodying multiple expressions”, and exist three types of aggregates: 
+1)	Aggregate Collection of Expressions,
+2)	Aggregates Resulting from Augmentation, and 
+3)	Aggregates of Parallel Expresions. 
+
+Enric explained that the modelling of aggregates as a manifestation embodying multiple expressions is simple and straightforward; works and expressions are treated identically regardless of their form of publication or the physical manifestation in which they are embodied. An expression may be published alone or it may be embodied in a manifestation with other expressions.
+
+The next concept explained by Enric are the “serials” modeled by the IFLA LRM. Serials, according to IFLA, are complex constructs that combine whole/part relationships and aggregation relationships. 
+
+To finalize the meeting, Enric showed two couples of examples on how to implement collection and how to implement aggregate manifestations in OP’s CDM. 
+
+***
+
+Meeting 05/11/2019 
+
+Participants: Paloma Arillo Aranda, Ana-Maria Babaligea, Vibeke Engesaeth, Cécile Guasch, Thor Moeller, Natalie Muric, Juan Carlos Segura, Enric Staromiejski. 
+
+The meeting on 5th November was focused on to work on the pending definitions of some concepts(classes and attributes).
+
+The concepts worked were the following ones: 
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191105.JPG)
+
+***
+
+Meeting 31/10/2019
+ 
+Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Natalie Muric, Roberto Reale, Juan Carlos Segura, and Enric Staromiejski
+ 
+The meeting of 31th October focused on two topics: the updated solution presented in the last WGM 29th October about the mapping of the competition phase for PINs and CNs, and on how to model the “notice-type”.
+
+During the first part of the meeting, everis presented a solution on how to model the “notice-type”. The first everis proposal for to model the “notice-type” is to rename the code list as “notification-phases-content-types” implying that depending on the phase of notification, the content type of the document would be different.
+
+The second proposal was about how to determine the exact content provided by the information resource (epir, explained in the IFLA presentation last 22nd October) for Competition. For this, 4 steps were detected: 
+
+(1)Determine the notification phase, either (or both consistency rule):
+- Get the namespace of the content provided by the epir (e.g. http://publicationsoffice.eu/eprocurement/epo/enotification/competition#);
+- Use the notice Notification-phases-content-type taxonomy (e.g. NoticeType = COMPETITION).
+(2)Determine the “root element” in the Notification, either (or both  consistency rule):
+- Get it from the namespace (e.g. http://publicationsoffice.eu/eprocurement/epo/enotification/competition#pin);
+- Test the existence of one possible descendant of competition notice (RULE, e.g. determine whether it is PIN, CN or QS);
+(3)Determine the exact type of content (RULES and QUERIES), e.g., to test the content is from a PIN CFC Social -> all the steps above, plus:
+PIN isA Notice,
+PIN notifies Procedure,
+Procedure hasID Identifier=XXXXXX,
+Procedure isAbout LegalRegime=light-regime
+(4)Test the existence of a specific element, e.g. “BT-740 Buyer Contracting Entity”
+PIN isA Notice,
+PIN notifies Procedure,
+Procedure has Buyer,
+Buyer hasContractingEntity Indicator,
+Procedure hasLegalBasisID URI=DIR23_URL
+ 
+After the proposal on how to model the “notice-type”, Everis presented to the WG the updated solution presented in the last WGM. (29th October) of an updated mapping of the competition phase for PINs and CNs. An example of the mapping: 
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191031.JPG)
+The WG accepted the proposal and Everis will continue working in the Planning phase.
+
+NM is to update the eForms side of the table to include any changes brought about by the Commission Implementing Regulation EU 2019/1780 by creating a new file to which Everis will add the existing mappings. 
+ 
+To end the meeting, OP proposed to move some scheduled meetings. The meeting for the 14th November was moved to the 11th November (14:30-16:30) due to the Commission EXEP meeting and the meeting of the 19th November was moved to 22nd November (13:00-15:00). 
