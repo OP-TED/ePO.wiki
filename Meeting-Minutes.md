@@ -186,3 +186,39 @@ The WG accepted the proposal and Everis will continue working in the Planning ph
 NM is to update the eForms side of the table to include any changes brought about by the Commission Implementing Regulation EU 2019/1780 by creating a new file to which Everis will add the existing mappings. 
  
 To end the meeting, OP proposed to move some scheduled meetings. The meeting for the 14th November was moved to the 11th November (14:30-16:30) due to the Commission EXEP meeting and the meeting of the 19th November was moved to 22nd November (13:00-15:00). 
+
+***
+
+Meeting 29/10/2019
+ 
+Participants: Paloma Arillo Aranda, Ana-Maria Babaligea, Cécile Guasch, Thor Moller, Natalie Muric, Giampaolo Sellitto, Juan Carlos Segura and Enric Staromiejski.
+
+ 
+The meeting of 29th October was focused on an Everis solution about how to map the Competition phase for PINs and CNs.
+ 
+The Everis proposal was based on the PIN CFC general and CN general and check that every term was mapped within the CN diagram. Only PIN CFC general CN general were mapped in order to show to the WG an example of how to do the mapping. 
+
+It was proposed to rename the Contract Notice diagram as Competition since the mapping is for the CNs and PINs of the Competition phase. Likewise, per each phase a diagram is needed. 
+ 
+Everis explained that during the mapping 3 different cases were detected: (1) There are not too many differences between the CNs mapped previously and the PINs, at least in the Competition phase; (2) Some business rules are needed. For instance, when the terms are only used in CN and not in PIN; (3) Some cases where the term is used in the PIN and not in the CN, it needs to be mapped within the diagram (Everis made a proposal on how to map the detected ones).
+ 
+After some comments from the WG attendees some action points were defined: 
+1. Everis: Update our solution to the latest version of the NM excel file (new eForms regulation);
+2. Everis: Mapping of the rest of PINs and CNs for Thursday;
+3. Everis: Proposal on how to model the notice type.
+
+***
+
+Meeting 24/10/2019
+ 
+Participants: Ana-Maria Babaligea, Enrico Francesconi, Cécile Guash, Natalie Muric, Juan Carlos Segura and Enric Staromiejski.
+
+The meeting of 24th October was focused on the analysis of the Legal Resource class which is being used in the ePO Ontology. The meeting started discussing the problems that could have using the class Legal Resource which is reused from the European Legislation Identifier (ELI). According to the participants, there is not a legal obligation for the creation ELI in Member States and therefore there is no obligation to use it. The working group was advised against using the ELI ontology class as it is outside the domain of eProcurement and therefore not the responsibility of the eProcurement ontology, however using an URI that could contain the ELI identifier was considered a good option.  The WG  decided to remove the class and add an attribute Legal Resource URI  in the classes Procedure and Planned Procurement Part. This attribute will catter for triples like: 
+ 
+* epo:Procedure epo:hasLegalBasis xsd:URI
+* epo:PlannedProcurementPart epo:hasLegalBasis xsd:URI
+OR
+* Procedure eli:local_id URI (which can be AnyURI or a String, ELI Strongly recommended when existing in the MS)
+* PlannedProcurementPart eli:local_id URI 
+
+
