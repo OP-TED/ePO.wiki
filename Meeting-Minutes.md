@@ -160,24 +160,24 @@ During the first part of the meeting, everis presented a solution on how to mode
 
 The second proposal was about how to determine the exact content provided by the information resource (epir, explained in the IFLA presentation last 22nd October) for Competition. For this, 4 steps were detected: 
 
-(1)Determine the notification phase, either (or both consistency rule):
+1. Determine the notification phase, either (or both consistency rule):
 - Get the namespace of the content provided by the epir (e.g. http://publicationsoffice.eu/eprocurement/epo/enotification/competition#);
 - Use the notice Notification-phases-content-type taxonomy (e.g. NoticeType = COMPETITION).
-(2)Determine the “root element” in the Notification, either (or both  consistency rule):
+2. Determine the “root element” in the Notification, either (or both  consistency rule):
 - Get it from the namespace (e.g. http://publicationsoffice.eu/eprocurement/epo/enotification/competition#pin);
 - Test the existence of one possible descendant of competition notice (RULE, e.g. determine whether it is PIN, CN or QS);
-(3)Determine the exact type of content (RULES and QUERIES), e.g., to test the content is from a PIN CFC Social -> all the steps above, plus:
-PIN isA Notice,
-PIN notifies Procedure,
-Procedure hasID Identifier=XXXXXX,
-Procedure isAbout LegalRegime=light-regime
-(4)Test the existence of a specific element, e.g. “BT-740 Buyer Contracting Entity”
-PIN isA Notice,
-PIN notifies Procedure,
-Procedure has Buyer,
-Buyer hasContractingEntity Indicator,
-Procedure hasLegalBasisID URI=DIR23_URL
- 
+3. Determine the exact type of content (RULES and QUERIES), e.g., to test the content is from a PIN CFC Social -> all the steps above, plus:
+   - PIN isA Notice,
+   - PIN notifies Procedure,
+   - Procedure hasID Identifier=XXXXXX,
+   - Procedure isAbout LegalRegime=light-regime
+4. Test the existence of a specific element, e.g. “BT-740 Buyer Contracting Entity”
+   - PIN isA Notice,
+   - PIN notifies Procedure,
+   - Procedure has Buyer,
+   - Buyer hasContractingEntity Indicator,
+   - Procedure hasLegalBasisID URI=DIR23_URL
+
 After the proposal on how to model the “notice-type”, Everis presented to the WG the updated solution presented in the last WGM. (29th October) of an updated mapping of the competition phase for PINs and CNs. An example of the mapping: 
 
 ![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191031.JPG)
