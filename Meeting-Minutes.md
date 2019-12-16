@@ -1,3 +1,18 @@
+Please find below the minutes of the 12th December: 
+
+Participants: Paloma Arillo Aranda, Giorgia Lodi, Thor Møller, Natalie Muric, Giampaolo Sellitto, Juan Carlos Segura, Jalini Srisgantharajah and Enric Staromiejski.
+
+The meeting of the 12th December was focused on the mapping of the CAN in the “Result” stage. Natalie Muric explained that this morning Juan Carlos and herself were working on all the BTs with data type value in order to see how they should be mapped. 
+
+The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191212.JPG)
+
+Action points:
+
+* Everis: Disjoint between hasAwardedValue and hasAwardedMaximumValue, as well as, a disjoint between hasAwardedValue and hasAwardedEstimatedValue is needed. 
+
+***
+
 Please find below the minutes of the 10th December: 
 
 Participants: Paloma Arillo Aranda, Ana-Maria Babaligea, Thor Møller, Natalie Muric, Juan Carlos Segura and Enric Staromiejski.
