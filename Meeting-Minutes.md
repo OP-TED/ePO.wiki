@@ -1,3 +1,105 @@
+Please find below the minutes of the 10th December: 
+
+Participants: Paloma Arillo Aranda, Ana-Maria Babaligea, Thor Møller, Natalie Muric, Juan Carlos Segura and Enric Staromiejski.
+
+The meeting of the 10th December was focused on the mapping of the CAN in the “Result” stage. Natalie Muric explained that this morning Juan Carlos, Thor, Giorgia and herself were working on all the BTs with data type value in order to see how they should be mapped. Natalie showed and explained the mappings came up from that analysis session. Natalie remarked as the main output of this session the fact that we created sub-properties of properties. The properties created are sub-properties of the properties Document “relates To” Procedure. These sub-properties are different in each phase:
+
+* In the case of a Planning form, this sub-property notifies is used. 
+
+* In the case of Competition form, this sub-property announces is used. 
+
+* In the case of Result form, this sub-property summarises is used.
+
+The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191210.JPG)
+
+Other comments: 
+
+* The WG decided to remove the property “hasCeilValue” that linked Procedure and Procurement Value because it is not used anymore in eForms. 
+
+
+***
+
+Please find below a summary of the conference calls from 02/12/2019 and 05/12/2019:
+
+Meeting: 05/12/2019
+
+Participants: Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Giampaolo Sellitto, Roberto Reale, Juan Carlos Segura, Jalini Srisgantharajah and Enric Staromiejski
+
+The meeting of the 5th December was focused on the mapping of the CAN in the “Result” stage.  Everis presented an analysis performed regarding the Procurement Values. The purpose of this analysis was to identify whether the properties that link different classes to the class “Procurement Value” are used or not, and in which phase there are used. This analysis was required due to the same properties are used to link different classes to the class “Procurement Value”. The results of the everis’ analysis are the following ones:
+
+* Lot hasAwardedValue ProcurementValue 
+   * BT eForms: Not used
+   * Stage: Not used
+* Lot hasFrameworkMaximumValue ProcurementValue
+   * BT eForms: Not used
+   * Stage: Not used
+* Lot hasEstimatedUserConcessionRevenue ProcurementValue
+   * BT eForms: BT-162 (Pending)
+   * Stage: Result
+* Lot hasEstimatedBuyerConcessionRevenue ProcurementValue
+   * BT eForms: BT-160 (Pending)
+   * Stage: Result
+* Lot hasEstimatedValue ProcurementValue
+   * BT eForms: BT-27
+   * Stage: Competition
+* FrameworkAgreement hasAwardedValue ProcurementValue
+   * BT eForms: Not used
+   * Stage: Not used
+* Procedure hasCeilValue ProcurementValue 
+   * BT eForms: Not used
+   * Stage: Not used
+* Procedure hasGlobalEstimatedValue ProcurementValue
+   * BT eForms: BT-27
+   * Stage: Competition
+* GroupLot hasEstimatedValue ProcurementValue
+   * BT eForms: 
+      * BT-27 
+      * BT-157
+   * Stage: Competition
+* GroupLot hasFrameworkMaximumValue ProcurementValue
+   * BT eForms: Not used
+   * Stage: Not used
+* ProcurementValue hasOverallAmount Value
+   * BT eForms: Not used
+   * Stage: Not used
+* ProcurementValue hasMinimumAmount Value
+   * BT eForms: Not used
+   * Stage: Not used
+* ProcurementValue hasMaximumAmount Value
+   * BT eForms: BT-157
+   * Stage: Competition
+* ContractAwardNotice hasTotalFrameworkValue ProcurementValue
+   * BT eForms: BT-118
+   * Stage: Result
+* ContractAwardNotice hasTotalValue ProcurementValue
+   * BT eForms: BT-161
+   * Stage: Result
+
+During the meeting, the WG discussed the difference between Maximum Value and Estimated Value and whether the Maximum Value was needed or not. This discussion came up because according to the new eForms regulation, the maximum and estimated value are used as equals. Before, eForms used the two terms differently. After the discussion, the WG decided to remove the properties “hasFrameworkMaximumValue” and a new definition for the property “hasEstimatedValue” was created: 
+
+_A forecast of the value of the procurement before competition._
+
+_Additional Information_
+_Different cases of estimated values may refer to a lot, the global value of the procedure, or of a combinatorial value of a group of lots._
+_The forecast is calculated by the buyer and covers all revenues whether coming from the buyer or third parties._
+_See for example recital (19), Article 5 of Directive 2014/24/EU and other articles from the rest of Directives about procurement._
+
+_In the case of framework agreements and dynamic purchasing systems, this refers to the maximum estimated value._
+
+Finally, the WG decided to have 2 extra-sessions (09th and 10th December) in order to check all the BTs that are data type value and see how they should be mapped. 
+
+Meeting: 02/12/2019
+
+Participants:
+
+The meeting of the 2nd December was focused on the mapping on the CAN in the “Result” stage. The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191202.JPG)
+
+***
+
 Please find below a summary of the conference calls from 26/11/2019 and 28/11/2019:
 
 Meeting: 28/11/2019
