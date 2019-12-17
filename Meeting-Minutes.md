@@ -105,7 +105,7 @@ _In the case of framework agreements and dynamic purchasing systems, this refers
 
 Finally, the WG decided to have 2 extra-sessions (09th and 10th December) in order to check all the BTs that are data type value and see how they should be mapped. 
 
-Meeting: 02/12/2019
+Meeting: 03/12/2019
 
 Participants:
 
