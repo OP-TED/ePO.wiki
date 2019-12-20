@@ -68,13 +68,13 @@
 ### Working Group Meeting Minutes
 
 <details><summary>see more</summary>
+ 
+* [**Summaries of conference calls - last updated 05/12/2019**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
 
 * **Presentations**
   * [IFLA-LRM-Volume Aggregation Serialisation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/IFLA-LRM-VolumeAggregationSerialisation.pptx)
   * [Notice Types](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/NoticeTypes.pptx)
   * [ePO-LEX Resource Versioning and Identification](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/ePO-LEX-ResourceVersioningAndIDentification(2).pptx)
- 
-* [**Summaries of conference calls - last updated 05/12/2019**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
 
 </details>
 
