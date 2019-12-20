@@ -76,6 +76,8 @@
  
 * [**Summaries of conference calls - last updated 05/12/2019**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
 
+</details>
+
 ***
 
 ## **Project management**
