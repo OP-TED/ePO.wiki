@@ -72,7 +72,7 @@ Other comments:
 
 ***
 
-Please find below a summary of the conference calls from 02/12/2019 and 05/12/2019:
+Please find below a summary of the conference calls from 03/12/2019 and 05/12/2019:
 
 Meeting: 05/12/2019
 
