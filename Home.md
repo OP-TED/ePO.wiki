@@ -7,4 +7,4 @@ In the framework of this project, we will identify and give examples of each ste
 
 The figure below shows the main milestones of ePO development and the current status:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/Timeline1.png)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/Timeline.JPG)
