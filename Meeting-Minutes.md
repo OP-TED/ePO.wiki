@@ -139,6 +139,8 @@ _See for example recital (19), Article 5 of Directive 2014/24/EU and other artic
 
 _In the case of framework agreements and dynamic purchasing systems, this refers to the maximum estimated value._
 
+Action point Everis to add references to other Articles.
+
 Finally, the WG decided to have 2 extra-sessions (09th and 10th December) in order to check all the BTs that are data type value and see how they should be mapped. 
 
 Meeting: 03/12/2019
