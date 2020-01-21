@@ -1,3 +1,19 @@
+Please find below the minutes from the 16th of January:
+
+Participants: Paloma Arillo-Aranda,  Ana-Maria Babaligea, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Jalini Srisgantharajah and Enric Staromiejski.
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20200116.JPG)
+
+***
+
+Please find below the minutes from the 14th of January:
+
+Participants: Paloma Arillo-Aranda,  Ana-Maria Babaligea, Cécile Guasch, Giorgia Lodi, Natalie Muric, Giampaolo Sellitto, Juan Carlos Segura, Jalini Srisgantharajah and Enric Staromiejski.
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20200114.JPG)
+
+***
+
 Please find below the minutes from the 09th of January:
 
 Participants: Paloma Arillo-Aranda, Giorgia Lodi, Vibeke Engesaeth, Thor Møller, Natalie Muric, Roberto Reale, Giampaolo Sellitto, Juan Carlos Segura, Jalini Srisgantharajah and Enric Staromiejski.  
