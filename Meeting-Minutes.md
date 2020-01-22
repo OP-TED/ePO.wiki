@@ -22,7 +22,7 @@ The meeting on the 09th of January was focused on the mapping of the CAN in the 
 
 The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/09012020.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20200109.JPG)
 
 ***
 
@@ -34,7 +34,7 @@ The meeting on the 07th of January was focused on the mapping of the CAN in the 
 
 The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/07012020.png)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20200107.png)
 
 Other comments:
 * NM and ES summarised the work performed until today. NM asks ES which is the status of the Planning. ES explained that it is 90% done, he needs a couple of days to finish. 
