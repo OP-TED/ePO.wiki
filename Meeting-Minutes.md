@@ -69,7 +69,7 @@ The meeting from the 17th of December was focused on the mapping of the CAN in t
 
 The following table shows the BTs mapped as well as how they are represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191212.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191217.JPG)
 
 Other comments:
 * The diagrams are partial views of the ontology.
@@ -89,7 +89,8 @@ Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Thor Møller, Natalie Muri
 The meeting of the 12th December was focused on the mapping of the CAN in the “Result” stage. Natalie Muric explained that this morning Juan Carlos and herself were working on all the BTs with data type value in order to see how they should be mapped. 
 
 The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191212.JPG)
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191212.JPG)
 
 Action points:
 
@@ -112,7 +113,7 @@ The meeting of the 10th December was focused on the mapping of the CAN in the �
 
 The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191210.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191210.JPG)
 
 Other comments: 
 
@@ -198,7 +199,7 @@ Participants: Ana-Maria Babaligea, Cécile Guasch, Thor Møller, Natalie Muric, 
 
 The meeting of the 3rd December was focused on the mapping on the CAN in the “Result” stage. The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191202.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191202.JPG)
 
 Discussions continued on the other value data types in the result forms.  There was some confusion about the eForms business terms BT-660 Framework estimated value, BT-27 Estimated value and BT-660 Framework Estimated Value.  To this end it was decided to create a github issue: https://github.com/eForms/eForms/issues/329 and Everis was asked to check the different properties associated with the procurement value for the next meeting.
 
@@ -212,7 +213,8 @@ Participants: Paloma Arillo Aranda, Ana-Maria Babaligea, Cécile Guasch, Natalie
 
 The meeting of the 28th November was focused on the mapping on the CAN in the “Result” stage. The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consult in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/28112019.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/28112019.JPG)
+
 ***
 
 Meeting: 26/11/2019
