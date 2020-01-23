@@ -55,9 +55,7 @@ The meeting from 19th of December was focused on the mapping of the CAN in the �
 
 The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consulted in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191219.JPG)
-
-
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191219.JPG)
 
 ***
 
@@ -223,7 +221,8 @@ Participants: Ana-Maria Babaligea, Giorgia Lodi, Natalie Muric, Giampaolo Sellit
 
 The meeting of the 22nd November was focused on the mapping on the CAN in the “Result” stage.  Work commenced on mapping BT-161 and BT-118 and how to treat the aggregation of the different lots per notice, the work will continue in the next meeting. The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consult in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/26112019.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/26112019.JPG)
+
 ***
 
 Please find below a summary of the conference calls from  21/11/2019 and 22/11/2019:
@@ -235,7 +234,8 @@ Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Thor Møller, Natalie Muri
  
 The meeting of the 22nd November was focused on the mapping on the CAN in the “Result” stage. The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consult in the “Result” diagram:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/22112019.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/22112019.JPG)
+
 ***
 
 Meeting: 21/11/2019
@@ -244,9 +244,8 @@ Participants: Ana-Maria Babaligea, Vibeke Engesaeth, Cécile Guasch, Thor Mølle
  
 The meeting of the 21st November was focused on the mapping on the CAN in the “Result” stage. OP explained that the mappings are only related to those BTs that only apply to the “Result” stage and therefore were not covered during the mappings on the “Competition” stage. The following table shows the BTs mapped as well as how it is represented in the ePO EA file. All the mappings can be consult in the “Result” diagram: 
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/21112019.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/21112019.JPG)
 
- 
 Other actions:
  
 -	Codelist legal-regime, the code "none" has changed into "standard". The definition too has changed to adapt it to  the concept "standard" legal-regime.
@@ -329,7 +328,7 @@ Enric explained that in order to reuse the IFLA model new concepts have to be in
 After the creation of the new definitions, and due to not enough remaining time available, Enric explained briefly the rest of the presentation. 
 Enric showed to the WG how the ePO “Information Resource” is implemented:
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191107.png)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191107.png)
 
 The WG said that this way to represent the concepts is difficult to understand and representing the same concepts and model using our methodology would be better. Everis agreed to do so.
 
@@ -354,7 +353,7 @@ The meeting on 5th November was focused on to work on the pending definitions of
 
 The concepts worked were the following ones: 
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191105.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191105.JPG)
 
 ***
 
@@ -388,7 +387,8 @@ The second proposal was about how to determine the exact content provided by the
 
 After the proposal on how to model the “notice-type”, Everis presented to the WG the updated solution presented in the last WGM. (29th October) of an updated mapping of the competition phase for PINs and CNs. An example of the mapping: 
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191031.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191031.JPG)
+
 The WG accepted the proposal and Everis will continue working in the Planning phase.
 
 NM is to update the eForms side of the table to include any changes brought about by the Commission Implementing Regulation EU 2019/1780 by creating a new file to which Everis will add the existing mappings. 
@@ -452,5 +452,5 @@ Taking into account the IFLA’s model, Enric proposed to have different classes
 The ePIR could be described by Metadata organized into FRBR model. However, a distinction between the taxonomy of ePIRs and the relation of each ePIR to classes of the FRBR model is needed. 
 In ePO, the ePIR would represent the Bibliographic Resource element that is used in the FRBR model. Therefore in ePO we will have ePIR= Work+Expression+Manifestation+Item. We keep the 4 levels of abstraction and there are also aspects of the ePIR. The reutilization of the FRBR in ePO could be as follows: 
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Summaries%20of%20Conference%20Calls/20191022.JPG)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/20191022.JPG)
 
