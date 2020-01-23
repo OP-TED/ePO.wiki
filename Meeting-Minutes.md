@@ -10,7 +10,7 @@ During the meeting on the 21st January the following discussions took place:
     * The data flow
 * The WG checked that the approach followed by everis for the mapping of the eForms and ePO on DAP (Direct award pre-notification) seems correct and agreed that everis can go on with the mapping.
   * The WG worked on the definition of the Voluntary Ex-ante Transparency Notice:
-    Voluntary Ex-ante Transparency Notice:A notice informing of the intention to award  a contract without prior publication of a contract notice.
+    Voluntary Ex-ante Transparency Notice: A notice informing of the intention to award  a contract without prior publication of a contract notice.
 
     Additional Information:
 
