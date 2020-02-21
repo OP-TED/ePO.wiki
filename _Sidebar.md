@@ -15,6 +15,28 @@
 * [CM - Mapping Ontology-eForms (under revision)](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
 
 ***
+### Working Group Meeting Minutes
+
+<details><summary>see more</summary>
+ 
+* [**Summaries of conference calls - last updated 05/02/2020**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
+
+* **Presentations**
+  * [IFLA-LRM-Volume Aggregation Serialisation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/IFLA-LRM-VolumeAggregationSerialisation.pptx)
+  * [Notice Types](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/NoticeTypes.pptx)
+  * [ePO-LEX Resource Versioning and Identification](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/ePO-LEX-ResourceVersioningAndIDentification(2).pptx)
+  * [ePO-Roles](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/ModellingRoles.pptx)
+
+
+</details>
+
+***
+
+## **Topics of discussion**
+
+* [**Procurement roles**](https://github.com/eprocurementontology/eprocurementontology/wiki/Topics-of-discussion)
+
+***
 
 ## [**F2F Meetings**](https://github.com/eprocurementontology/eprocurementontology/tree/master/v2.0.0/08-Project%20Management/WGM%20Reports)
 
@@ -61,23 +83,6 @@
 * **20170323**
 	* [1st WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/1st_WGM/Report_First%20WG%20meeting%202017-03-23.docx)
 </p>
-</details>
-
-***
-
-### Working Group Meeting Minutes
-
-<details><summary>see more</summary>
- 
-* [**Summaries of conference calls - last updated 05/02/2020**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
-
-* **Presentations**
-  * [IFLA-LRM-Volume Aggregation Serialisation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/IFLA-LRM-VolumeAggregationSerialisation.pptx)
-  * [Notice Types](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/NoticeTypes.pptx)
-  * [ePO-LEX Resource Versioning and Identification](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/ePO-LEX-ResourceVersioningAndIDentification(2).pptx)
-  * [ePO-Roles](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/ModellingRoles.pptx)
-
-
 </details>
 
 ***
