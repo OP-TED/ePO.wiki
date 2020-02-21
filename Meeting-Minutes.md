@@ -1,3 +1,23 @@
+Please find below the minutes from 04th and 06th of February:
+
+Participants 4/02/2020: Cécile Guasch, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellito, Jalini Srisgantharajah, and Enric Staromiejski
+
+Participants 06/02/2020: Paloma Arillo, Ana-Maria Babaligea, Vibeke Engesaeth, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto and Enric Staromiejski.
+
+Discussion Point: [Procurement Roles](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/procurement_roles.png)
+
+Action Point: 
+* @everis: Change the mappings between the ontology and the eForms according to the proposal on procurement roles and the cagv: Agent. Try to be pragmatic. We need something urgent for discussion where the properties required by eForms can be clearly identified.
+* @everis: Modify the diagrams with the inclusion of the new approach of agent and roles.
+* @everis: Modify the mappings according to the new approach of Organization and agent classes.
+
+Discussion Point: [Document metadata](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/procurement_roles.png)
+
+Action Point:
+* WG: Rediscuss assets after maturity of DCAT
+
+***
+
 Please find below the minutes from 30th of January:
 
 Participants: Paloma Arillo, Ana-Maria Babaligea, Cécile Guasch, Giorgia Lodi, Vibeke Engesaeth, Natalie Muric, Roberto Reale, Giampaolo Sellito, Juan Carlos Segura, Jalini Srisgantharajah and Enric Staromiejski.
