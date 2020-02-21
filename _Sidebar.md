@@ -15,11 +15,17 @@
 * [CM - Mapping Ontology-eForms (under revision)](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
 
 ***
+
+## **Topics of discussion**
+
+* [**Procurement roles**](https://github.com/eprocurementontology/eprocurementontology/wiki/Topics-of-discussion)
+
+***
 ### Working Group Meeting Minutes
 
 <details><summary>see more</summary>
  
-* [**Summaries of conference calls - last updated 05/02/2020**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
+* [**Summaries of conference calls - last updated 21/02/2020**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
 
 * **Presentations**
   * [IFLA-LRM-Volume Aggregation Serialisation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/IFLA-LRM-VolumeAggregationSerialisation.pptx)
@@ -29,12 +35,6 @@
 
 
 </details>
-
-***
-
-## **Topics of discussion**
-
-* [**Procurement roles**](https://github.com/eprocurementontology/eprocurementontology/wiki/Topics-of-discussion)
 
 ***
 
