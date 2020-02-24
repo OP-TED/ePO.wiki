@@ -11,7 +11,7 @@ Action Point:
 * @everis: Modify the diagrams with the inclusion of the new approach of agent and roles.
 * @everis: Modify the mappings according to the new approach of Organization and agent classes.
 
-Discussion Point: [Document metadata](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/procurement_roles.png)
+Topic of Discussion: [Document metadata](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/procurement_roles.png)
 
 Action Point:
 * WG: Rediscuss assets after maturity of DCAT
