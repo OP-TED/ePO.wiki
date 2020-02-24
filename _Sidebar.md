@@ -15,12 +15,6 @@
 * [CM - Mapping Ontology-eForms (under revision)](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
 
 ***
-
-## **Topics of discussion**
-
-* [**Procurement roles**](https://github.com/eprocurementontology/eprocurementontology/wiki/Topics-of-discussion)
-
-***
 ### Working Group Meeting Minutes
 
 <details><summary>see more</summary>
