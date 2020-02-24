@@ -4,7 +4,7 @@ Participants 4/02/2020: Cécile Guasch, Thor Møller, Natalie Muric, Roberto Rea
 
 Participants 06/02/2020: Paloma Arillo, Ana-Maria Babaligea, Vibeke Engesaeth, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto and Enric Staromiejski.
 
-Discussion Point: [Procurement Roles](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/procurement_roles.png)
+Topic of Discussion: [Procurement Roles](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/procurement_roles.png)
 
 Action Point: 
 * @everis: Change the mappings between the ontology and the eForms according to the proposal on procurement roles and the cagv: Agent. Try to be pragmatic. We need something urgent for discussion where the properties required by eForms can be clearly identified.
