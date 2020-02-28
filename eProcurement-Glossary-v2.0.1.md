@@ -2,14 +2,15 @@
 
 The following list of eProcurement concepts have been detected through an analysis of the new procurement forms ([eForms](https://github.com/eForms/eForms/blob/master/README.md)) to be used soon by all tenderers in the EU. eForms are one of the actions in the Single Market Strategy, where the European Commission has 6 committed to "facilitate the collection, consolidation, management and analysis of procurement data, supporting Member States’ efforts towards better governance in public procurement.
 
+### [Access to the HTML version of the ePO model](https://eprocurementontology.github.io/CDM_Report/HTML/index.htm)
 ### [Download here the ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
 
 
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) H [I](#i) [J](#j) K [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) X Y Z
 
 # A[↑](#concepts)
-* [Access Terms](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA7/EA170.htm)
-* [Additional Document](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA7/EA171.htm)
+* [Access Terms](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA6/EA156.htm)
+* [Additional Document](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA6/EA157.htm)
 * [Address Line](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA7/EA171.htm)
 * [Agent](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA7/EA172.htm)
 * [Award Criterion](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA7/EA177.htm)
