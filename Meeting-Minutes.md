@@ -1,8 +1,19 @@
+Please find below a first version of  the minutes of  the yesterday meeting: 
+
+Participants: Paloma Arillo, Giorgia Lodi, Thor Møller, Natalie Muric, Claudia Ribeiro, Juan Carlos Segura, and Enric Staromiejski. 
+
+Topic of Discussion: [Agents and Organisations](https://github.com/eprocurementontology/eprocurementontology/issues/235)
+ 
+Action Point:
+-	@everis: Remove all those classes and properties that come from external vocabularies and are not used in ePO. 
+
+***
+
 Please find below the minutes from the 13th of February: 
 
 Participants: Vibeke Engesaeth, Cécile Guash, Giorgia Lodi, Jade Maana, Thor Møller, Natalie Muric, Roberto Reale, Giampaolo Sellitto and Enric Staromiejski.
 
-Discussion Point: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
+Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
 
 The approach of the meeting on the 13th of February was focused on the pending mappings of the Result Phase. The following Business Terms were discussed:757, 165, 706, 746, 151, 774, 775, 775, 715, 725, 716, 712, 635, 636, 634, 756, 195, 197, 196, 198
 
@@ -13,9 +24,9 @@ Please find below the minutes from 11th of February:
 
 Participants: Paloma Arillo, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Juan Carlos Segura, Natalie Muric, Giampaolo Sellito, Jalini Srisgantharajah, and Enric Staromiejski.
 
-Discussion Point: [Agents and Organisations](https://github.com/eprocurementontology/eprocurementontology/issues/235)
+Topic of Discussion: [Agents and Organisations](https://github.com/eprocurementontology/eprocurementontology/issues/235)
 
-Discussion Point: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
+Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
 
 The WG checked which the pending mappings to be discussed are. Everis proposed to discuss the BT-34 Recurrence (see the corresponding mappings and decisions [here](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)).
 
