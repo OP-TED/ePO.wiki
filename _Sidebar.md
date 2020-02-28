@@ -53,29 +53,29 @@
      * [8th eForms_Ontology Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/8th%20WGM/eForms_Ontology_J_Hercher.pptx)
 
 * **20180614**
-	* [7th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/7th_WGM/Report%20on%20the%207th%20eProcurement%20WG%20meeting_v4.pdf)
-	* [7th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/7th_WGM/AO10649_ePO_WGM7_20180621.pdf)
+	* [7th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/7th_WGM/Report%20on%20the%207th%20eProcurement%20WG%20meeting_v4.pdf)
+	* [7th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/7th_WGM/AO10649_ePO_WGM7_20180621.pdf)
 
 * **20180516**
-	* [6th WGM Report](https://eprocurementontology.github.io/WGM_Reports/6th_WGM/6th_eProcurement_WGM.html)
-	* [6th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/6th_WGM/AO10649_ePO_WGM6_20180516.pdf)
+	* [6th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/6th_WGM/AO10649_ePO_WGM6_20180516.pdf)
+	* [6th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/6th_WGM/AO10649_ePO_WGM6_20180516.pptx)
 
 * **20180328** 
-	* [5th WGM Report](https://eprocurementontology.github.io/WGM_Reports/5th_WGM/5th_eProcurement_WGM.html)
-	* [5th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/5th_WGM/AO10649_ePO_WGM5_20180328.pdf)
+	* [5th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/5th_WGM/AO10649_ePO_WGM5_20180328.pdf)
+	* [5th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/5th_WGM/AO10649_ePO_WGM5_20180328.pptx)
 
 * **20180223**
-	* [4th WGM Report](https://eprocurementontology.github.io/WGM_Reports/4th_WGM/4th_eProcurement_WGM.html)
-	* [4th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/4th_WGM/AO10649_ePO_WGM4_20180223_v1_4.pdf)
+	* [4th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/4th_WGM/AO10649_ePO_WGM4_20180223_v1_4.pdf)
+	* [4th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/4th_WGM/AO10649_ePO_WGM4_20180223_v1_4.pptx)
 
 * **20170524**
-	* [3rd WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/3rd_WGM/Report%20Third%20WG%20meeting_2017-05-24.docx)
+	* [3rd WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/3rd_WGM/Report%20Third%20WG%20meeting_2017-05-24.docx)
 
 * **20170426**
-	* [2nd WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/2nd_WGM/Report%20Second%20WG%20meeting%202017-04-26.docx)
+	* [2nd WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/2nd_WGM/Report%20Second%20WG%20meeting%202017-04-26.docx)
 
 * **20170323**
-	* [1st WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/WGM%20Reports/1st_WGM/Report_First%20WG%20meeting%202017-03-23.docx)
+	* [1st WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/1st_WGM/Report_First%20WG%20meeting%202017-03-23.docx)
 </p>
 </details>
 
