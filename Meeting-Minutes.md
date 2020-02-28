@@ -1,3 +1,14 @@
+Please find below the minutes from 11th of February: 
+
+Participants: Paloma Arillo, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Juan Carlos Segura, Natalie Muric, Giampaolo Sellito, Jalini Srisgantharajah, and Enric Staromiejski.
+
+Discussion Point: [Agents and Organisations](https://github.com/eprocurementontology/eprocurementontology/issues/235)
+
+Discussion Point: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
+
+The WG checked which the pending mappings to be discussed are. Everis proposed to discuss the BT-34 Recurrence (see the corresponding mappings and decisions [here](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)).
+
+
 ***
 Please find below the minutes from 04th and 06th of February:
 
