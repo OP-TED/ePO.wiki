@@ -1,3 +1,4 @@
+***
 Please find below the minutes from 04th and 06th of February:
 
 Participants 4/02/2020: Cécile Guasch, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellito, Jalini Srisgantharajah, and Enric Staromiejski
@@ -15,6 +16,11 @@ Topic of Discussion: [Document metadata](https://github.com/eprocurementontology
 
 Action Point:
 * WG: Rediscuss assets after maturity of DCAT
+
+Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
+
+The WG checked the mappings in order to see what is pending and what is needed to be discussed after the new agreements took during the last WG meetings (roles, organization, planning, etc.).
+
 
 ***
 
