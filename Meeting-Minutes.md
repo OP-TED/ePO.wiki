@@ -1,4 +1,4 @@
-Please find below a first version of  the minutes of  the yesterday meeting: 
+Please find below the minutes from the 20th of February: 
 
 Participants: Paloma Arillo, Giorgia Lodi, Thor Møller, Natalie Muric, Claudia Ribeiro, Juan Carlos Segura, and Enric Staromiejski. 
 
