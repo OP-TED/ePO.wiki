@@ -4,6 +4,8 @@ Participants: Paloma Arillo, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Tho
 
 Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings/Ontology_eForms_Mapping_New%20Regulation.xlsx)
 
+The following Business Terms were discussed: BT-67, BT-747, BT-748, BT-749, BT-750, BT-40
+
 ***
 
 Please find below the minutes from the 20th of February: 
