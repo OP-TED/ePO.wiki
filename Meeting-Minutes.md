@@ -10,6 +10,17 @@ The following Business Terms were discussed: BT-748, BT-40
 
 ***
 
+Please find below the minutes from the 26th February: 
+
+Participants: Paloma Arillo Aranda, Sofia Berenguer,  Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto
+
+Topic of Discussion:[Discussion Procurement Criteria](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/DiscussionProcurementCriteria.pptx)
+
+In order to finalise the mapping, an extra meeting was needed with the OP and some WG members to discuss the Selection Criteria. During this meeting a way on how to model and mapp the Selection Criterion, whether using CodeLists or representing the subcriterion as subclasses of the Selection Criterion class. 
+
+
+***
+
 Please find below the minutes from the 25th of February: 
 
 Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajah, and Enric Staromiejski.
