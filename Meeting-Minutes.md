@@ -2,7 +2,7 @@ Please find below the minutes from the 27th of February:
 
 Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Jerry Dimitriou, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
 
-Topic of Discussion: [Selection Criteria](https://github.com/eprocurementontology/eprocurementontology/issues/236)
+Topic of Discussion: [Procurement Criteria](https://github.com/eprocurementontology/eprocurementontology/issues/236)
 
 Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
 
