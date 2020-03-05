@@ -6,6 +6,10 @@ Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocure
 
 The following Business Terms were discussed: BT-67, BT-747, BT-748, BT-749, BT-750, BT-40
 
+Action Points:
+•	@everis, @OP, @WG: Extra session to discuss how to map the selection criterion.
+
+
 ***
 
 Please find below the minutes from the 20th of February: 
