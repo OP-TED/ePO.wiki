@@ -18,6 +18,8 @@ Topic of Discussion:[Discussion Procurement Criteria](https://github.com/eprocur
 
 In order to finalise the mapping, an extra meeting was needed with the OP and some WG members to discuss the Selection Criteria. During this meeting a way on how to model and map the Selection Criterion, whether using CodeLists or representing the subcriterion as subclasses of the Selection Criterion class. 
 
+Action Point: 
+•	@everis, to create two diagrams. One includes code lists and the other one the subcriteria are represented as subclasses.
 
 ***
 
