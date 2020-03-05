@@ -26,6 +26,7 @@
   * [Notice Types](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/NoticeTypes.pptx)
   * [ePO-LEX Resource Versioning and Identification](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/ePO-LEX-ResourceVersioningAndIDentification(2).pptx)
   * [ePO-Roles](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/ModellingRoles.pptx)
+  * [Discussion Procurement Criteria](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/DiscussionProcurementCriteria.pptx)
 
 
 </details>
