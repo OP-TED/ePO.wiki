@@ -1,3 +1,15 @@
+Please find below the minutes from the 28th of February:
+
+Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Jerry Dimitriou, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+
+Topic of Discussion: Selection Criteria
+
+Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)
+
+The following Business Terms were discussed: BT-748, BT-40
+
+***
+
 Please find below the minutes from the 25th of February: 
 
 Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajah, and Enric Staromiejski.
