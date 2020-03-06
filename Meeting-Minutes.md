@@ -4,7 +4,7 @@ Participants: Paloma Arillo Aranda, Giorgia Lodi, Natalie Muric, Juan Carlos Seg
 
 Topic of Discussion: [eForms issue 329](https://github.com/eForms/eForms/issues/329)
 
-This issue was not discussed sufficiently and was decided to check the mapping. The WG checked the corresponding BT and after reading the issue, the comments provided, and the review of the mapping it was performed properly. 
+The working group checked that the eForms issue 329 was correctly implemented in the eProcurement Ontology it was concluded that the implementation met the requirements.
 
 Topic of Discussion: [eForms issue 330](https://github.com/eForms/eForms/issues/330)
 
