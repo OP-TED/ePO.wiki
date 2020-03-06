@@ -1,6 +1,6 @@
 Please find below the minutes from the 05th of March: 
 
-Participants: Paloma Arillo, Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski.
+Participants: Paloma Arillo Aranda, Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski.
 
 Topic of Discussion: [eForms issue 329](https://github.com/eForms/eForms/issues/329)
 
