@@ -26,7 +26,7 @@ Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Vibeke Engesaeth,
 
 Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings/Ontology_eForms_Mapping_New%20Regulation.xlsx)
 
-The following BTs were discussed: BT-752, BT-7531, BT-7532
+The following BTs were discussed: BT-541, BT-5421, BT-5422, BT-5423, BT-543, BT-752, BT-7531 and BT-7532
 
 Action Points: 
 
