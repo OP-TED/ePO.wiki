@@ -30,7 +30,7 @@ The following BTs were discussed: BT-752, BT-7531, BT-7532
 
 Action Points: 
 
-•	@everis - change the mapping according to new agreements on selection criterion and that affects to the award criterion
+•	@everis - change the mapping according to new agreements on selection criterion and that affects to the award criterion: "The WG discussed about the attributes of the "criterion" class. The WG decided to remove those attributes that are not used in ePO (e.g. Objective attribute). Since the CCCEV is not finalised  the WG analysed the attributes of the Criterion class and it was decided to move them to Procurement Criterion, Selection Criterion, Award Criterion, they can be moved to the CCEV later if necessary. 
  
 •	@WG - Pay visit to the UBL communication channel
 
