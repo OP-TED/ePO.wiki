@@ -9,13 +9,13 @@ The working group checked that the eForms issue 329 was correctly implemented in
 Topic of Discussion: [eForms issue 330](https://github.com/eForms/eForms/issues/330)
 
 The WG checked the reply from eForms and according to it. The WG said that the mapping was performed properly so no further actions were needed concerning the mapping in ePO. However, from this discussion the following modeling actions took place:
-* The attributes of the StatisticalInformation class refer to the TenderLot, as in eForms the statistical information is aggregated to the + Notice Result; ++ BG-137 Procedure Lot Result; +++ BG-712 Received Submissions; ++ BG-320 Tender. Therefore the attributes have been renamed in order to clarify that they refer to TenderLot.
+* The attributes of the StatisticalInformation class refer to the TenderLot.  This is concluded from the fact that the eForms statistical information is aggregated from the + Notice Result; ++ BG-137 Procedure Lot Result; +++ BG-712 Received Submissions; ++ BG-320 Tender. Therefore the attributes have been renamed in order to clarify that they refer to TenderLot.
 
  
 
 Action Points: 
 
-•	@everis - Add tender lot in the attributes of the Statistical information class.
+•	@everis - Add TenderLot in the attributes of the Statistical information class.
 
 
 ***
