@@ -1,3 +1,25 @@
+Please find below the minutes from the 05th of March: 
+
+Participants: Paloma Arillo, Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski.
+
+Topic of Discussion: [eForms issue 329](https://github.com/eForms/eForms/issues/329)
+
+This issue was not discussed sufficiently and was decided to check the mapping. The WG checked the corresponding BT and after reading the issue, the comments provided, and the review of the mapping it was performed properly. 
+
+Topic of Discussion: [eForms issue 330](https://github.com/eForms/eForms/issues/330)
+
+The WG checked the reply from eForms and according to it. The WG said that the mapping was performed properly so no further actions were needed concerning the mapping in ePO. However, from this discussion the following modeling actions took place:
+* The attributes of the StatisticalInformation class refer to the TenderLot, as in eForms the statistical information is aggregated to the + Notice Result; ++ BG-137 Procedure Lot Result; +++ BG-712 Received Submissions; ++ BG-320 Tender. Therefore the attributes have been renamed in order to clarify that they refer to TenderLot.
+
+ 
+
+Action Points: 
+
+•	@everis - Add tender lot in the attributes of the Statistical information class.
+
+
+***
+
 Please find below the minutes from the 03rd of March: 
 
 Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski.
