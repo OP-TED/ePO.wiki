@@ -30,7 +30,8 @@ The following BTs were discussed: BT-752, BT-7531, BT-7532
 
 Action Points: 
 
-•	@everis - change the mapping according to new agreements on selection criterion and that affects to the award criterion 
+•	@everis - change the mapping according to new agreements on selection criterion and that affects to the award criterion
+ 
 •	@WG - Pay visit to the UBL communication channel
 
 
