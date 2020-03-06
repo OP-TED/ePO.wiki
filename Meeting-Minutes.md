@@ -1,3 +1,19 @@
+Please find below the minutes from the 03rd of March: 
+
+Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski.
+
+Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings/Ontology_eForms_Mapping_New%20Regulation.xlsx)
+
+The following BTs were discussed: BT-752, BT-7531, BT-7532
+
+Action Points: 
+
+•	@everis - change the mapping according to new agreements on selection criterion and that affects to the award criterion 
+•	@WG - Pay visit to the UBL communication channel
+
+
+***
+
 Please find below the minutes from the 27th of February:
 
 Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Jerry Dimitriou, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
