@@ -7,6 +7,7 @@ Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocure
 The following BTs were discussed:BT-768 Contract Framework Agreement
 
 Topic of Discussion: Strategic Procurement Definition
+
 **Old definition**
 Condition that aims to reduce the environmental impacts of the procurement, fulfil social objectives and/or buy an innovative work, supply or service.
 
@@ -24,6 +25,7 @@ Based on https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0411 (see p
 WG Approval 10/03/2020
 
 Topic of Discussion: Green Procurement Definition
+
 **Old definition:**
 Approach whereby public authorities seek to procure goods, services and works with a reduced environmental impact throughout their life cycle when compared to goods, services and works with the same primary function that would otherwise be procured.
 
