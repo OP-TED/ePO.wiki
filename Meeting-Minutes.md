@@ -18,7 +18,7 @@ Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lo
 
 The following BTs were discussed:BT-768 Contract Framework Agreement
 
-**Topic of Discussion:** Strategic Procurement Definition
+**Topic of Discussion:** [Strategic procurement](https://github.com/eprocurementontology/eprocurementontology/issues/227)
 
 **Old definition**
 
