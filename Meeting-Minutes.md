@@ -2,9 +2,10 @@ Please find below the minutes from the 12th of March:
 
 Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Timo Rantanen, Roberto Reale, Giampaolo Sellitto, Helder Santos, Juan Carlos Segura, and Enric Staromiejski.
 
-Topic of Discussion: Buyer
+Topic of Discussion: [Buyer](https://github.com/eprocurementontology/eprocurementontology/issues/237)
 
 Action Point: 
+
 @everis: Add a link to the EU Vocabularies where the code list is available and just add three codes the rest no needed. It is just to avoid a lot of work mantaining them. See the buyer diagram.
 
 ***
