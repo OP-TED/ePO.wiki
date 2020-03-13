@@ -13,7 +13,7 @@ Condition that aims to reduce the environmental impacts of the procurement, fulf
 Additional Information:
 The conditions must be achieved via either technical specifications, selection criteria, award criteria and contract terms.
 
-**New definition: **
+**New definition**
 Public procurement that contributes to achieving pressing policy goals.
 
 Additional Information:
