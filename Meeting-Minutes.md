@@ -38,7 +38,7 @@ Based on https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0411 (see p
 
 WG Approval 10/03/2020
 
-**Topic of Discussion:** Green Procurement Definition
+**Topic of Discussion:** [Green procurement](https://github.com/eprocurementontology/eprocurementontology/issues/230)
 
 **Old definition:**
 
