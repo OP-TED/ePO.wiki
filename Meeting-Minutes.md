@@ -2,19 +2,21 @@ Please find below the minutes from the 10th of March:
 
 Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, Jalini Srisgantharajah, and Enric Staromiejski.
 
-Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings/Ontology_eForms_Mapping_New%20Regulation.xlsx)
+**Topic of Discussion:** [Mappings](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings/Ontology_eForms_Mapping_New%20Regulation.xlsx)
 
 The following BTs were discussed:BT-768 Contract Framework Agreement
 
-Topic of Discussion: Strategic Procurement Definition
+**Topic of Discussion:** Strategic Procurement Definition
 
 **Old definition**
+
 Condition that aims to reduce the environmental impacts of the procurement, fulfil social objectives and/or buy an innovative work, supply or service.
 
 Additional Information:
 The conditions must be achieved via either technical specifications, selection criteria, award criteria and contract terms.
 
 **New definition**
+
 Public procurement that contributes to achieving pressing policy goals.
 
 Additional Information:
@@ -24,9 +26,10 @@ Based on https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0411 (see p
 
 WG Approval 10/03/2020
 
-Topic of Discussion: Green Procurement Definition
+**Topic of Discussion:** Green Procurement Definition
 
 **Old definition:**
+
 Approach whereby public authorities seek to procure goods, services and works with a reduced environmental impact throughout their life cycle when compared to goods, services and works with the same primary function that would otherwise be procured.
 
 Additional Information:
