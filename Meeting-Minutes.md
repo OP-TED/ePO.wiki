@@ -8,6 +8,7 @@ OP explained that everis carried out an analysis to identify those classes that 
 
 Action Points: 
 - @everis: Check that the classes identified as not used are not used indirectly.
+- CG to check on how the term Nationality is defined by the Anti-Money Laundering Directive
 
 Topic of Discussion: [Mappings](https://github.com/eprocurementontology/eprocurementontology/tree/v2.0.1/v2.0.1/03-Analysis%20and%20design/Mappings)  - BT-706 Winner Owner Nationality
 
@@ -37,6 +38,9 @@ Concerning to the attribute in the Buyer class named "OtherActivityDescription",
 
 -	“In the ePO ontology a taxonomy with all activities, based on different classifications (COFOG, UTILITIES, NACE), will be provided. In ePO, this element is to be used exclusively to complement the definition attached to the MainActivityCode.
 However, in eForms, there is the code "other" to cover undefined activities. For mapping to this eForms feature, one could also use this property.”
+
+Action Points: 
+-	TR: Provide an example of where a buyer would have difficulty choosing from the codes in the main activity table and where it would be advantageous to use the NACE code. 
 
 
 ***
