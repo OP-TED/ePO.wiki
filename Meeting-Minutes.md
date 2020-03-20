@@ -29,14 +29,13 @@ The WG discussed the issue "topic of discussion" that was created in GitHub and 
 
 In this issue was reflected the discussion that took place in the last meeting. According to Jachym’s reply is possible that Buyer has activities in the Public Sector and Private Sector at the same time. Taking into account this response the WG said that if it is needed to know if the buyer has another activity that is not the one specified in the code list main-activity or other main activity the following ideas were proposed: 
 
--	to add an attribute in the Buyer class named "OtherActivityDescription". 
--	to call the code list “other main activities” as NACE.
+-	to call the code list “other main activities” as "NACE".
 
-The WG was more convinced with the second idea and the code list was renamed by NACE. Also, the property linking the Buyer to the code was named “hasEntityActivity”.  Additionally, the WG discussed the need to have two attributes, one for the mainactivity code and the other one for the NACE code. According to the disjointness, this is not possible, we should have just one and then the user selects which code is used. The final decision was to have these two codes and the same predicate with a disjoint to both codes, or the main activity is one or the other one. The attribute in the Buyer class for the codes was named "MainActivityType" code.
+Also, the property linking the Buyer to the code was named “hasEntityActivity”.  Additionally, the WG discussed the need to have two attributes, one for the mainactivity code and the other one for the NACE code. According to the disjointness, this is not possible, we should have just one and then the user selects which code is used. The final decision was to have these two codes and the same predicate with a disjoint to both codes, or the main activity is one or the other one. The attribute in the Buyer class for the codes was named "MainActivityType" code.
 
-Concerning to the first idea proposed to add an attribute in the Buyer class named "OtherActivityDescription", the WG proposed to rename it by “ActivityDescription” and the following note of when this should be used was added in the model:
+Concerning to the attribute in the Buyer class named "OtherActivityDescription", the WG decidedd to rename it “ActivityDescription” and the following note of when this should be used was added in the model:
 
--	“In the ePO ontology a taxonomy with all activities, based on different classifications (COFOG, UTILITIES, NACE), will be provided. In ePO, this field is to be used exclusively to complement the definition attached to the MainActivityCode.
+-	“In the ePO ontology a taxonomy with all activities, based on different classifications (COFOG, UTILITIES, NACE), will be provided. In ePO, this element is to be used exclusively to complement the definition attached to the MainActivityCode.
 However, in eForms, there is the code "other" to cover undefined activities. For mapping to this eForms feature, one could also use this property.”
 
 
