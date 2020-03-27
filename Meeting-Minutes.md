@@ -1,3 +1,15 @@
+Please find below the minutes from the 24th and 26th of March: 
+
+Participants 24th March: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski.
+
+Participants 26th of March: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski.
+
+Topic of Discussion: [Organisation Roles and Subroles](https://github.com/eprocurementontology/eprocurementontology/issues/240)
+
+Action Point: @everis- Add attributes to Business from the Core Business Vocabulary
+
+***
+
 Please find below the minutes from the 19th of March:
 
 Participants: Paloma Arillo Aranda, Cécile Guasch, Vibeke Engesaeth, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
