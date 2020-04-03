@@ -7,11 +7,10 @@ Participants 02nd of April: Paloma Arillo Aranda, Laszlo Ketszeri, Giorgia Lodi,
 Topic of Discussion: [Organisation Roles and Subroles](https://github.com/eprocurementontology/eprocurementontology/issues/240)
  
 Action Points:
-
-	- @everis check code legal-form-type. This code is not in euvocabularies. It comes from a directive. To take in the future. 
-	- @everis apply similar mapping of the BT-165to BT-706 and BT-746. 
-	- @everis completation of the mediation body and review body. 
-@everis change the porperties that link Procedure Terms and Organization
+- @everis check code legal-form-type. This code is not in euvocabularies. It comes from a directive. To take in the future. 
+- @everis apply similar mapping of the BT-165to BT-706 and BT-746. 
+- @everis completation of the mediation body and review body. 
+- @everis change the porperties that link Procedure Terms and Organization.
 
 ***
 
