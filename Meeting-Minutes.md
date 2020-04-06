@@ -1,8 +1,8 @@
 Please find below the minutes from the 31st of March and the 02nd of April:
 
-Participants 31st of March: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
+Participants 31st of March: Paloma Arillo Aranda, Sofia Berenguer, Cécile Guasch, Laszlo Ketszeri, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, Enric Staromiejski and Arleta Wlodarcyk 
 
-Participants 02nd of April: Paloma Arillo Aranda, Laszlo Ketszeri, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
+Participants 02nd of April: Paloma Arillo Aranda, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
 
 Topic of Discussion: [Organisation Roles and Subroles](https://github.com/eprocurementontology/eprocurementontology/issues/240)
  
