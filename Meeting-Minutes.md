@@ -1,6 +1,23 @@
+Please find below the minutes from the 7th of April:
+
+Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Timo Rantanen, Roberto Reale, Hector Rico, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, Enric Staromiejski.
+
+Topic of Discussion: [Organisation Roles and Subroles](https://github.com/eprocurementontology/eprocurementontology/issues/240)
+
+Action Point: @everis to check the relationship between Location and Channel. 
+
+Topic of Discussion: Evaluation Method Type
+
+The WG discussed the need of whether it is correct to have a code list with pass, fail, weighted. OP explains that the other day was a meeting with ESPD were the PASS-FAIL topic was discussed. In this meeting was said that you don't have to pass everything first. It only works when there is a minimum level. The WG said that it is needed to pass the qualification first, and the second step is the evaluation. Moreover, the WG said that the Weighting is for the evaluation and it is part of the technical offer. 
+ 
+As a conclusion of the discussion the WG decided that, for time being, it does not affect the ontology. However, after we finish the eForms, we will move on to the ESP to make sure that everything is covered in the ontology for the ESPD.
+
+
+***
+
 Please find below the minutes from the 31st of March and the 02nd of April:
 
-Participants 31st of March: Paloma Arillo Aranda, Sofia Berenguer, Cécile Guasch, Laszlo Ketszeri, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, Enric Staromiejski and Arleta Wlodarcyk 
+Participants 31st of March: Paloma Arillo Aranda, Sofia Berenguer, Cécile Guasch, Laszlo Ketszeri, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, Enric Staromiejski and Arleta Wlodarcyk. 
 
 Participants 02nd of April: Paloma Arillo Aranda, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
 
