@@ -1,3 +1,13 @@
+Please find below the minutes of 21st of April:
+
+**Participants:** Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+
+**Topic of discussion:** [Organisation Roles and Subroles](https://github.com/eprocurementontology/eprocurementontology/issues/240)
+
+**Action Point:** @everis to finalise the definition of the "Function" class with the addition of examples. 
+
+***
+
 Please find below the minutes of the 14th, 15th, 16th and 17th of April: 
 
 **Participants 14th of April:**  Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
