@@ -24,7 +24,7 @@ During the creation of the definition of the Procurement Criterion, the WG detec
 
 Please find below the minutes of 21st of April:
 
-**Participants:** Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+**Participants:** Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh and Enric Staromiejski.
 
 **Topic of discussion:** [Organisation Roles and Subroles](https://github.com/eprocurementontology/eprocurementontology/issues/240)
 
@@ -34,7 +34,7 @@ Please find below the minutes of 21st of April:
 
 Please find below the minutes of the 14th, 15th, 16th and 17th of April: 
 
-**Participants 14th of April:**  Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
+**Participants 14th of April:**  PAna Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
 
 **Participants 15th of April:** Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, and Enric Staromiejski. 
 
@@ -56,7 +56,7 @@ Please find below the minutes of the 14th, 15th, 16th and 17th of April:
 
 Please find below the minutes from the 7th of April:
 
-Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Timo Rantanen, Roberto Reale, Hector Rico, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh, Enric Staromiejski.
+Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Timo Rantanen, Roberto Reale, Hector Rico, Marc Christopher Schmidt, Juan Carlos Segura, Giampaolo Sellitto, Jalini Srisgantharajh and Enric Staromiejski.
 
 Topic of Discussion: [Organisation Roles and Subroles](https://github.com/eprocurementontology/eprocurementontology/issues/240)
 
@@ -64,9 +64,9 @@ Action Point: @everis to check the relationship between Location and Channel.
 
 Topic of Discussion: Evaluation Method Type
 
-The WG discussed the need of whether it is correct to have a code list with pass, fail, weighted. OP explains that the other day was a meeting with ESPD were the PASS-FAIL topic was discussed. In this meeting was said that you don't have to pass everything first. It only works when there is a minimum level. The WG said that it is needed to pass the qualification first, and the second step is the evaluation. Moreover, the WG said that the Weighting is for the evaluation and it is part of the technical offer. 
+The WG discussed the need of whether it is correct to have a code list with pass, fail, weighted. OP explained that the other day there was a discussion where the PASS-FAIL topic was discussed. In this meeting it was suggested contrary to some participants understanding that a tenderer does not have to pass all selection criterion first, a weighting was used to see who passed or fail otherwise there would always need to be  a minimal value for the criterion.  During the aforementioned meeting it was decided to ask implementers in the ontology group of their thoughts. The opinion in the WG was that a criterion needed to pass the selection criterion first, and the second step in a multi-stage procedure was to apply the weightings to see which economic operators could proceed to the award phase. 
  
-As a conclusion of the discussion the WG decided that, for time being, it does not affect the ontology. However, after we finish the eForms, we will move on to the ESP to make sure that everything is covered in the ontology for the ESPD.
+As a conclusion of the discussion the WG decided that, for the time being, it does not affect the ontology at this point in time and that the discussion should be passed back for discussion in the ESPD.  Marc Christopher agreed to seek a legal opinion on the situation. 
 
 
 ***
