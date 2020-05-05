@@ -1,3 +1,30 @@
+Please find below the minutes of the 28th of April: 
+
+Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Maria Font, Giorgia Lodi, Thor Møller, Roberto Reale, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajh.
+
+**Topic of Discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+
+During the meeting the Working Group was working on the definitions of the following concepts: 
+
+* epo:Agent
+* epo:RegisteredOrganization
+* epo:Business
+* epo:EconomicOperator
+* epo:System
+* epo:PublicOrganisation
+* epo:Person
+* epo:Location
+* epo:OpeningHoursSpecification
+* epo:Period
+* epo:Address
+* epo:Buyer
+* epo:ContractingEntityIndicator (Attribute of the class epo:Buyer)
+* epo:ProcurementServiceProvider
+
+The above concepts can be also consulted in the diagrams "Agent" and "Buyer and Organization", see [here](https://eprocurementontology.github.io/CDM_Report/HTML/index.htm)
+
+***
+
 Please find below the minutes of the 23rd of April:
 
 **Participants:** Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, and Jalini Srisgantharajh.
