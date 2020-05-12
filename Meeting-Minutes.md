@@ -20,7 +20,7 @@ _The reason why this classification is associated to the buyer and not to the ag
 
 Action Points: 
 
-* @everis to propose definitions for common concepts (Additional Information, Description, endpoint, name, title (see DC terms also for ID)
+* @everis to propose definitions for common concepts (Additional Information, Description, endpoint, name, title (see DC terms also for ID))
 
 * @everis to change in the eForms mappings that endpoint is not anymore URI, it is now text
 
