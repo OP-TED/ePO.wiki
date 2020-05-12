@@ -10,7 +10,7 @@ During both meetings the following concepts were defined:
 
 * epo:BuyerLegalType. The concept was renamed by "BuyerType". In addition, the WG added the following information to clarify the roles usage: "_This is the legal form of an agent when it plays the role of the buyer._
 
-_The reason why this classification is associated to the buyer and not to the agent is that these categories are included in the legislation and to avoid the misunderstanding that these categories define the legal nature of the organisation. This may not be necessarily the case, since the categories refer to the agent exclusively when playing the role of buyer but not to the "legal form" of the buyer._"
+_The reason why this classification is associated to the buyer and not to the agent is that these categories are included in the procurement legislation and to avoid the misunderstanding that these categories define the legal nature of the organisation. This may not be necessarily the case, since the categories refer to the agent exclusively when playing the role of buyer but not to the "legal form" of the buyer._"
 * epo:MainActivityType. This attribute was moved to the "Organisation" class since a Buyer that is a role can be the role of an Organisation.
 * epo:ActivityDescription. It was also moved to the Organisation class by the same reasons than the "MainActivityType".
 * epo:BuyerLegalTypeDescription. The WG decided to remove this attribute from the Buyer class since eForms does not use this term for other types of Buyer. 
