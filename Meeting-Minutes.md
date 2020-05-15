@@ -1,8 +1,31 @@
-Please find below the minutes of the 4th and 5th of May: 
+Please find below the minutes of the 12th of May: 
 
-Participants 4th of May: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Giampaolo Sellitto, Juan Carlos Segura, and Enric Staromiejski.
+Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura, and Giampaolo Sellitto.
 
-Participants 5th of May: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Giampaolo Sellitto, Juan Carlos Segura, Jalini Srisgantharajh, and Enric Staromiejski.
+**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+
+During both meetings the following concepts were defined: 
+
+* epo:FormalOrganization
+* epo:RegisteredOrganisation
+* epo:RecurrenceIndicator (epo:ContractNotice)
+* epo:PreferredPublicationDate (epo:Notice)
+* epo:FormType (epo:Notice)
+* epo:NotificationPhasesType (epo:Notice)
+* epo:NotificationPhasesContentType. The enumeration name, the property and the mapping were changed.
+* epo:DPSUsage (epo:DynamicPurchaseESystemTechnique) 
+* epo:DPSCondition (epo:DynamicPurchaseESystemTechnique)
+* epo:ReceptionDate (epo:Document)
+* epo:DispatchDate (epo:Document)
+* epo:UUID (epo:Document)
+ 
+***
+
+Please find below the minutes of the 5th and 7th of May: 
+
+Participants 5th of May: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Giampaolo Sellitto, Juan Carlos Segura, and Enric Staromiejski.
+
+Participants 7th of May: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Giampaolo Sellitto, Juan Carlos Segura, Jalini Srisgantharajh, and Enric Staromiejski.
 
 **Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
 
