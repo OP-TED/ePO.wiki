@@ -1,6 +1,6 @@
 Please find below the minutes of the 12th of May: 
 
-Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura, and Giampaolo Sellitto.
+Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Vibeke Engesaeth, Maria Font, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Jalini Srisgantharajh.
 
 **Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
 
