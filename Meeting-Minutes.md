@@ -1,6 +1,35 @@
+Please find below the minutes of the 29th of May: 
+
+Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Natalie Muric, Thor Møller, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto.
+
+**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+
+During the meeting the following concepts were defined: 
+
+* epo:AwardCriterionType
+* epo:FixedValue
+* epo:Size
+* epo:JustificationType
+
+Other modelling actions:
+
+* epo:EOSizeType was moved from EconomicOperator to Business. 
+* epo:CountryIdentification class was removed.
+
+Action Points: 
+
+* @OP: To find a definition for the AwardDimension
+* @everis: Use the common definition for the NonAwardJustification
+* @everis: To check some attributes if they are used in TED
+* @everis-ESPD: Definitions for CriterionPropertyGroup
+* @OP:DesignContestRegimeTerm to check definition in TED
+* @OP: To check EOGroupType
+
+***
+
 Please find below the minutes of the 19th and 26th of May: 
 
-Participants 19th May: Paloma Arillo Aranda, Vibeke EngesaethMaria Font, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Jalini Srisgantharajh.
+Participants 19th May: Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Jalini Srisgantharajh.
 
 Participants 26th May: Ana Aido, Paloma Arillo Aranda, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, and Giampaolo Sellitto.
 
