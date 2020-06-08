@@ -1,3 +1,24 @@
+Please find below the minutes of the 02nd of June
+
+Participants: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Jalini Srisgantharajh.
+
+**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+
+During the meeting the following concepts were defined: 
+
+* epo:Name
+* epo:AdditionalInformation
+* epo:Description
+* epo:Title
+* epo:Justification
+* epo:AbnormallyLowJustification
+
+Action points:
+
+* @OP, to relook the AwardCriteria and the AwardDimensionType
+
+***
+
 Please find below the minutes of the 29th of May: 
 
 Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Natalie Muric, Thor Møller, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto.
