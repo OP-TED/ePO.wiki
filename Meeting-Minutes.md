@@ -1,3 +1,27 @@
+Please find below the minutes of the 9th and 11th of June
+
+Participants 9th of June: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, and Giampaolo Sellitto.
+
+Participants 11th of June: Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Jalini Srisgantharajh.
+
+**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+
+During the meeting the following concepts were defined: 
+
+* EstimatedContractNoticeublicatinoDate
+* AcceleratedProcedureJustification
+* ProcedureType
+* AdditionalInformationDeadline
+* CurrencyType
+* AvailabilityDate
+* NonpublicationJustification
+* MainClassification 
+* AdditionalCategory
+* ContractNatureType 
+* AdditionalContractNature
+
+***
+
 Please find below the minutes of the 04th of June
 
 Participants: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, and Giampaolo Sellitto.
