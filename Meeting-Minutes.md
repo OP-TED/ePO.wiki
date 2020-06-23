@@ -8,7 +8,7 @@ Participants 18th June: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Nata
 
 The OP explains the need to change the roles and subroles due to the mappings of the current TED forms to the eProcurement Ontology. The OP explains that as the model is now, it is not possible to know which subrole (e.g. recipient, execution of the payment, etc.) is playing a role and its participation in a Lot. For that purpose, Giorgia Lodi explained a couple of examples created to solve the situation. After the explanation of the examples, the WG continued discussing and trying to solve the problem with the usage of examples. The following presentation captures some of the possible solutions to the problem. However, the WG did not arrive at an agreement and everis will propose a solution for the next 25th of June. 
 
-[Presentation:](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/Roles%20and%20Subroles.pptx)
+[Roles and Subroles presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/Roles%20and%20Subroles.pptx)
 
 ***
 
