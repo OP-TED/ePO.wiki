@@ -1,4 +1,26 @@
-Please find below the minutes of 25th of June: 
+Please find below the minutes of the 30th of June: 
+
+Participants: Paloma Arillo Aranda, Giorgia Lodi, Thor Møller, Natalie Muric, Ioannis Rousochatzakis, Juan Carlos Segura Fernández-Carnicero, Jalini Srisgantharajah, and Enric Staromiejski.
+
+**Topic of discussion**: Roles and Subroles
+
+The everis presented the diagram roles and roles which was updated according to the decision made on the 25th June, to implement the subroles as properties. 
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/roles%20and%20subroles.png)
+
+Everis expressed its concerns with the temporary solution. Everis indicated that with this solution same properties have been created for the roles wich complicates the model. Moreover, some disjoints need to be included in order to say when to use one property or the other one. The WG does not like either the new model with the new approach, there are a lot of properties and they complicates the understandability of the model. However, as there is an urgency with the TED mappings the WG agreed to go with this approach, but to make clear that this is a temporaly solution. The WG also asked if the temporary solution works. One action point was assigned to everis to provide to the WG an rdf example to see if the model works. 
+
+Everis proposed another possible solution which is gathered in this presentation [presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/Everis_Roles%26Subroles.pptx) (see slide 4). 
+
+Action Point:
+
+- Everis generate the owl turtle of the roles model. 
+
+- Everis to check if the model works with the new approach.
+
+***
+
+Please find below the minutes of the 25th of June: 
 
 Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
 
