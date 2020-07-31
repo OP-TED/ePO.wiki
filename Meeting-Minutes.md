@@ -1,3 +1,36 @@
+Please find below the minutes of the 21st and 23th of July. 
+
+**Participants 21st of July:** Natalie Muric, Paloma Arillo Aranda, Giampaolo Sellitto, Giorgia Lodi, Cécile Guasch, Enric Staromiejski, and Héctor Rico.
+
+**Participants 23th of July:** Natalie Muric, Paloma Arillo Aranda, Giampaolo Sellitto, Giorgia Lodi, Cécile Guasch, Helder Santos, Enric Staromiejski, and Héctor Rico.
+
+**Topic of Discussion:** Pending Actions from the mappings of the current TED forms / Definitions
+
+The both meetings were focused on the discussion of pending action points that arose from the mappings of the current TED forms to the ePO Ontology.  The pending actions and the discussions were the following ones:
+1.	SubmissionTerm Deadline to change the definition of the attribute. 
+> * The class submission term was revisited and the attributes were made generic to allow the representation of the different Document Types (Tender, Request to Participate, etc)`
+> * The definitions of the attributes have been changed accordingly.
+> * epo:DeadlineRequestToParticipate: DateTime have been removed as it is represented by the epo:ReceiptDeadline DateTime. 
+2.	To discuss with the WGM if the Lot epo:hasContractEstimatedDuration should be ContractEstimatedDuration or ContractDuration. 
+> * In the mapping of eFoms the attribute hasContractEstimatedDuration Period is only applied to Contract Modification
+> * It should be hasEstimatedContractDuration Period for CN, and PIN CFC. Other PINs and CAN and Contract modification require an analysis. 
+> * For the mapping which arose the discussion, F2-2.2.7 Should be Lot hasContractDuration Period 
+3.	To discuss How do you account for when a TenderLot has more than one subcontract (Form 03)
+> * It should be done through Statistical Information. 
+> * By Adding TotalSubcontractedValue and the TotalSubcontractedShare to the Class "StatisticalInformation". 
+> * Also check the mappings in eForms to see whether it was well addressed in the eForms. 
+4.	Discussion Notice on a Buyer Profile.
+> * The WGM saw that Notice in a Buyer Profile is a type of PIN. 
+> * Therefore, it should be connected to other PIN or Notices
+> * The WGM saw that Document Diagram contains two classes, the first one defining eForms Big phases and a second one which contains more granularity “epo:notification-phases-types” (Planning.pin, competition.pin, etc). But the WGM missed a third more granular level, taking into account the sub-sub-types specified in eForms like Planning.Pin.BuyerProfile, Planning.PIN.TimeReduction, etc.
+5.	Additional Topics: 
+> * The WGM saw the need to check out the relationships between Notice, Document, and procedure. “notifies” “announces” and “relatesTo” seems to have many domains. 
+> * In the case of Notifies, it has three domains: PIN, Document, and Notice. And also three ranges: Procedure, PlannedProcurementPart, and CallForCompetition.
+> *  The WGM proposed to remove announces between Document and the Procedure. And instead, go between Notice and Procedure. 
+
+
+***
+
 Please find below the minutes of the 07th, 09th, 14th and 16th July:
 
 Participants 07th of July: Paloma Arillo Aranda, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura Fernández-Carnicero, Jalini Srisgantharajah, and Enric Staromiejski.
@@ -19,15 +52,15 @@ The approach of 4 meetings was focused in the different actions points came up f
 > * Everis presented a new version of the diagram which only includes the class Value
 > * Everis proposed to create a new codelist which will list different type of taxes. 
 > * The WG reviewing the attributes of value, they considered a description attribute for the "OtherCharges"
-> * The final decission of the WG: Put the picture of the value class (note that the currency should be added in the Value, it was removed) 
-> * The WG decided to do the financial Offer value as property that links the tenderLot with Value
+> * The final decision of the WG: Put the picture of the value class (note that the currency should be added in the Value, it was removed) 
+> * The WG decided to do the financial Offer value as a property that links the "TenderLot" with "Value"
 
-2. To discuss with the WG if epo:hasEstimatedTenderInvitationDate Date should be at the Lot Level. Also the DPS termination (in Procedure we have “CompetitionTermination” and according to its definition it is the same than the “DPSTermination”).
+2. To discuss with the WG if epo:hasEstimatedTenderInvitationDate Date should be at the Lot Level. Also the DPS termination (in Procedure we have “CompetitionTermination” and according to its definition it is the same as the “DPSTermination”).
 > * The WG discussed whether the EstiamtedTender… should be in Lot. The WG agreed and then in the ontology we have to included in the Extension
 > * Concerning the DPS, we have changed the definition of the CompetitionTermination attribute: No further contracts will be awarded in this procedure. 
 Additional Information: PIN for Competition needs to be signaled. This field can be used even if no contracts are awarded in the contract award notice.
-> * The decided to remove the note in the DPS termination class 
-> * For the mappings the decission was to use the DPS termination
+> * The WG decided to remove the note in the DPS termination class 
+> * For the mappings the decision was to use the DPS termination
 
 3. Winner and how to know its relation with contract
 > * Giorgia explained her proposal as resolution of the probelm. The proposal is to have a Consortium class in order to be aligned with the w3c Organization ontology. In the W3C ontology consortium is equal to CollaborationOrganization. However, we can extend the class with our own name that could be "Consortium". The WG agreed. 
