@@ -1,6 +1,6 @@
 Please find below the minutes of the 30th of July.
 
-**Participants 30th**: Paloma Arillo Aranda, Cécile Guash, Georgia Lodi, Thor Møller, Giampaolo Sellitto, Ana Aido, Enric Staromiejski, and Héctor Rico.
+**Participants 30th**: Ana Aido, Paloma Arillo Aranda, Cécile Guash, Giorgia Lodi, Thor Møller, Giampaolo Sellitto, Héctor Rico and Enric Staromiejski.
 
 **Topics of Discussion**: CPB, Framework Agreement Technique, Pending Topics from the current TED form mappings.
 
@@ -43,7 +43,7 @@ The definition was changed to: “The time limit by which the security clearance
 
 Please find below the minutes of the 28th of July.
 
-**Participants 28th:** Paloma Arillo Aranda, Cécile Guash, Georgia Lodi, Thor Møller, Giampaolo Sellitto, Ana Aido, Ioannis Rousochatzakis, Enric Staromiejski, and Héctor Rico. 
+**Participants 28th:** Ana Aido, Paloma Arillo Aranda, Cécile Guash, Giorgia Lodi, Thor Møller, Helder Santos, Giampaolo Sellitto, Roberto Reale, Héctor Rico, Ioannis Rousochatzakis and Enric Staromiejski. 
 
 
 **Topic of discussion:** #242 TenderReceivedPerLot
@@ -85,9 +85,9 @@ The mapping of the changes made will be taken into account on eForms mapping to 
 ***
 Please find below the minutes of the 21st and 23th of July. 
 
-**Participants 21st of July:** Natalie Muric, Paloma Arillo Aranda, Giampaolo Sellitto, Giorgia Lodi, Cécile Guasch, Enric Staromiejski, and Héctor Rico.
+**Participants 21st of July:**  Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Héctor Rico, Helder Santos, Giampaolo Sellitto, Enric Staromiejski.
 
-**Participants 23th of July:** Natalie Muric, Paloma Arillo Aranda, Giampaolo Sellitto, Giorgia Lodi, Cécile Guasch, Helder Santos, Enric Staromiejski, and Héctor Rico.
+**Participants 23th of July:**  Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Héctor Rico, Helder Santos, Giampaolo Sellitto, Enric Staromiejski.
 
 **Topic of Discussion:** Pending Actions from the mappings of the current TED forms / Definitions
 
