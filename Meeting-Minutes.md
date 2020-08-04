@@ -1,3 +1,88 @@
+Please find below the minutes of the 30th of July.
+
+**Participants 30th**: Paloma Arillo Aranda, Cécile Guash, Georgia Lodi, Thor Møller, Giampaolo Sellitto, Ana Aido, Enric Staromiejski, and Héctor Rico.
+
+**Topics of Discussion**: CPB, Framework Agreement Technique, Pending Topics from the current TED form mappings.
+
+**Central Purchasing Body: (Issue 245 CPB can be responsibleOf procedure)**
+For the pilot, it was needed to know who is responsible for a procedure. The Central Purchasing Body can be responsible of the procedure and the model until the meeting did not reflect it clearly. 
+Before the modification, the CPB actAs Buyer and is responsibleOf the procedure. The discussion went around the need to add or not the object property responsibleOf also between CPB and Procedure. 
+
+Finally, the WG concluded: 
+1.	Remove the property actAs
+2.	CPB is a subclass of Buyer
+3.	Remove the attribute and property related to the SubRoleType for the CPB. It inherits from buyer. 
+
+**JointProcurement discussion:**
+
+The main question was how to express the leader of the procedure when it is a JointProcurement. 
+To have a consistent representation of the organisation roles when a Joint Procurement is it was agreed to have role for the different organisations involved in an “OrganisationGroup”. Thus, the Group-member role was included in the epo:organisation-subrole code list. 
+Then, Group Leader and Group Member are the expected roles for organisations within an “OrganisationGroup”. 
+
+**FrameworkAgreementTechnique Discussion**
+
+The discussion started on whether a lot uses or not a frameworkAgreementTechnique in a frameworkAgreement. 
+Since the FrameworkAgreement establishes a Technique then a FrameworkAgreementTechnique is ConcludedBy a FrameworAgreement. Then it was missing the inverse property. 
+
+The WG agreed on the addition of “epo:concludesFrameworkAgreementTechnique”.
+
+**Pending topics for the mappings of current TED Forms:**
+*  Tender Validity Duration:
+
+During past sessions of WG, it was discussed the “SubmissionTerm” attributes, where it was deleted the TenderValidityDuration and only was kept the ValidityEndDate with data type Date. 
+
+Since it is representing a period, the data type Date was not correct, and then it was changed to ValidityPerdiod. As the period Includes EndDate and DurationMeasure, it covers the needs of the mapping. 
+
+*  SecurityClearanceTerm:
+
+It was needed to reformulate the “Deadline” definition for the SecurityClearanceTerm to represent better what is needed and requested by the CA when tendering. 
+The definition was changed to: “The time limit by which the security clearance must be received.”
+
+
+***
+
+Please find below the minutes of the 28th of July.
+
+**Participants 28th:** Paloma Arillo Aranda, Cécile Guash, Georgia Lodi, Thor Møller, Giampaolo Sellitto, Ana Aido, Ioannis Rousochatzakis, Enric Staromiejski, and Héctor Rico. 
+
+
+**Topic of discussion:** #242 TenderReceivedPerLot
+
+
+As only acceptable tenders are countable, and it is mapped within the "StatisticalInformation". To ensure all the information needed is provided, the WG revisited the class ant its attributes. 
+Before modifying the attributes the WG agreed that there was no need to add the AcceptableTenderLots as it can be inferred from the operation: TenderRecieved - InadmisibleTenders
+
+Related to the attributes of "StatisticalInformation", the actions made were the rename of the attributes to ensure the proper scope. Also, definitions were changed according to these changes. 
+
+See the final result for the statisticalInformation (Attributes rename and definitions): 
+
+* epo:AbnormallyLowTendersLot
+* epo:CleanVehicles
+* epo:EEAReceivedTenderLots
+* epo:ElectronicTenderLots
+* epo:HighestReceivedTenderLotValue
+* epo:InadmissibleTenderLots
+* epo:LowestReceivedTenderLotValue
+* epo:ReceivedMediumTenderLots
+* epo:ReceivedMicroTenderLots
+* epo:ReceivedNONEEATenderLots
+* epo:ReceivedParticipationRequests
+* epo:ReceivedReviewRequests
+* epo:ReceivedSmallTenderLots
+* epo:ReceivedSMETenderLots
+* epo:ReceivedTenderLots
+* epo:TotalVehicles
+* epo:UnverifiedTenderLots
+* epo:ZeroEmissionVehicles
+ 
+It was agreed to delete both TotalEstimatedSubcontractedShare and TotalEstimatedSubcontractedShare from statistical information and add definitions from data properties from Subcontract to TenderLot to represent the information. 
+
+In the context of “Value”, it was already agreed that it is not needed to have CurrencyType, as it is specified by Amount. 
+
+The mapping of the changes made will be taken into account on eForms mapping to be aligned. 
+
+
+***
 Please find below the minutes of the 21st and 23th of July. 
 
 **Participants 21st of July:** Natalie Muric, Paloma Arillo Aranda, Giampaolo Sellitto, Giorgia Lodi, Cécile Guasch, Enric Staromiejski, and Héctor Rico.
