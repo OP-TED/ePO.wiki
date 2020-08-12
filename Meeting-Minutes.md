@@ -298,7 +298,7 @@ Action points:
 
 ***
 
-Please find below the minutes of the 29th of May: 
+Please find below the minutes of the 28th of May: 
 
 Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Natalie Muric, Thor Møller, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto.
 
