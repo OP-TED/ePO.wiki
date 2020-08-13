@@ -1,3 +1,19 @@
+## [**ePO v2.0.2**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+
+### Glossary
+
+* [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary-v2.0.2)
+
+### Conceptual Model (CM)
+
+* [CM - v2.0.2 (under revision)](https://eprocurementontology.github.io/CDM_Report/HTML/index.htm)
+
+* [CM - XMI file (v2.0.2 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM-CCTS.xml)
+
+* [CM - EA file (v2.0.2 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM.eap)
+
+***
+
 ## [**ePO v2.0.1**](https://github.com/eprocurementontology/eprocurementontology/wiki)
 
 ### Glossary
@@ -6,13 +22,13 @@
 
 ### Conceptual Model (CM)
 
-* [CM - v2.0.1 (under revision)](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
+* [CM - v2.0.1](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
 
-* [CM - XMI file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM.xml)
+* [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM.xml)
 
-* [CM - EA file (v2.0.1 - under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM.eap)
+* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM.eap)
 
-* [CM - Mapping Ontology-eForms (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/eForms2ePO/Ontology_eForms_Mapping_New%20Regulation.xlsx)
+* [CM - Mapping Ontology-eForms](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/eForms2ePO/Ontology_eForms_Mapping_New%20Regulation.xlsx)
 
 ***
 ### Working Group Meeting Minutes
