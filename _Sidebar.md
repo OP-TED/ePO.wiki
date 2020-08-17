@@ -14,7 +14,7 @@
 
 ***
 
-## [**ePO v2.0.1 (For use in analysis pilot**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+## [**ePO v2.0.1 (For use in analysis pilot)**](https://github.com/eprocurementontology/eprocurementontology/wiki)
 
 ### Glossary
 
