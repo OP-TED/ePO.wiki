@@ -216,11 +216,11 @@ As the everis proposal is not enough clear and needs more discussion, the WG dec
 
 ***
 
-Please find below the minutes of the 16th and 19th of June: 
+Please find below the minutes of the 16th and 18th of June: 
 
 Participants 16th June: Ana Aido, Paloma Arillo Aranda, Maria Font, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, and Giampaolo Sellitto.
 
-Participants 18th June: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Enric Staromiejski.
+Participants 18th June: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski.
 
 **Topic of discussion**: Roles and Subroles
 
@@ -228,6 +228,7 @@ The OP explains the need to change the roles and subroles due to the mappings of
 
 [Roles and Subroles presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/Roles%20and%20Subroles.pptx)
 
+It was also suggested to make predicates from the subroles.
 ***
 
 Please find below the minutes of the 9th and 11th of June
