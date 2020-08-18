@@ -252,6 +252,10 @@ During the meeting the following concepts were defined:
 * ContractNatureType 
 * AdditionalContractNature
 
+Submission terms are to apply to lots because all procedures have at least one lot and the terms can be different per lot.
+
+Tender receipt deadline was removed from ProcedureTerm because it is covered by SubmissionDocumentType and SubmissionDeadline in the class SubmissionTerm.
+
 ***
 
 Please find below the minutes of the 04th of June
