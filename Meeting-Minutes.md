@@ -256,7 +256,7 @@ During the meeting the following concepts were defined:
 
 Please find below the minutes of the 04th of June
 
-Participants: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, and Giampaolo Sellitto.
+Participants: Ana Aido, Paloma Arillo Aranda, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, and Giampaolo Sellitto.
 
 **Topic of discussion:** Roles and Functions
 
@@ -292,9 +292,15 @@ During the meeting the following concepts were defined:
 * epo:Justification
 * epo:AbnormallyLowJustification
 
+Concepts and instances were removed from these definitions because concepts and instances are inferred by the semantic world.
+
+
+Identifier and classification were removed from the item class and are to be dealt with when dealing with eCatalogue.
+
 Action points:
 
 * @OP, to relook the AwardCriteria and the AwardDimensionType
+* @WG to check item when dealing with eCatalogue
 
 ***
 
