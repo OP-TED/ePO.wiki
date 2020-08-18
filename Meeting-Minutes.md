@@ -272,7 +272,7 @@ During the meeting the following concepts were defined:
 
 Action Point:
 
-* @WG to discuss on the national/international law to be used for the crossborder law.
+* @WG to discuss on the national/international law to be used for the crossborder law.  The Core Public Service Vocabulary and the Legal Framework in the CCCEV could perhaps be reused or be sources of inspiration.
 
 
 ***
