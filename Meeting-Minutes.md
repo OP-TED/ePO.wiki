@@ -2,13 +2,13 @@ Please find below the minutes of the 30th of July.
 
 **Participants 30th**: Ana Aido, Paloma Arillo Aranda, Cécile Guash, Giorgia Lodi, Thor Møller, Giampaolo Sellitto, Héctor Rico and Enric Staromiejski.
 
-**Topics of Discussion**: CPB, Framework Agreement Technique, Pending Topics from the current TED form mappings.
+**Topics of Discussion**: CPB, Framework Agreement Technique, Pending Topics from the current TED forms mappings.
 
 **Central Purchasing Body: (Issue 245 CPB can be responsibleOf procedure)**
-For the pilot, it was needed to know who is responsible for a procedure. The Central Purchasing Body can be responsible of the procedure and the model until the meeting did not reflect it clearly. 
-Before the modification, the CPB actAs Buyer and is responsibleOf the procedure. The discussion went around the need to add or not the object property responsibleOf also between CPB and Procedure. 
+For the pilot, it was needed to know who is responsible for a procedure. The Central Purchasing Body can be responsible of the procedure and the model until today's meeting did not reflect this clearly. 
+Before the modification the CPB actAs Buyer and is responsibleOf the procedure. The discussion went around the need to add or not the object property responsibleOf also between CPB and Procedure. 
 
-Finally, the WG concluded: 
+The WG final conclusion: 
 1.	Remove the property actAs
 2.	CPB is a subclass of Buyer
 3.	Remove the attribute and property related to the SubRoleType for the CPB. It inherits from buyer. 
@@ -16,28 +16,34 @@ Finally, the WG concluded:
 **JointProcurement discussion:**
 
 The main question was how to express the leader of the procedure when it is a JointProcurement. 
-To have a consistent representation of the organisation roles when a Joint Procurement is it was agreed to have role for the different organisations involved in an “OrganisationGroup”. Thus, the Group-member role was included in the epo:organisation-subrole code list. 
-Then, Group Leader and Group Member are the expected roles for organisations within an “OrganisationGroup”. 
+To have a consistent representation of the organisation roles in the case of Joint Procurement it was agreed to have role for the different organisations involved in an “OrganisationGroup”. Thus, the Group-member role was included in the epo:organisation-subrole code list. 
+Then Group Leader and Group Member are the expected roles for organisations within an “OrganisationGroup”. 
+
+It was decided to review the model in September.
 
 **FrameworkAgreementTechnique Discussion**
 
-The discussion started on whether a lot uses or not a frameworkAgreementTechnique in a frameworkAgreement. 
-Since the FrameworkAgreement establishes a Technique then a FrameworkAgreementTechnique is ConcludedBy a FrameworAgreement. Then it was missing the inverse property. 
+The discussion started with whether a lot uses frameworkAgreementTechnique in a frameworkAgreement. 
+As the FrameworkAgreement establishes a Technique then a FrameworkAgreementTechnique is ConcludedBy a FrameworAgreement. The inverse property was missing in the model. 
 
 The WG agreed on the addition of “epo:concludesFrameworkAgreementTechnique”.
 
 **Pending topics for the mappings of current TED Forms:**
 *  Tender Validity Duration:
 
-During past sessions of WG, it was discussed the “SubmissionTerm” attributes, where it was deleted the TenderValidityDuration and only was kept the ValidityEndDate with data type Date. 
+During past sessions of WG it was discussed about “SubmissionTerm” attributes, where TenderValidityDuration was deleted and it was only kept the ValidityEndDate with data type Date. 
 
-Since it is representing a period, the data type Date was not correct, and then it was changed to ValidityPerdiod. As the period Includes EndDate and DurationMeasure, it covers the needs of the mapping. 
+As in the Validity is representing a period, the data type Date was not correct in the model. It was changed to ValidityPeriod. As the period Includes EndDate and DurationMeasure the needs of the mapping are covered. 
 
 *  SecurityClearanceTerm:
 
-It was needed to reformulate the “Deadline” definition for the SecurityClearanceTerm to represent better what is needed and requested by the CA when tendering. 
+It was necessary to reformulate the “Deadline” definition for the SecurityClearanceTerm to represent better what is needed and requested by the CA when tendering. 
 The definition was changed to: “The time limit by which the security clearance must be received.”
 
+** The meeting ended with a brief discussion about the BDTI
+
+Action Point: 
+- Everis to do an exercise for the phases and other needs of the BDTI (Procedure, Proceduretype, Buyer/CPB, Role-Organisation, Location/Address, Nuts, Lot)
 
 ***
 
@@ -48,13 +54,11 @@ Please find below the minutes of the 28th of July.
 
 **Topic of discussion:** #242 TenderReceivedPerLot
 
+Only acceptable tenders are countable and this is mapped within the "StatisticalInformation". To ensure that the complete information needed is provided, the WG revisited the class and its attributes. 
+Before modifying the attributes the WG agreed that there was no need to add the AcceptableTenderLots as it can be inferred from the operation: TenderReceived - InadmissibleTenders.
 
-As only acceptable tenders are countable, and it is mapped within the "StatisticalInformation". To ensure all the information needed is provided, the WG revisited the class ant its attributes. 
-Before modifying the attributes the WG agreed that there was no need to add the AcceptableTenderLots as it can be inferred from the operation: TenderRecieved - InadmisibleTenders
-
-Related to the attributes of "StatisticalInformation", the actions made were the rename of the attributes to ensure the proper scope. Also, definitions were changed according to these changes. 
-
-See the final result for the statisticalInformation (Attributes rename and definitions): 
+Related to "StatisticalInformation" the attributes were renamed to ensure the proper scope. Also definitions were updated according to the changes done to the attributes. 
+The final result for the StatisticalInformation (Attributes rename and definitions) is below: 
 
 * epo:AbnormallyLowTendersLot
 * epo:CleanVehicles
@@ -75,43 +79,49 @@ See the final result for the statisticalInformation (Attributes rename and defin
 * epo:UnverifiedTenderLots
 * epo:ZeroEmissionVehicles
  
-It was agreed to delete both TotalEstimatedSubcontractedShare and TotalEstimatedSubcontractedShare from statistical information and add definitions from data properties from Subcontract to TenderLot to represent the information. 
+It was agreed:
+ - to delete both TotalEstimatedSubcontractedShare and TotalEstimatedSubcontractedShare from Statistical Information and 
+ - to add definitions for data properties from Subcontract to TenderLot to represent the information. 
 
-In the context of “Value”, it was already agreed that it is not needed to have CurrencyType, as it is specified by Amount. 
+In the context of “Value”, it was already agreed that CurrencyType is not needed as it is specified by Amount. 
 
-The mapping of the changes made will be taken into account on eForms mapping to be aligned. 
+Action Point:
+- The mapping of the changes made will be taken into account on eForms mapping to be aligned. 
+- Everis to check what has happened with the values and if we are using the correct version of the model (frozen or ongoing) during the WG meetings.
+
+
 
 
 ***
-Please find below the minutes of the 21st and 23th of July. 
+Please find below the minutes of the 21st and 23rd of July. 
 
 **Participants 21st of July:**  Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Héctor Rico, Helder Santos, Giampaolo Sellitto, Enric Staromiejski.
 
-**Participants 23th of July:**  Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Héctor Rico, Helder Santos, Giampaolo Sellitto, Enric Staromiejski.
+**Participants 23rd of July:**  Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Héctor Rico, Helder Santos, Giampaolo Sellitto, Enric Staromiejski.
 
 **Topic of Discussion:** Pending Actions from the mappings of the current TED forms / Definitions
 
-The both meetings were focused on the discussion of pending action points that arose from the mappings of the current TED forms to the ePO Ontology.  The pending actions and the discussions were the following ones:
+Both meetings were focused on the discussion of pending action points that arose from the mappings of the current TED forms to the ePO Ontology.  The pending actions and the discussions were the following:
 1.	SubmissionTerm Deadline to change the definition of the attribute. 
-> * The class submission term was revisited and the attributes were made generic to allow the representation of the different Document Types (Tender, Request to Participate, etc)`
-> * The definitions of the attributes have been changed accordingly.
-> * epo:DeadlineRequestToParticipate: DateTime have been removed as it is represented by the epo:ReceiptDeadline DateTime. 
-2.	To discuss with the WGM if the Lot epo:hasContractEstimatedDuration should be ContractEstimatedDuration or ContractDuration. 
+> * The class Submission Term was revised and the attributes were made generic to allow the representation of the different Document Types (Tender, Request to Participate, etc)`
+> * The definitions of the attributes were changed accordingly.
+> * epo:DeadlineRequestToParticipate: DateTime has been removed as it is represented by the epo:ReceiptDeadline DateTime. 
+2.	To discuss with the WG if the Lot epo:hasContractEstimatedDuration should be ContractEstimatedDuration or ContractDuration. 
 > * In the mapping of eFoms the attribute hasContractEstimatedDuration Period is only applied to Contract Modification
-> * It should be hasEstimatedContractDuration Period for CN, and PIN CFC. Other PINs and CAN and Contract modification require an analysis. 
+> * It should be hasEstimatedContractDuration Period for CN and PIN CFC. Other PINs and CAN and Contract modification require further analysis. 
 > * For the mapping which arose the discussion, F2-2.2.7 Should be Lot hasContractDuration Period 
-3.	To discuss How do you account for when a TenderLot has more than one subcontract (Form 03)
+3.	To discuss "How do you account for when a TenderLot has more than one subcontract" (Form 03)
 > * It should be done through Statistical Information. 
-> * By Adding TotalSubcontractedValue and the TotalSubcontractedShare to the Class "StatisticalInformation". 
-> * Also check the mappings in eForms to see whether it was well addressed in the eForms. 
+> * By adding TotalSubcontractedValue and the TotalSubcontractedShare to the Class "StatisticalInformation". 
+> * Also to be checked the mappings in eForms to see whether it was well addressed in the eForms. 
 4.	Discussion Notice on a Buyer Profile.
-> * The WGM saw that Notice in a Buyer Profile is a type of PIN. 
-> * Therefore, it should be connected to other PIN or Notices
-> * The WGM saw that Document Diagram contains two classes, the first one defining eForms Big phases and a second one which contains more granularity “epo:notification-phases-types” (Planning.pin, competition.pin, etc). But the WGM missed a third more granular level, taking into account the sub-sub-types specified in eForms like Planning.Pin.BuyerProfile, Planning.PIN.TimeReduction, etc.
+> * The WG saw that Notice in a Buyer Profile is a type of PIN. 
+> * Therefore it should be connected to other PIN or Notices.
+> * The WG saw that Document Diagram contains two classes, the first one defining eForms big phases and a second one which contains more granularity “epo:notification-phases-types” (Planning.pin, Competition.pin, etc). However the WG had missed a third more granular level, taking into account the sub-sub-types specified in eForms such as Planning.Pin.BuyerProfile, Planning.PIN.TimeReduction, etc.
 5.	Additional Topics: 
-> * The WGM saw the need to check out the relationships between Notice, Document, and procedure. “notifies” “announces” and “relatesTo” seems to have many domains. 
-> * In the case of Notifies, it has three domains: PIN, Document, and Notice. And also three ranges: Procedure, PlannedProcurementPart, and CallForCompetition.
-> *  The WGM proposed to remove announces between Document and the Procedure. And instead, go between Notice and Procedure. 
+> * The WG stated the need to check out the relationships between Notice, Document, and Procedure. “notifies” “announces” and “relatesTo” seem to have many domains. 
+> * "notifies" has three domains: PIN, Document, and Notice. And also three ranges: Procedure, PlannedProcurementPart, and CallForCompetition.
+> *  The WG proposed to remove "announces" between Document and Procedure, and to add it between Notice and Procedure.
 
 
 ***
@@ -134,23 +144,23 @@ The approach of 4 meetings was focused in the different actions points came up f
 1. Values with VAT or without VAT
 > * According to the current TED forms all the values are without VAT. However in the ontology that differentiation is not properly modelled.
 > * Currently the ontology has three different types of values "Financial Offer Value", "Procurement Value" and "Value". According to latest discussions the WG asked why these three classes are needed. 
-> * Everis presented a new version of the diagram which only includes the class Value
+> * Everis presented a new version of the diagram which only includes the class Value.
 > * Everis proposed to create a new codelist which will list different type of taxes. 
-> * The WG reviewing the attributes of value, they considered a description attribute for the "OtherCharges"
-> * The final decision of the WG: Put the picture of the value class (note that the currency should be added in the Value, it was removed) 
-> * The WG decided to do the financial Offer value as a property that links the "TenderLot" with "Value"
+> * The WG reviewed the attributes of value, they considered a description attribute for the "OtherCharges".
+> * The final decision of the WG: Put the picture of the value class (note that the currency should be added in the Value, it was removed). 
+> * The WG decided to do the financial Offer value as a property that links the "TenderLot" with "Value".
 
 2. To discuss with the WG if epo:hasEstimatedTenderInvitationDate Date should be at the Lot Level. Also the DPS termination (in Procedure we have “CompetitionTermination” and according to its definition it is the same as the “DPSTermination”).
-> * The WG discussed whether the EstiamtedTender… should be in Lot. The WG agreed and then in the ontology we have to included in the Extension
+> * The WG discussed whether the EstimatedTender… should be in Lot. The WG agreed and then in the ontology we have to include it in the Extension
 > * Concerning the DPS, we have changed the definition of the CompetitionTermination attribute: No further contracts will be awarded in this procedure. 
 Additional Information: PIN for Competition needs to be signaled. This field can be used even if no contracts are awarded in the contract award notice.
-> * The WG decided to remove the note in the DPS termination class 
-> * For the mappings the decision was to use the DPS termination
+> * The WG decided to remove the note in the DPS termination class. 
+> * For the mappings the decision was to use the DPS termination.
 
 3. Winner and how to know its relation with contract
-> * Giorgia explained her proposal as resolution of the probelm. The proposal is to have a Consortium class in order to be aligned with the w3c Organization ontology. In the W3C ontology consortium is equal to CollaborationOrganization. However, we can extend the class with our own name that could be "Consortium". The WG agreed. 
-> * Eo-gorup type has been linked to the OrganisationGroup (new class) 
-> * One property from the espd:eo-role-type has been created from Organisation to OrganisationGroup
+> * Giorgia explained her proposal as resolution of the probelm. The proposal is to have a Consortium class in order to be aligned with the W3C Organization ontology. In the W3C ontology Consortium is equal to CollaborationOrganization. However, we can extend the class with our own name that could be "Consortium". The WG agreed. 
+> * Eo-group type has been linked to the OrganisationGroup (new class). 
+> * One property from the espd:eo-role-type has been created from Organisation to OrganisationGroup.
 
 
 ***
