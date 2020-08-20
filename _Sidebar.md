@@ -12,6 +12,8 @@
 
 * [CM - EA file (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM.eap)
 
+* [CM - Mapping Ontology-eForms](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/03-Analysis%20and%20design/eForms2ePO/Ontology_eForms_Mapping_New%20Regulation.xlsx)
+
 ***
 
 ## [**ePO v2.0.1 (For use in analysis pilot)**](https://github.com/eprocurementontology/eprocurementontology/wiki)
@@ -27,8 +29,6 @@
 * [CM - XMI file (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM_CCTS.xml)
 
 * [CM - EA file (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM_CCTS.eap)
-
-* [CM - Mapping Ontology-eForms](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/eForms2ePO/Ontology_eForms_Mapping_New%20Regulation.xlsx)
 
 ### OWL Files
 
