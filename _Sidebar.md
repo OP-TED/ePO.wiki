@@ -38,6 +38,16 @@
 
 * [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_shacl_shapes.rdf)
 
+### OWL Documentation
+
+* [The architectural design](https://github.com/meaningfy-ws/model2owl/blob/master/doc/ontology-architecture/ontology-architecture.pdf)
+
+* [UML conventions](https://github.com/meaningfy-ws/model2owl/blob/master/doc/uml-conventions/uml-conventions.pdf)
+
+*[eProcurement conceptual model checkers inventory](https://github.com/meaningfy-ws/model2owl/blob/master/doc/checkers-inventory/eProcurement%20conceptual%20model%20checkers%20inventory.xlsx)
+
+* [uml2owl transformation rules](https://github.com/meaningfy-ws/model2owl/blob/master/doc/uml2owl-transformation/uml2owl-transformation.pdf)
+
 ***
 ### Working Group Meeting Minutes
 
