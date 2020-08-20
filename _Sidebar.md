@@ -30,6 +30,13 @@
 
 * [CM - Mapping Ontology-eForms](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/eForms2ePO/Ontology_eForms_Mapping_New%20Regulation.xlsx)
 
+### OWL Files
+
+* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_OWL_core.rdf)
+
+* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_restrictions.rdf)
+
+
 ***
 ### Working Group Meeting Minutes
 
