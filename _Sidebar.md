@@ -32,11 +32,11 @@
 
 ### OWL Files
 
-* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_OWL_core.rdf)
+* [ePO OWL core (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_OWL_core.rdf)
 
-* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_restrictions.rdf)
+* [ePO OWL restrictions (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_restrictions.rdf)
 
-* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_shacl_shapes.rdf)
+* [ePO SHACL shapes (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_shacl_shapes.rdf)
 
 ### OWL Documentation
 
