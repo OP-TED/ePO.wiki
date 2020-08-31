@@ -62,6 +62,7 @@
   * [ePO-Roles](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/ModellingRoles.pptx)
   * [Discussion Procurement Criteria](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/DiscussionProcurementCriteria.pptx)
   * [Buyer and Organisation Examples](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/BuyerAndOrganisationExamples.pptx)
+ * [Definitions of classes and attributes](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
 
 
 </details>
