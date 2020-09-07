@@ -147,7 +147,6 @@ The approach of 4 meetings was focused in the different actions points came up f
 > * Everis presented a new version of the diagram which only includes the class Value.
 > * Everis proposed to create a new codelist which will list different type of taxes. 
 > * The WG reviewed the attributes of value, they considered a description attribute for the "OtherCharges".
-> * The final decision of the WG: Put the picture of the value class (note that the currency should be added in the Value, it was removed). 
 > * The WG decided to do the financial Offer value as a property that links the "TenderLot" with "Value".
 
 2. To discuss with the WG if epo:hasEstimatedTenderInvitationDate Date should be at the Lot Level. Also the DPS termination (in Procedure we have “CompetitionTermination” and according to its definition it is the same as the “DPSTermination”).
