@@ -157,7 +157,7 @@ Additional Information: PIN for Competition needs to be signaled. This field can
 > > * For the mappings the decision was to use the DPS termination.
 
 3. Winner and how to know its relation with contract
-> * Giorgia explained her proposal as resolution of the probelm. The proposal is to have a Consortium class in order to be aligned with the W3C Organization ontology. In the W3C ontology Consortium is equal to CollaborationOrganization. However, we can extend the class with our own name that could be "Consortium". The WG agreed. 
+> * Giorgia explained her proposal as resolution of how to know the relation of the winner with the contrat. The proposal is to have a Consortium class in order to be aligned with the W3C Organization ontology. In the W3C ontology Consortium is equal to CollaborationOrganization. However, we can extend the class with our own name that could be "Consortium". The WG agreed. 
 > * Eo-group type has been linked to the OrganisationGroup (new class). 
 > * One property from the espd:eo-role-type has been created from Organisation to OrganisationGroup.
 
