@@ -150,7 +150,7 @@ The approach of 4 meetings was focused in the different actions points came up f
 > * The WG decided to do the financial Offer value as a property that links the "TenderLot" with "Value".
 
 2. To discuss with the WG if epo:hasEstimatedTenderInvitationDate Date should be at the Lot Level. Also the DPS termination (in Procedure we have “CompetitionTermination” and according to its definition it is the same as the “DPSTermination”).
-> * The WG discussed whether the EstimatedTender… should be in Lot. The WG agreed and then in the ontology we have to include it in the Extension
+> * The WG decided whether the EstimatedTender… should be at lot level and not procedure level. The WG agreed and then in the ontology we have to include it in the Extension
 > * Concerning the DPS, we have changed the definition of the CompetitionTermination attribute: No further contracts will be awarded in this procedure. 
 Additional Information: PIN for Competition needs to be signaled. This field can be used even if no contracts are awarded in the contract award notice.
 > * The WG decided to remove the note in the DPS termination class. 
