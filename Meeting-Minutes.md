@@ -151,10 +151,10 @@ The approach of 4 meetings was focused in the different actions points came up f
 
 2. To discuss with the WG if epo:hasEstimatedTenderInvitationDate Date should be at the Lot Level. Also the DPS termination (in Procedure we have “CompetitionTermination” and according to its definition it is the same as the “DPSTermination”).
 > * The WG decided whether the EstimatedTender… should be at lot level and not procedure level. The WG agreed and then in the ontology we have to include it in the Extension
-> * Concerning the DPS, we have changed the definition of the CompetitionTermination attribute: No further contracts will be awarded in this procedure. 
+> * Concerning the DPS (in Procedure we have “CompetitionTermination” and according to its definition it is the same as the “DPSTermination”), we have changed the definition of the CompetitionTermination attribute: No further contracts will be awarded in this procedure. 
 Additional Information: PIN for Competition needs to be signaled. This field can be used even if no contracts are awarded in the contract award notice.
-> * The WG decided to remove the note in the DPS termination class. 
-> * For the mappings the decision was to use the DPS termination.
+> > * The WG decided to remove the note in the DPS termination class. 
+> > * For the mappings the decision was to use the DPS termination.
 
 3. Winner and how to know its relation with contract
 > * Giorgia explained her proposal as resolution of the probelm. The proposal is to have a Consortium class in order to be aligned with the W3C Organization ontology. In the W3C ontology Consortium is equal to CollaborationOrganization. However, we can extend the class with our own name that could be "Consortium". The WG agreed. 
