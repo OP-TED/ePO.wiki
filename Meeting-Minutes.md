@@ -308,6 +308,7 @@ During the meeting the following concepts were defined:
 
 Concepts and instances were removed from these definitions because concepts and instances are inferred by the semantic world.
 
+The exclusion criterion was removed from Exclusion ground type.
 
 Identifier and classification were removed from the item class and are to be dealt with when dealing with eCatalogue.
 
