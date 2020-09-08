@@ -11,7 +11,7 @@ The last decision about this topic was to use the “ProcurementCriterion” to 
 
 OP explained that in the TED forms mappings to the ePO Ontology there is the need to know how a tenderer is a group of economic operators. Currently, the mapping is through the property “isMemberOf”. The WG indicates that the correct mapping is thought the inheritance property therefore the mapping is: 
 
--	Tenderer isA Economic Operator, Economic isA Role, EconomicOperator isRoleOf OrganisationGroup.
+	Tenderer isA Economic Operator, Economic isA Role, EconomicOperator isRoleOf OrganisationGroup.
 
 OP also asked if the address to be provided is the address of the group or the address of each member. The WG check the form and said that the address of each member is the one to be provided, then how it is possible to know that it pertains to the same group. The WG explained that as the contract number is repeatable in the form but can only be awarded to one winner, whilst different winners (as in FrameworkAgreement) should have different ContractNumbers. When the Contractor is repeated it means that it belongs to the same winner (as in a Consortium).
 
