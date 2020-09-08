@@ -20,6 +20,7 @@ The terms defined and the actions can be consulted [here](https://github.com/epr
 Action Points:  
 
 •	@everis to replace all the definitions of "name" by the one from name of organisation
+
 •	@everis to check where the review deadline and the reviewprocedure are used in eForms and real TED XSD notices
 
 
