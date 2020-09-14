@@ -12,7 +12,7 @@ Participants: Paloma Arillo Aranda, Hilde Kjølset, Girogia Lodi, Thor Møller, 
 
 * > The WG proposes to reopen the discussion taking into account such issue in GitHub.
 
-* > The WG indicated that the CentralPurchasingBody is independent of the roles and subroles discussion. The WG agreed that the discussion of roles and subroles will take place later. The WG also agreed to discuss first roles and subroles, and then the Central Purchasing Body.
+* > The WG indicated that the CentralPurchasingBody is independent of the roles and subroles discussion. The WG agreed that the discussion of roles and subroles will take place later, after the eOrdering discussion on the 17th of September. The WG also agreed to discuss:  (1)roles and subroles diagram; (2)to test roles and subroles solution into EvalutionReport showing how the winner is represented; (3) how to adress the Central Purchasing Body; (4)other buyers. Note that the point 1, 2 and 4 is in the context of the roles and subroles solution.
  
 * **Topic of discussion: Definitions**
 
