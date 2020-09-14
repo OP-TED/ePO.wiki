@@ -24,7 +24,11 @@ Participants: Paloma Arillo Aranda, Hilde Kjølset, Girogia Lodi, Thor Møller, 
 
 The terms defined and the actions can be consulted [here](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
 
-**Action point:** @everis to check whether cccev has name and description in criterion class.
+**Action point:** 
+
+@everis to check whether cccev has name and description in criterion class.
+
+@everis to implement the solution discussed about Standard Form 17 (Defence), section III.2 Conditions for participation
 
 ***
 
