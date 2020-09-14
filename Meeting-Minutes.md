@@ -34,8 +34,14 @@ Participants: Paloma Arillo Aranda, Hanna Axelsson, Oscar Corcho, Fred, Anna Fra
 
 * **Topic of discussion: Definitions**
 
+* The cocepts defined were: 
+* > ReviewDeadline within the class ReviewTerm
+* > ReviewProcedure within the class ReviewTerm
+* > Formula within the class ReviewTerm
+
 > The terms defined and the actions can be consulted [here](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
 
+**Action point:** @everis to check how the review deadline and the reviewprocedure are used as the deadline  for requesting a review or the deadline within which a  review should be carried out and the procedure for the review.
 
 ***
 
@@ -88,7 +94,7 @@ Action Points:
 
 •	@everis to replace all the definitions of "name" by the one from name of organisation
 
-•	@everis to check where the review deadline and the reviewprocedure are used in eForms and real TED XSD notices
+•	@everis to check how the review deadline and the reviewprocedure are used as the deadline  for requesting a review or the deadline within which a  review should be carried out and the procedure for the review.
 
 
 ***
