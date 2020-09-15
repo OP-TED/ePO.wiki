@@ -1,6 +1,6 @@
 Please find below the minutes of the 10th September:
 
-Participants: Paloma Arillo Aranda, Hilde Kjølset, Girogia Lodi, Thor Møller, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah, and Enric Staromiejski.
+Participants: Ana Aido, Paloma Arillo Aranda, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski.
 
 * **Topic of discussion: Mappings TED forms - Standard Form 17 (Defence), section III.2 Conditions for participation**
 
@@ -12,7 +12,7 @@ Participants: Paloma Arillo Aranda, Hilde Kjølset, Girogia Lodi, Thor Møller, 
 
 * > The WG proposes to reopen the discussion taking into account such issue in GitHub.
 
-* > The WG indicated that the CentralPurchasingBody is independent of the roles and subroles discussion. The WG agreed that the discussion of roles and subroles will take place later, after the eOrdering discussion on the 17th of September. The WG also agreed to discuss:  (1)roles and subroles diagram; (2)to test roles and subroles solution into EvalutionReport showing how the winner is represented; (3) how to adress the Central Purchasing Body; (4)other buyers. Note that the point 1, 2 and 4 is in the context of the roles and subroles solution.
+* > The WG indicated that the CentralPurchasingBody is independent of the roles and subroles discussion. The WG agreed that the discussion of roles and subroles will take place after the eOrdering discussion on the 17th of September. The WG also agreed to discuss:  (1)roles and subroles diagram; (2)to test roles and subroles solution into EvaluationReport showing how the winner is represented; (3)how to address the Central Purchasing Body; (4)other buyers. Note that the point 1, 2 and 4 is in the context of the roles and subroles solution.
  
 * **Topic of discussion: Definitions**
 
@@ -34,7 +34,7 @@ The terms defined and the actions can be consulted [here](https://github.com/epr
 
 Please find below the minutes of the 08th of September:
 
-Participants: Paloma Arillo Aranda, Hanna Axelsson, Oscar Corcho, Fred, Anna Frantzen, Giorgia Lodi, Thor Møller, Natalie Muric, Pietro Palermo, Timo Rantanen, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah, Enric Staromiejski, Jakob Stenfalk, Victor Toom, and Wendy Van Donge. 
+Participants: Ana Aido, Paloma Arillo Aranda, Sofía Berenguer Romeu, Cécile Guash, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski. 
 
 * **Topic of discussion: Definitions**
 
@@ -51,7 +51,7 @@ Participants: Paloma Arillo Aranda, Hanna Axelsson, Oscar Corcho, Fred, Anna Fra
 
 Please find below the minutes of the 03rd of September. 
 
-Participants: Paloma Arillo Aranda, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski.
+Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski.
 
 
 -	Topic of discussion: Mappings TED forms - Standard Form 17 (Defence), section III.2 Conditions for participation
@@ -77,7 +77,7 @@ The terms defined and the actions can be consulted [here](https://github.com/epr
 
 Please find below the minutes of the 01st of September. 
 
-Participants: Paloma Arillo Aranda, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Ioannis Rousochatzakis, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
+Participants: Paloma Arillo Aranda, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Ioannis Rousochatzakis, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski.
 
 -	Topic of discussion: Values of the subcontract parts
 
