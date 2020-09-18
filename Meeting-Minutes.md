@@ -1,3 +1,5 @@
+Please find  below the minutes of the 17th September:
+
 Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Natalie Muric, Robert, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Jalini Srisgantharajah and Enric Staromiejski.
  
 **Topic of discussion: eOrdering**
