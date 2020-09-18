@@ -1,3 +1,27 @@
+Please find  below the minutes of the 15th September: 
+
+Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Hilde Kjolset, Giorgia Lodi,  Helder Santos, Giampaolo Sellitto, Juan Carlos Segura Fernández-Carnicero, Jalini Srisgantharajah, and Enric Staromiejski.
+
+Topic of discussion: Review of the summary conference call of the 8th and 10th of September
+
+	- Everis explained briefly the summary of the WG meeting on the 10th September. 
+
+	- No comments from the WG 
+
+Topic of discussion: Definitions
+
+	- The WG decided to move the SelectionCriterionType  to Criterion with a generic name "Type". Therefore the AwardCriterionType was also removed from the AwardCriterion. The codelists AwardCriterionType and SelectionCriterionType are kept in the SelectionCriterion class and also in the AwardCrierion class since the Type attribute is inherited from the Criterion class. 
+
+	- The WG asked why we have the name and description in the Procurement class and not in the Crieterion class. Everis confimed that criterion has both attributes, therefore the WG decided to move name and description into the criterion class. 
+
+The terms defined and the actions can be consulted [here](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
+
+Action Point: 
+
+@everis to check that all the description classes are using the same definitions
+
+***
+
 Please find below the minutes of the 10th September:
 
 Participants: Ana Aido, Paloma Arillo Aranda, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah and Enric Staromiejski.
