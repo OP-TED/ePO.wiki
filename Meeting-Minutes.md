@@ -1,6 +1,6 @@
 Please find below the minutes of the 22nd of September
 
-Participants: Ana Aido, Paloma Arillo Aranda, Didac Cabus, Maria Font, Cécile Guasch, Hilde Kjolset, Giorgia Lodi, Natalie Muric, Hector Rico, Juan Carlos Segura Fernández-Carnicero, Giampaolo 
+Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Didac Cabus, Maria Font, Cécile Guasch, Hilde Kjolset, Giorgia Lodi, Natalie Muric, Hector Rico, Juan Carlos Segura Fernández-Carnicero, Giampaolo 
 Sellitto, Helder Sousa Santos, Jalini Srisgantharajah, and Enric Staromiejski. 
  
 **Topic of discussion: Review of the minutes from the last week**
@@ -16,7 +16,7 @@ Some mistakes were detected:
 * Everis explained how the roles and subroles are currently [modelled](https://eprocurementontology.github.io/CDM_Report/HTML/EARoot/EA1/EA45.htm). The current model of roles and subroles represents them as classes. 
 * Everis explained that as an alternative to the current model design of roles and subroles was to remove all the roles and subroles simplifying the ontology. The alternative solution is to use the reification taxonomy to represent the roles and subroles.
 * Everis explained that eu vocabularies have different codelists related to the role: "role", "organisation-subrole", "buyer-legal-type", "role nature" and "role qualifier".
-* Another activity that everis did for the preparation of the new approach on how to model the roles and subroles was to review the "Organisations, Roles and Activities as per the Directives" model that Manuela Cruz and Natalie Muric created in previous analysis sessions:![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/roles%20and%20subroles.png)
+* Another activity that everis did for the preparation of the new approach on how to model the roles and subroles was to review the "Organisations, Roles and Activities as per the Directives" model using a model created in previous analysis by OP:![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/roles%20and%20subroles.png)
 * Based on the above model which depicts the different main activities of the contracting entity and the contracting authority, everis created a sample model on how to model the different activities performed by the tenderer, the winner, and the subcontractor:![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/ativities%20tenderer.JPG)
 * Everis explained and said that the model includes the main roles which are the Buyer, the Economic Operator, and the Procurement Manager (this is a temporary name until a new one will be agreed). Everis also indicated that the concept scheme of the model, which is representing a taxonomy, is the Role. 
 * Following the everis proposal about the activities, everis explained that the different activities will be taxonomies associated with the different top concepts (e.g. Economic Operator, Buer, Procurement Manager). However, everis explained that with this solution is difficult to query, and does not solve all the situations unless the activities are involved separately in the reification, which entails specific rules for the association between role and subrole-activity. 
