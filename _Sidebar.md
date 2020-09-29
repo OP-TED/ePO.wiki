@@ -63,7 +63,7 @@
   * [Discussion Procurement Criteria](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/DiscussionProcurementCriteria.pptx)
   * [Buyer and Organisation Examples](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/BuyerAndOrganisationExamples.pptx)
   * [Definitions of classes and attributes](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
-
+  * [Roles Taxonomy and Procurement Events (Work in Progress)](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/RolesTaxonomy_and_ProcurementEvents(WorkinProgress).pptx)
 
 </details>
 
