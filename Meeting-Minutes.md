@@ -34,7 +34,7 @@ After different points of discussions on how to model the roles and subroles, th
 The WG, concerning the "ProcuremenEvent" class reification, decided as an action point to see which are the "events" that the ontology currently has. 
 
 
-**Action Point: **
+**Action Point:**
 
 -	@everis to review the minutes of the 22nd of September
 
