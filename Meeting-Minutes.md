@@ -1,6 +1,6 @@
 Please find below the minutes of the 29th of September
 
-Participants: Ana Aido, Cécile Guasch, Hilde Kjolset, Giorgia Lodi, Thor Moller, Natalie Muric, Helder Santos, Juan Carlos Segura, Gaimpaolo Sellitto, Jalini Srisgantharajah, and Enric Staromiejski.
+Participants: Ana Aido, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Helder Santos, Juan Carlos Segura, Gaimpaolo Sellitto, Jalini Srisgantharajah, and Enric Staromiejski.
  
 **Topic of discussion: Review of the minutes from the 22nd of September**
  
@@ -44,7 +44,7 @@ The WG, concerning the "ProcuremenEvent" class reification, decided as an action
 
 Please find below the minutes of the 22nd of September
 
-Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Didac Cabus, Maria Font, Cécile Guasch, Hilde Kjolset, Giorgia Lodi, Natalie Muric, Hector Rico, Juan Carlos Segura Fernández-Carnicero, Giampaolo 
+Participants: Ana Aido, Paloma Arillo Aranda, Sofia Berenguer, Didac Cabus, Maria Font, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Natalie Muric, Hector Rico, Juan Carlos Segura Fernández-Carnicero, Giampaolo 
 Sellitto, Helder Sousa Santos, Jalini Srisgantharajah, and Enric Staromiejski. 
  
 **Topic of discussion: Review of the minutes from the last week**
