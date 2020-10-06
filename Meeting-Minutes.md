@@ -7,9 +7,7 @@ Participants: Ana Aido, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Sant
 The following concepts were defined during the meeting: 
 
 * SelectionCriterionType. Now the type of the criteria is in the class Criterion and the definition for the type is there. 
-* ThresholdValue. The WG discussed the need to rename this as "Threshold" and the ThresholdValueType has been removed. Same actions was replied in the AwardCriterion class. 
-
-The WG created a document to understand what is a threshold. This document can be consulted [here]
+* ThresholdValue. The WG discussed the need to rename this as "Threshold" and to remove the ThresholdValueType. Same actions should replied in the AwardCriterion class. For this discussion, the WG check within the eForms mappings, how the ThresholdValue was used. The BT-7532 Selection Criteria Second Stage Invite Number Threshold was the concept used for the mapping to the ThresholdValue. The definition of this BT was also took into account by the WG for the creation of a new definition for the "Threshold" concept. The WG created a document to understand what is a threshold, based also in the definition of the eForms BT-7532. This document can be consulted [here](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/MultistagedProcedureTermAndCriteria.pptx)
 
 The terms defined and the actions can be consulted [here](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
 
