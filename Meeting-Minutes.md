@@ -11,8 +11,12 @@ The following concepts were defined during the meeting:
 
 Pending tasks related to this work, which will need to be tackled when resuming the work on definitions, are: 
 
+* Analysis about the connection between the 'MultistageProcedureTerm' property 'ThresholdValueType' (e.g. max-pass) to the class Criterion
+* Similarly to the reflection/decision about the fact that we do not necessarily need a field named 'Threshold' (because it is already solved in the CCCEV in an abstract way), the model 'CAV' being developed by CAMSS/SEMIC could be use to solve the requirement/business need reflected in the current ePO 'MultipleStage' class (e.g. by using cav:Scenario, cav:CriterionEvaluationContext, cav:Score, cccev:Criterion). This topic should be a subject of analysis for the ePO Working Group (to be discussed ASAP).
 
 The terms defined and the actions can be consulted [here](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
+
+
 
 ***
 
