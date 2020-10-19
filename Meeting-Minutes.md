@@ -1,3 +1,5 @@
+Please find below the minutes of the 13th of October:
+
 Participants: Ana Aido, Paloma Arillo Aranda, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
 
 **Topic of discussion: Review of the minutes from the 6th and 8th October**
