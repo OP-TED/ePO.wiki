@@ -1,7 +1,8 @@
+Please find below the minutes of the 22nd October
+
 Participants: Ana Aido, Cécile Guasch, Giorgia Lodi, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
 
-Topic of discussion: eOrdering
-
+**Topic of discussion: eOrdering**
 
 The WG continued the discussion from the 20th of October concerning electronic ordering terms. The meeting was focused on the idea to have a special model for the ex-ante and ex-post situation. 
 During the meeting, the general feeling of the WG was that both situations are very complicated and there should be one single and coherent model to represent both situations. The WG had the feeling that the eProcurement process will need information about the ex-ante and ex-post, maybe having two reification class, but this needs more discussions. 
