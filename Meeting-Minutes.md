@@ -1,3 +1,25 @@
+Participants: Ana Aido, Cécile Guasch, Giorgia Lodi, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+
+Topic of discussion: eOrdering
+
+
+The WG continued the discussion from the 20th of October concerning electronic ordering terms. The meeting was focused on the idea to have a special model for the ex-ante and ex-post situation. 
+During the meeting, the general feeling of the WG was that both situations are very complicated and there should be one single and coherent model to represent both situations. The WG had the feeling that the eProcurement process will need information about the ex-ante and ex-post, maybe having two reification class, but this needs more discussions. 
+
+Another topic that the WG discussed was what a term is and if its data should go in the reification or if it is a reification. The WG analysed this idea of what a term is the WG saw the need to work in examples based on Invoicing more than eOrdering and see where this idea of reification or terms works or not.
+
+From this meeting the main discussed points were: 
+
+* The WG though that we need to have the ex-ante assignment of roles to agents because it is needed for the notification phase.  
+* The WG thought also to have terms connected to some specific roles and other terms for ordering. 
+* The WG saw examples of ordering and some roles involved in it. Looking to the examples, the WG saw that it is possible to map them with the current model, but there is more content where we will need to add more entities to the model to modelled everything.
+> * The WG saw also from the example the possible need to add the 'Period' which is an informational data. This Period should be part of the reification ordering class. 
+> * Comparing what is in the XML, the WG thoughts that maybe it is not needed to map 1 to 1 the different terms. According to the showed example, the delivery term is related to the location so it could be mapped different in the model and not create a delivery term in the model. It could be modelled through the location class.  
+* The WG to understand all the discussion about Term and how to model everything, started doing some test modelling.
+
+
+***
+
 Please find below the minutes of the 20th October:
 
 Participants: Ana Aido Cécile Guasch, Giorgia Lodi, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
