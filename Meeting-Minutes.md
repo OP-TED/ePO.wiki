@@ -11,7 +11,7 @@ was actually done during the eOrdering). The general feeling of the WG was, howe
 and that there should be one single and coherent model to represent both situations. The WG had the feeling that the eProcurement process will need information 
 about the ex-ante and ex-post, maybe having two reification class, but this needs more discussions. 
 
-The analysis of "Ordering Terms" lead to consider whether the class "Term" could become a reification class or not, since some of the attributes 
+The analysis of "Ordering Terms" led to consider whether the class "Term" could become a reification class or not, since some of the attributes 
 of the class seem to be necessary in the reification (at least those referring to Agent and Role). This analyses was not covered during the meeting, since
 the WG ran out of time. It was proposed to take examples from invoicing to complete the analysis in subsequent meetings, since the Invoice may
 have more terms and data relating Agent to Role and, possibly, to other data necessary in the reification. Cécile Guash commited to send examples on 
