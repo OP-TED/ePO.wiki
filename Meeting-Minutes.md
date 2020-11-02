@@ -20,9 +20,24 @@ After discussions, the resulting model is as follows:
 * @everis: Ask Peter Borrensen and any else in the post-award committee to provide real invoice and ordering examples. 
 * @everis: to have examples of eOrdering to test for next Thursday
 
-
-
 ***
+Please find below the minutes from the 27th October: 
+
+Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Roberto Reale, Hector Rico, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski. 
+
+**Topic of discussion: Review of the minutes from the 20th and 22nd October**
+
+* There were no comments from the WG.
+
+**Topic of discussion: Lessons learned when creating ontologies – by Giorgia Lodi
+
+* Giorgia Lodi presented to the WG the lessons learned when creating ontologies in Italy. The same presentation was also shared during the SEMIC conference
+
+**Topic of discussion: eOrdering**
+
+The WG continue discussing on eOrdering. The meeting was focused on the email sent by one member of the WG which explained that the CPSV-AP gone through a similar situation to our about the concept situation and that is a class called participation. 
+
+This participation class from the CPSV vocabulary was analysed to see how it is related to our situation (Procurement Situation). As a conclusion of the analysis, the WG decided to add this class into our model and reuse the CPSV vocabulary. This class is used for the generalisation of the ProcurementSituation. The WG also created the class skos:Concept to be coherent to the CPSV and the role is a subclass of the skos:Concept. The WG indicates that we need to test this asap to see if it works: ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/cpsv_participation.jpg)
 
 
 ***
