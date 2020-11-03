@@ -13,7 +13,7 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Held
 > * The WG asked if maybe we need particular subclasses of OrderingTerm how it is going to cover that. 
 > * The delivery term was associated with Period and the class location to define the delivery location. 
 	  
-After discussions, the resulting model is as follows:
+After discussions, the resulting model is as follows:![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eOrderingReification.jpg)
 
 
 **Action Point:** 
