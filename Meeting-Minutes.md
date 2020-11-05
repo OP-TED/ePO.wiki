@@ -28,7 +28,7 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Robe
 
 * There were no comments from the WG.
 
-**Topic of discussion: Lessons learned when creating ontologies – by Giorgia Lodi
+**Topic of discussion: Lessons learned when creating ontologies – by Giorgia Lodi**
 
 * Giorgia Lodi presented to the WG the lessons learned when creating ontologies in Italy. The same presentation was also shared during the SEMIC conference
 
