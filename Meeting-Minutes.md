@@ -1,3 +1,26 @@
+Please find below the minutes from the 3rd November:
+
+Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Roberto Reale, Juan Carlos Segura Fernández-Carnicero, and Enric Staromiejski.
+ 
+**Topic of discussion: Review of the minutes from 27th and 29th October**
+ 
+* Concerning the Ordering term, the WG indicated that the decision was not to have the Ordering term. Action for everis to include the final decision on the minutes.
+ 
+**Topic of discussion: eOrdering**
+
+Once reviewed the minutes of the last week, the WG continued with the discussions on the eOrdering model. Based on the minutes from the 27th and 29th of October, the following discussions took place:
+* The WG saw that the properties from OrderingSituration to the different roles are not needed because the OrderingSituation which a ProcurementSituation already involves roles:![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/OrderingSituation%20and%20roles.JPG)
+* Concerning the RoleAssignment class, the WG explained since we have the reification we do not need a property between agent and role. Therefore, the WG decided to remove the relation between roles and agent because we are adopting and reusing the CPSV participation class. 
+* The WG asked why we are inheriting Agent and ProcurementSituation from the CPSV and the conclusion was that we are inheriting Agent and ProcurementSituation from the cpsv:Agent and cpsv:Participation for two reasons/benefits: (1)for the benefits of alignment ontologies (e.g. SDG), (2) doing this alignment we also solve other problems like how the agent is being modeled through the reuse of the cpsv agent. 
+ 
+**Topic of discussion: Issues**
+ 
+* [Issue #255](https://github.com/eprocurementontology/eprocurementontology/issues/255) 
+* [Issue #256](https://github.com/eprocurementontology/eprocurementontology/issues/256)
+
+
+***
+
 Please find below the minutes from the 29th October: 
 
 Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski. 
