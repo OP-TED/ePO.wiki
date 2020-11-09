@@ -514,8 +514,8 @@ The approach consists in the steps listed below:
 -	Check for coherence of meaning of the common subset
 -	Identify gap and for the gap solve following 3 items:
  1.    	Propose change requests to the eProcurement ontology:                
-                -	To update existing elements of the ontology
-                -	To create new elements (concepts, property or attribute)
+        To update existing elements of the ontology
+        To create new elements (concepts, property or attribute)
  2.	Propose specialization or extension of the eProcurement ontology
  3.	Meet with the eProcurement ontology to discuss the proposal to solve the gap and the Change requests
 -	Refer to the eProcurement ontology elements in the specifications also copying the definition of the term.
