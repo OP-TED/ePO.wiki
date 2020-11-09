@@ -473,7 +473,7 @@ Participants: Ana Aido, Paloma Arillo Aranda, Sofía Berenguer Romeu, Cécile Gu
 
 * **Topic of discussion: Definitions**
 
-* The cocepts defined were: 
+* The concepts defined were: 
 * > ReviewDeadline within the class ReviewTerm
 * > ReviewProcedure within the class ReviewTerm
 * > Formula within the class ReviewTerm
@@ -513,11 +513,11 @@ The approach consists in the steps listed below:
 -	Identify the information elements of CWA transaction specification that can be found in the eProcurement ontology.
 -	Check for coherence of meaning of the common subset
 -	Identify gap and for the gap solve following 3 items:
-        o	Propose change requests to the eProcurement ontology:                
+ 1.    	Propose change requests to the eProcurement ontology:                
                 -	To update existing elements of the ontology
                 -	To create new elements (concepts, property or attribute)
-       o	Propose specialization or extension of the eProcurement ontology
-       o	Meet with the eProcurement ontology to discuss the proposal to solve the gap and the Change requests
+ 2.	Propose specialization or extension of the eProcurement ontology
+ 3.	Meet with the eProcurement ontology to discuss the proposal to solve the gap and the Change requests
 -	Refer to the eProcurement ontology elements in the specifications also copying the definition of the term.
 
 ***
