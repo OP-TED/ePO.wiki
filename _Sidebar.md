@@ -6,7 +6,7 @@
 
 ### Conceptual Model (CM)
 
-* [CM - v2.0.2 (under revision)](https://eprocurementontology.github.io/CDM_Report/HTML/index.htm)
+* [CM - v2.0.2 (under revision)](https://eprocurementontology.github.io/v2.0.2/index.htm)
 
 * [CM - XMI file (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM-CCTS.xml)
 
