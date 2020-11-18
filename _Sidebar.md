@@ -49,6 +49,26 @@
 * [uml2owl transformation rules](https://github.com/meaningfy-ws/model2owl/blob/master/doc/uml2owl-transformation/uml2owl-transformation.pdf)
 
 ***
+
+## [**ePO extension reg2015**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+
+* [CM - ext_reg2015](https://eprocurementontology.github.io/ext_reg2015/index.htm)
+
+* [CM - XMI](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM.xml)
+
+* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
+
+### OWL Files
+
+* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/OWL/owl-core-extension.rdf)
+
+* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/OWL/owl-restrictions-extension.rdf)
+
+* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/OWL/shacl-shapes-extension.rdf)
+
+***
+
+***
 ### Working Group Meeting Minutes
 
 <details><summary>see more</summary>
