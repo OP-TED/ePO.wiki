@@ -33,7 +33,7 @@ After that, the work on analysis where else in the ontology the reifications may
 * The cardinality of the object property "hasRole" between the ProcurementSituation and the Role was modified. Now it is: “*” situation has just “1” role, meaning that one instance of situation involves/affects just 1 Role and, in the opposite sense, one Role may be involved in more than one Procurement Situation.
 * The relationship between Buyer and Procedure has been also removed, since what is important is getting to the Agent playing the role of Buyer (see figure below). Roles are not connected directly to the Agent anymore (they do indirectly through the Procurement Situations). Therefore, a solution needs to be found to connect the Agent playing the role of Buyer to the Procedure. 
 
-https://user-images.githubusercontent.com/16134316/100096445-500f9700-2e5c-11eb-9296-093c7f1a76c0.png
+![](https://user-images.githubusercontent.com/16134316/100096445-500f9700-2e5c-11eb-9296-093c7f1a76c0.png)
 
 The corresponding Conceptual Model file can be consulted [**here**](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/ePO-CM-roles-as-classes.eap).
 
