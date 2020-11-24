@@ -52,7 +52,7 @@
 
 ## [**ePO extension reg2015**](https://github.com/eprocurementontology/eprocurementontology/wiki)
 
-* [CM - ext_reg2015](https://eprocurementontology.github.io/ext_reg2015/index.htm)
+* [CM - ext_reg2015](https://eprocurementontology.github.io/ext_reg2015/index.html)
 
 * [CM - XMI](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM.xml)
 
