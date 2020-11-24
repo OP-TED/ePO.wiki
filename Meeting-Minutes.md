@@ -23,8 +23,8 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Hilde Kjolset, Tho
 **Topic of discussion: OWL files – OWL script**
 
 The WG was discussing different issues related to the OWL script: 
-* [#issue 261]( https://github.com/eprocurementontology/eprocurementontology/issues/261) 
-* [#issue 262]https://github.com/eprocurementontology/eprocurementontology/issues/262)
+* [#issue 261](https://github.com/eprocurementontology/eprocurementontology/issues/261) 
+* [#issue 262](https://github.com/eprocurementontology/eprocurementontology/issues/262)
 
 **Topic of situations: Reification class**
  
