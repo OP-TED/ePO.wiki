@@ -1,3 +1,15 @@
+Please find below the minutes from the 19th of November.
+
+Participants: Paloma Arillo Aranda, Hilde Kjølset, Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+ 
+* **Topic of discussion: [issue #265](https://github.com/eprocurementontology/eprocurementontology/issues/265)**
+
+* **Topic of discussion: [issue #260](https://github.com/eprocurementontology/eprocurementontology/issues/260)** 
+
+* **Topic of discussion: [issue #264](https://github.com/eprocurementontology/eprocurementontology/issues/264)**
+ 
+***
+
 Please find below the minutes from the 12th of November.
 
 Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
