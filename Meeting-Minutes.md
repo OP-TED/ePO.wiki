@@ -1,6 +1,6 @@
 Please find below the minutes from the 19th of November.
 
-Participants: Paloma Arillo Aranda, Hilde Kjølset, Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+Participants: Paloma Arillo Aranda, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
 
 The dicussions focused on solving the somme pressing issues. The conclusions can be found in each issue: 
  
