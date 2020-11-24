@@ -11,6 +11,32 @@ The topic of dicussion of the meeting was focused on the discussion of the follo
 * **Topic of discussion: [issue #264](https://github.com/eprocurementontology/eprocurementontology/issues/264)**
  
 ***
+Please find below the minutes from the 17th November
+
+Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Hilde Kjolset, Thor Moller, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos Giampaolo Sellitto, Juan Carlos Segura, and Enric Staromiejski.
+ 
+**Topic of discussion: Review of the minutes from the 10th and 12th of November**
+ 
+* The WG asked to put the link to the ttl examples and SPARQL queries used for the validation of the reification approach into the minutes. The links were added during the meeting.
+* The WG changed the sentence about the property removed form role to agent in minutes from the 03rd of November. 
+
+**Topic of discussion: OWL files – OWL script**
+
+The WG was discussing different issues related to the OWL script: 
+* [#issue 261]( https://github.com/eprocurementontology/eprocurementontology/issues/261) 
+* [#issue 262]https://github.com/eprocurementontology/eprocurementontology/issues/262)
+
+**Topic of situations: Reification class**
+ 
+* The WG continued discussing the reification class and other situations where this class could be needed.
+* For that purpose, the WG was analyzing the Buyer and Organisation and discussed whether this diagram is needed or not since there is a general diagram for the reification where most of the classes are already covered there. 
+* The object property “ownedBy” from Channel to Agent was removed. 
+* The WG changed the cardinality of the object property "hasRole" from procurement situation to role. Now it is: “*” situation has just “1” role. 
+* The WG saw that we don't need the relationship between buyer and procedure because the buyer is a role and therefore we should use the reification to have a buyer connected to the procedure. 
+
+The corresponding Conceptual Model file can be consulted [**here**](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/ePO-CM-roles-as-classes.eap).
+
+***
 
 Please find below the minutes from the 12th of November.
 
@@ -25,6 +51,8 @@ The WG continued discussing on the reification class and its use in the award ph
 * While working with the naming of these predicate, the following action point for everis was raised: Create two Issues for Eugene asking (1) how the transformation artefact could be able to generate object properties when the domains are multiple and different (and possible disjoint); and (2), are object subproperties being automatically and inherit from the appropriate parent object property?
 * The WG has relinked Subcontract to the reification AwardDecisionAssignation instead of to the AwardDecision class. 
 * The WG defined the class cav:AwardDecisionAssignation as: "The attribution of something that is assigned to something else "The situation where one Lot is awarded (or not) to a Winner's TenderLot and its subcontracted part(s)."
+
+The corresponding Conceptual Model file can be consulted [**here**](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/ePO-CM-roles-as-classes.eap).
 
 **Action Points:**
 
