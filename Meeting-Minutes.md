@@ -2,7 +2,7 @@ Please find below the minutes from the 19th of November.
 
 Participants: Paloma Arillo Aranda, Hilde Kjølset, Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
 
-The topic of dicussion of the meeting was focused on the discussion of the following issues. The conclusions can be found in each issue: 
+The dicussions focused on solving the somme pressing issues. The conclusions can be found in each issue: 
  
 * **Topic of discussion: [issue #265](https://github.com/eprocurementontology/eprocurementontology/issues/265)**
 
