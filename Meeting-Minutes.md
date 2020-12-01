@@ -27,10 +27,9 @@ Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric,
 * The WG discussed whether the channel should be also linked to the ProcurementSituation. 
 * The WG indicated that if we adopt the reification in a future version, the property "has" between Role and ContactPoint should be removed, because too generic in its semantics.
 * The WG discussed whether the class BuyerProfile should be removed or not. The WG indicated that this class has been used in the TED-RDF mappings. The WG saw that the BuyerProfile is used differently in the v2.0.1. The WG discussed which way is the proper one to use the BuyerProfile class. The WG also indicated that using the BuyerProfile we are losing the consistency to the CPSV.
-> * The WG agreed to keep the v2.0.1 as it is and in the v2.0.2 to model it as in v2.0.1, but connecting the BuyerProfile to Channel. 
-> * The v2.0.2 will be the same as v2.0.1 and the URL will be out of the BuyerProfile class. Also, the class BuyerProfile will be linked to Channel, as a subclass of. 
-> * Everis will take of it and they will copy the approach of buyer profile from v2.0.1 and will remove the property from CentralPurchasingBody to BuyerProfile. CPB is a Buyer and Buyer has a BuyerProfile. 
- 
+> * In v2.0.1 the Buyer is directly connected to the BuyerProfile, whilst in v2.0.2 it is not. The WG decided that v2.0.2 should be connected also be connected to Buyer directly. 
+> * The BuyerProfile is a type of Channel, which is correct and it was not modelled like that in v2.0.1. However, in v2.0.1 this cannot be changed (and will be kept as it is now).
+> * Everis will will remove the axiom "epo:CentralPurchasingBody epo:has epo:BuyerProfile" in all versions where it is still remaining, starting with v.2.0.1.
 
 ***
 
