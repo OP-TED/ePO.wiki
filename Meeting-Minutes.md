@@ -1,5 +1,7 @@
 Please find below the minutes from the 26th of November
 
+**Topic of discussion: OWL files**
+
 Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
 
 The meeting was focused on the review of the datatypes used in v2.0.1 and the generation of the OWL files. The need for this discussion came from some errors detected in the OWL files generated automatically with the OP scripts: https://github.com/meaningfy-ws/model2owl 
