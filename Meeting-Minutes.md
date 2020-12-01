@@ -19,7 +19,7 @@ Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric,
  
 **Topic of discussion: Review of the minutes from 17th and 19th of November**
  
-* The WG discussed the point on the minutes about the removed property "ownedBy". The WG said that further discussions are needed and to decide if the "ownedBy" should be kept or not. 
+* The WG discussed the point on the minutes about the removed property "ownedBy", between Agent and BuyerProfile. The WG said that further discussions are needed and to decide if the "ownedBy" should be kept or not. 
 * To add the image of the diagram to show the cardinality of the "hasRole" between the ProcurementSituation and the Role. 
  
 **Topic of discussion: Channel class**
