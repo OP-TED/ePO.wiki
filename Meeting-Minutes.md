@@ -8,8 +8,7 @@ The meeting was focused on the review of the datatypes used in v2.0.1 and the ge
 
 In this sense, the WG worked exclusively on version 2.0.1 of the ontology to see which datatypes are used and which ones are not needed. See the [common package]( https://eprocurementontology.github.io/v2.0.1/HTML/index.html). 
 
-The WG also reviewed the datatypes listed in the transformation file for the production of the OWL files. See [here]( https://github.com/meaningfy-ws/model2owl/blob/master/config/ePO-default/umlToXsdDataTypes.xml) the corresponding file. The WG changed the mapping and the UML (we removed unnecessary Datatypes) and produced new OWl core, restriction, and shacl files for the version 2.0.1 UML.
-
+The WG also reviewed the datatypes listed in the transformation file for the production of the OWL files. See [here]( https://github.com/meaningfy-ws/model2owl/blob/master/config/ePO-default/umlToXsdDataTypes.xml) the corresponding file. The WG changed the mapping and the UML (we removed unnecessary Datatypes) and produced new OWl core, restriction, and shacl files for the version 2.0.1 UML. These changes will be applied by everis in v2.0.2, as well.
 
 ***
 
