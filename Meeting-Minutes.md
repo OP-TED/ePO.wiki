@@ -1,8 +1,35 @@
+Please find below the minutes from the 01st of December
+
+Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
+
+Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+ 
+**Topic of discussion: Review of the minutes from the 24th and 26th November**
+ 
+* We modified the minutes from the 24th of November clarifying some confusing sentences. 
+* The axiom epo:CentralPurchasingBody epo:has epo:Buyer profile was removed as was indicated in the minutes.
+* The WG created the axiom from Buyer to BuyerProfile named "hasBuyerProfile". The predicate in v2.0.1 was "has" but we cannot change it due to the TED-RDF mappings. In v2.0.2 the property from Agent to BuyerProfie "usesBuyerProfile" was removed. 
+ 
+**Topic of discussion: Issues**
+ 
+* [Issue #253](https://github.com/eprocurementontology/eprocurementontology/issues/253)
+* [Issue #254](https://github.com/eprocurementontology/eprocurementontology/issues/254)
+* [Issue #258](https://github.com/eprocurementontology/eprocurementontology/issues/258)
+* [Issue #250](https://github.com/eprocurementontology/eprocurementontology/issues/250)
+* [Issue #249](https://github.com/eprocurementontology/eprocurementontology/issues/249)
+* [Issue #251](https://github.com/eprocurementontology/eprocurementontology/issues/251)
+* [Issue #268](https://github.com/eprocurementontology/eprocurementontology/issues/268)
+* [Issue #248](https://github.com/eprocurementontology/eprocurementontology/issues/248)
+* [Issue #269](https://github.com/eprocurementontology/eprocurementontology/issues/269)
+
+
+***
+
 Please find below the minutes from the 26th of November
 
-**Topic of discussion: OWL files**
-
 Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+
+**Topic of discussion: OWL files**
 
 The meeting was focused on the review of the datatypes used in v2.0.1 and the generation of the OWL files. The need for this discussion came from some errors detected in the OWL files generated automatically with the OP scripts: https://github.com/meaningfy-ws/model2owl 
 
