@@ -1,8 +1,6 @@
 Please find below the minutes from the 01st of December
 
 Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
-
-Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
  
 **Topic of discussion: Review of the minutes from the 24th and 26th November**
  
