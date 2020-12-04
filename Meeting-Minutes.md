@@ -1,3 +1,23 @@
+Participants: Ana Aido, Paloma Arillo Aranda, Eugeniu, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, and Enric Staromiejski.
+
+**Topic of discussions: OWL script errors**
+
+The WG discussed some errors found in the OWL files generated using the latest version of the OWL script and which were needed to be fixed in the script. 
+ 
+Concerning the datatypes listed in the transformation file mapping, the WG decided to change the epo:Text - rdf:langString by rdfs:Literal. Everis confirmed that this does not impact the TED-RDF mappings. 
+ 
+After the review of errors, the script will be reviewed and the errors reported fixed by end of the week. Once the errors will be fixed and a new updated version of the script will be available, the OWL files will be generated again. 
+
+**Topic of discussion: Roles activities**
+
+The WG discussed the activity roles and how they should be modeled into the ePO ontology. For that purpose, the WG analysed the different existing codelists used in the ontology and which includes activities that are performed by roles. For example, the codelist organisation-subrole was analysed and the WG discussed whether the different activities listed in this codelist should be moved into the activity-type codelist which is linked to the reification class. The same discussion took place for the eo-role-type codelist that comes from ESPD. 
+
+As a conclusion of the discussion was agreed that everis will identify the different codelists that contain roles activities and identify which codes should be moved into the activity-type codelist.
+
+
+
+***
+
 Please find below the minutes from the 01st of December
 
 Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
