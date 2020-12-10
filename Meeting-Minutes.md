@@ -1,7 +1,4 @@
-***
-
-Please find below the minutes from the 3rd of December
-
+Please find below the minutes from the 3rd of December 2020
 
 Participants: Ana Aido, Paloma Arillo Aranda, Eugeniu, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, and Enric Staromiejski.
 
@@ -20,14 +17,13 @@ The WG discussed the activity roles and how they should be modeled into the ePO 
 As a conclusion of the discussion was agreed that everis will identify the different codelists that contain roles activities and identify which codes should be moved into the activity-type codelist.
 
 
-
 ***
 
-Please find below the minutes from the 01st of December
+Please find below the minutes from the 01st of December 2020
 
 Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
  
-**Topic of discussion: Review of the minutes from the 24th and 26th November**
+**Topic of discussion: Review of the minutes from the 24th and 26th November 2020**
  
 * We modified the minutes from the 24th of November clarifying some confusing sentences. 
 * The axiom epo:CentralPurchasingBody epo:has epo:Buyer profile was removed as was indicated in the minutes.
@@ -48,7 +44,7 @@ Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Seg
 
 ***
 
-Please find below the minutes from the 26th of November
+Please find below the minutes from the 26th of November 2020
 
 Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
 
@@ -62,7 +58,7 @@ The WG also reviewed the datatypes listed in the transformation file for the pro
 
 ***
 
-Please find below the minutes from the 24th of November
+Please find below the minutes from the 24th of November 2020
 
 Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
  
@@ -82,7 +78,7 @@ Participants: Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Natalie Muric,
 
 ***
 
-Please find below the minutes from the 19th of November.
+Please find below the minutes from the 19th of November 2020
 
 Participants: Paloma Arillo Aranda, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Natalie Muric, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
 
@@ -95,7 +91,7 @@ The dicussions focused on solving the somme pressing issues. The conclusions can
 * **Topic of discussion: [issue #264](https://github.com/eprocurementontology/eprocurementontology/issues/264)**
  
 ***
-Please find below the minutes from the 17th November
+Please find below the minutes from the 17th November 2020
 
 Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Hilde Kjolset, Thor Moller, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos Giampaolo Sellitto, Juan Carlos Segura, and Enric Staromiejski.
  
