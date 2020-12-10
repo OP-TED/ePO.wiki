@@ -27,7 +27,7 @@ The WG asks everis to retrieve the analysis done in previous sessions about the 
 
 Please find below the minutes from the 01st of December 2020
 
-Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
+Participants: Paloma Arillo Aranda, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
  
 **Topic of discussion: Review of the minutes from the 24th and 26th November 2020**
  
