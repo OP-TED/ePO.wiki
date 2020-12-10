@@ -8,7 +8,7 @@ The WG used the attendance of Eugen Costezki to analyse how to improve/correct t
 
 * Some errors still persisting were discussed and marked as 'action points' for Eugen: (1) duplicity of the same property as DataType and ObjectType; (2) class attributes of type 'Code' are pointing to classes representing codelists, when they should be pointing to "_skos:Concepts_";
 
-* Concerning the datatypes listed in the transformation file mapping, the WG decided to change the epo:Text - rdf:langString by rdfs:Literal. Everis confirmed that this does not impact the TED-RDF mappings. 
+* Concerning the datatypes listed in the [UML2RDF mapping](https://github.com/meaningfy-ws/model2owl/blob/master/config/ePO-default/umlToXsdDataTypes.xml) XSL-T artefact, the WG decided to change the data type marked as "_epo:Text_" (which ended up previously into "_rdf:langString_") into "_rdfs:Literal_". Everis (@Maria Font), confirmed that this does not impact on the TED-RDF mappings. 
  
 After this discussion, the script will be reviewed and the errors reported fixed by end of the week. Once the errors fixed and a new updated version of the script available, the OWL files will be generated again (this is an action point for everis).
 
