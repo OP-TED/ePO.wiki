@@ -1,3 +1,8 @@
+***
+
+Please find below the minutes from the 3rd of December
+
+
 Participants: Ana Aido, Paloma Arillo Aranda, Eugeniu, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, and Enric Staromiejski.
 
 **Topic of discussions: OWL script errors**
