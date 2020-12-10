@@ -25,11 +25,14 @@ Participants: Paloma Arillo Aranda, Giorgia Lodi, Helder Santos, Juan Carlos Seg
  
 **Topic of discussion: Review of the minutes from the 24th and 26th November 2020**
  
-* We modified the minutes from the 24th of November clarifying some confusing sentences. 
-* The axiom epo:CentralPurchasingBody epo:has epo:Buyer profile was removed as was indicated in the minutes.
-* The WG created the axiom from Buyer to BuyerProfile named "hasBuyerProfile". The predicate in v2.0.1 was "has" but we cannot change it due to the TED-RDF mappings. In v2.0.2 the property from Agent to BuyerProfie "usesBuyerProfile" was removed. 
+* We modified the minutes from the past 24th of November 2020 to reword some sentences that needed clarification. 
+* The axiom _epo:CentralPurchasingBody epo:has epo:Buyer_ profile was finally removed from the EAP file, since it had been indicated in the minutes but was not applied yet.
+* A new axiom _epo:Buyer epo:hasBuyerProfile epo:BuyerProfile_ has been created in v2.0.2. In v2.0.1 the predicate is still "has", since  we cannot change it due to the TED-RDF mapping (currently ongoing). 
+* The property _usesBuyerProfile_, between _epo:Agent_ and _epo:BuyerProfie_  has been removed: it does not bring any semantics that can be correctly interpreted in eNotification.
  
 **Topic of discussion: Issues**
+
+The following issues were discussed, and many of them closed. Follow the links to get into the discussion and how it has been/is being solved:
  
 * [Issue #253](https://github.com/eprocurementontology/eprocurementontology/issues/253)
 * [Issue #254](https://github.com/eprocurementontology/eprocurementontology/issues/254)
