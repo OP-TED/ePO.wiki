@@ -54,17 +54,17 @@
 
 * [CM - ext_reg2015](https://eprocurementontology.github.io/ext_reg2015/index.html)
 
-* [CM - XMI](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM.xml)
+* [CM - XMI](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/Reg2015-ApplicationProfile/XMI/reg2015_XMI.xml)
 
-* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
+* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
 
 ### OWL Files
 
-* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/OWL/owl-core-extension.rdf)
+* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015-owl-core.rdf)
 
-* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/OWL/owl-restrictions-extension.rdf)
+* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_restrictions.rdf)
 
-* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/extension_reg2015/ext_reg2015/01-Analysis%20and%20design/OWL/shacl-shapes-extension.rdf)
+* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_shacl_shapes.rdf)
 
 ***
 
