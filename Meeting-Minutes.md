@@ -1,21 +1,27 @@
 Please find below the minutes from the 3rd of December 2020
 
-Participants: Ana Aido, Paloma Arillo Aranda, Eugeniu, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, and Enric Staromiejski.
+Participants: Ana Aido, Paloma Arillo Aranda, Eugen Costezki, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura, and Enric Staromiejski.
 
 **Topic of discussions: OWL script errors**
 
-The WG discussed some errors found in the OWL files generated using the latest version of the OWL script and which were needed to be fixed in the script. 
+The WG used the attendance of Eugen Costezki to analyse how to improve/correct the scripts for the transformation of the UML diagrams into OWL files:
+
+* Some errors still persisting were discussed and marked as 'action points' for Eugen: (1) duplicity of the same property as DataType and ObjectType; (2) class attributes of type 'Code' are pointing to classes representing codelists, when they should be pointing to "_skos:Concepts_";
+
+* Concerning the datatypes listed in the transformation file mapping, the WG decided to change the epo:Text - rdf:langString by rdfs:Literal. Everis confirmed that this does not impact the TED-RDF mappings. 
  
-Concerning the datatypes listed in the transformation file mapping, the WG decided to change the epo:Text - rdf:langString by rdfs:Literal. Everis confirmed that this does not impact the TED-RDF mappings. 
- 
-After the review of errors, the script will be reviewed and the errors reported fixed by end of the week. Once the errors will be fixed and a new updated version of the script will be available, the OWL files will be generated again. 
+After this discussion, the script will be reviewed and the errors reported fixed by end of the week. Once the errors fixed and a new updated version of the script available, the OWL files will be generated again (this is an action point for everis).
 
 **Topic of discussion: Roles activities**
 
 The WG discussed the activity roles and how they should be modeled into the ePO ontology. For that purpose, the WG analysed the different existing codelists used in the ontology and which includes activities that are performed by roles. For example, the codelist organisation-subrole was analysed and the WG discussed whether the different activities listed in this codelist should be moved into the activity-type codelist which is linked to the reification class. The same discussion took place for the eo-role-type codelist that comes from ESPD. 
 
-As a conclusion of the discussion was agreed that everis will identify the different codelists that contain roles activities and identify which codes should be moved into the activity-type codelist.
+The WG asks everis to retrieve the analysis done in previous sessions about the roles and subroles, and to present a proposal in the context of the works done around the reifications reuniting "Agent, Role, Lot, Activities, other".
 
+**ACTION POINTS**:
+1. @Eugen to correct the UML to OWL transformation scripts, due beginning of the next week -> this task was completed on Sunday, the 6th Nov. 2020;
+2. @everis to regenerate the TBox of ePO v.2.1.0, due next week (7th to 11th Nov. 2020) -> this task is completed as per today, 10th Nov. 2020.
+3. @everis to present a proposal on the inclusion of activities in the reification(s) identified so far, due next week(s) -> this task is not started yet.
 
 ***
 
