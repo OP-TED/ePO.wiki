@@ -60,11 +60,11 @@
 
 ### OWL Files
 
-* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015-owl-core.rdf)
+* [ePO Reg2015 OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015-owl-core.rdf)
 
-* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_restrictions.rdf)
+* [ePO Reg2015 OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_restrictions.rdf)
 
-* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_shacl_shapes.rdf)
+* [ePO Reg2015 SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_shacl_shapes.rdf)
 
 ***
 ## [**ePO BDTI - Application Profile**](https://github.com/eprocurementontology/eprocurementontology/wiki)
@@ -77,11 +77,11 @@
 
 ### OWL Files
 
-* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI-owl-core.rdf)
+* [ePO BDTI OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI-owl-core.rdf)
 
-* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI_restrictions.rdf)
+* [ePO BDTI OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI_restrictions.rdf)
 
-* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI_shacl_shapes.rdf)
+* [ePO BDTI SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI_shacl_shapes.rdf)
 
 ***
 ### Working Group Meeting Minutes
