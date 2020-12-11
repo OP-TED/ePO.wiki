@@ -50,9 +50,9 @@
 
 ***
 
-## [**ePO extension reg2015**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+## [**ePO Reg2015 - Application Profile**](https://github.com/eprocurementontology/eprocurementontology/wiki)
 
-* [CM - ext_reg2015](https://eprocurementontology.github.io/ext_reg2015/index.html)
+* [CM - Reg2015](https://eprocurementontology.github.io/ext_reg2015/index.html)
 
 * [CM - XMI](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/Reg2015-ApplicationProfile/XMI/reg2015_XMI.xml)
 
@@ -67,6 +67,21 @@
 * [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_shacl_shapes.rdf)
 
 ***
+## [**ePO BDTI - Application Profile**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+
+* [CM - BDTI](https://eprocurementontology.github.io/BDTI/index.html)
+
+* [CM - XMI](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/BDTI-ApplicationProfile/XMI/BDTI_XMI.xml)
+
+* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
+
+### OWL Files
+
+* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI-owl-core.rdf)
+
+* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI_restrictions.rdf)
+
+* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI_shacl_shapes.rdf)
 
 ***
 ### Working Group Meeting Minutes
