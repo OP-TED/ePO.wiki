@@ -48,6 +48,15 @@
 
 * [uml2owl transformation rules](https://github.com/meaningfy-ws/model2owl/blob/master/doc/uml2owl-transformation/uml2owl-transformation.pdf)
 
+### Mappings to TED form v2.0.9
+
+* [F02](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form02.xlsx)
+* [F03](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form03.xlsx)
+* [F05](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form05.xlsx)
+* [F06](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form06.xlsx)
+* [F24](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form24.xlsx)
+* [F25](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form25.xlsx)
+
 ***
 
 ## [**ePO Reg2015 - Application Profile**](https://github.com/eprocurementontology/eprocurementontology/wiki)
