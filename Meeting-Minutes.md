@@ -16,7 +16,7 @@ Participants: Paloma Arillo Arand, Cécile Guasch, Giorgia Lodi, Natalie Muric, 
 
 **Topic of discussion: LocationCoordinate**
 
-Giorgia Lodi explaind an issue in the BDTI pilot when querying addresses. The queries get very complicated because there are many indirections between classes and properties, as well as redundancies between properties (like, for example, longitude and latitude degrees and Measure unitCodes, etc.
+Giorgia Lodi explained an issue in the BDTI pilot when querying addresses. The queries get very complicated because there are many indirections between classes and properties, as well as redundancies between properties (like, for example, longitude and latitude degrees and Measure unitCodes, etc.
 
 One simplification proposed by Giorgia for the location of a specific spot in geometry/geography would be:
 
