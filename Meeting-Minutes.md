@@ -5,7 +5,7 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Giorgia Lodi, Nata
 **Topic of discussion: Issues of the v2.0.1 and next steps**
 
 * The WG discussed some issues discovered from the latest version of the OWL;
-* As next steps of the Ontology, the WG indicated that the Norwegians want to explain how the ePO ontology should use DCAT. The WG started discussing topics related to DCAT and the new release that is still under development from W3C. 
+* As next steps of the Ontology, the WG indicated that the Norwegians want to explain DCAT and facilitate discusion. The WG started discussing topics related to DCAT and the new release that is still under development from W3C. 
 * Some members of the WG saw the need to take into account dcat and we recommend to use DCAT for the datasets generated.
 
 ***
@@ -31,12 +31,12 @@ The WG agreed that we need to define the cardinalities of the attributes. 0..* b
 
 **Topic of discussion: Roles and Subroles**
 
-* TC440 attends the meeting to contribute with Postaward Roles and Subroles.
+* TC440 eCatalogue convenor attends the meeting to contribute with Postaward Roles and Subroles.
 * The WG explained the current situation and approach using the reification class for the roles and subroles.
-* TC440 contributed saying that the Organisation that provides a catalogue, and the organisations that receives and process the catalogue. The rest (originator, etc. would be there):
+* TC440 eCatalogue convenor contributed saying that the Organisation that provides a catalogue, and the organisations that receives and process the catalogue. The rest (originator, etc. would be there):
     * Catalogue Provider
     * Catalogue Receiver 
-* TC440 asks "what does procurement situation refers to? to specific processes/transactions, or what?. The WG replied that the ePO ontology does not model proceses, but relationships between concepts.
+* TC440 eCatalogue convenor asks "what does procurement situation refers to? to specific processes/transactions, or what?. The WG replied that the ePO ontology does not model proceses, but relationships between concepts.
 
 **Topic of discussion: Modelling activities**
 
