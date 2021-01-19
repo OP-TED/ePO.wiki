@@ -54,6 +54,8 @@
 * [F03](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form03.xlsx)
 * [F05](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form05.xlsx)
 * [F06](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form06.xlsx)
+* [F17](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form17.xlsx)
+* [F18](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form18.xlsx)
 * [F24](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form24.xlsx)
 * [F25](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form25.xlsx)
 
