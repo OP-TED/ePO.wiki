@@ -3,8 +3,8 @@ Please find below the minutes from the 14th January 2021:
 Participant: Paul Donohoe, Anna Frantzen, Cécile Guasch, Gunnar J.Johnsen, Hilde Kjølsetm, Girogia Lodi, Jan Maerøe, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah, and Enric Staromiejski.
 
 **Topic of discussion: DCAT-ePO Ontology**
-* The Norwegian conveners attended the meeting to present DCAT and its possible relationship and use in ePO;
-* The presentation introduced the explanation of DAT; 
+* The Norwegian conveners attended the meeting to present the W3C DCAT ontology and its possible relationship and use in ePO;
+* The presentation introduced the explanation of the DCAT; 
 * The Norwegian conveners introduced their Data Catalogue, the project were they are involved. The project has re-focused (broaden the scope) from records management to "information management";
 * The Norwegian conveners indicated their intentions to implement the ePO Ontology in their project for the information management;
 * The Norwegian conveners presented an overview and some details of the Norwegian data catalogue. It is composed of 5 parts: dataset, API, concept, information model and public service (BETA);
