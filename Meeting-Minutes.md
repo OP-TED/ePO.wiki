@@ -1,3 +1,22 @@
+Please find below the minutes from the 14th January 2021:
+
+Participant: Paul DonohoeAnna Frantzen, Cécile Guasch, Gunnar J.Johnsen, Hilde Kjølsetm, Girogia Lodi, Jan Maerøe, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajah, and Enric Staromiejski.
+
+**Topic of discussion: DCAT-ePO Ontology**
+* The Norwegian conveners attended the meeting to present DCAT and its possible use in ePO;
+* The presentation introduced the explanation of DAT; 
+* The Norwegian conveners introduced the project were they are involved. The project is related to "information management";
+* The Norwegian conveners indicated their intentions to implement the ePO Ontology in their project for the information management;
+* The Norwegian conveners presented an overview and some details of the Norwegian data catalogue. It is composed of 5 parts: dataset, API, concept, information model and public service (BETA);
+* The following specifications were introduced and explained during the meeting: DCAT, BRegDCAT-AP, and DCAT-AP-NO v2.0 which is compliant to BRegDCAT;
+* An explanation of the concepts of catalogue, dataset, dataset description and data model was done using the IKEA catalogue as an example. According to this explanation, Data Catalogue and Dataset could be represented using DCAT-AP-NO while dataset and datamodel could be represented using the ePO Ontology.
+* The discussion enters in a more technical discussion point where the WG discussed how to connect the ePO and DCAT, for example reusing the dcat:Resource class. 
+* IFLA LRM was also discussed by the WG due to DCAT was inspired from.
+* The WG also discussed, together with the Norwegian conveners, about keywords and recommendation and how they could be used. For example, a recommendation from the WG was to use the ePO glossary and recommend using those terms and no other ones. E.g. Say "Tender" for what submits the Economic Operator, never use "Tender" to mean "Procurement" or "Procedure".
+* The presentation used during the meeting and provided by the Norwegian conveners can be consulted [**here**](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/20210114%20-%20Presentation%20ePO%20WG.pdf)
+
+***
+
 Please find below the minutes from the 12th January 2021:
 
 Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns, Hilde Kjølset, Thor Moller, Natalie Muric, Juan Carlos Segura Fernández-Carnicero, Jalini Srisgantharajah, and Enric Staromiejski.
