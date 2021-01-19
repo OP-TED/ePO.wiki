@@ -26,7 +26,7 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns, Hilde 
 * TC440 eCatalogue convenor attends the meeting to contribute to the discussion of eCatalogue.
 * TC440 eCatalogue convenor explained briefly the eCatalogue process.
 * TC 440 eCatalogue convenor showed the terms and definitions of the different roles participating in the eCatalogue process. For their definitions, they reused/based the definitions defined by the ePO Ontology. They also based their definitions from Peppol (e.g. customer), UBL (e.g. seller).
-* TC 440 eCatalogue convenor also explained the analysis that they performed for the correspondence of the classes used in the ePO ontology. For example the class Agent they saw the correspondence to the Agent UBL class. 
+* TC 440 eCatalogue convenor also explained the analysis that they performed for the correspondence of the classes used in the ePO ontology. For example the class Agent they saw the correspondence to the UBL class "Party". 
 * TC 440 eCatalogue convenor explained that they created different UML diagrams where they reused classes from the ePO Ontology, but also created other classes to model the Catalogue Provider, Catalogue Receiver and Seller. 
 * TC 440 eCatalogue convenor and the WG discussed the differentiation that Peppol did between Business Role and Business Partner.
 * The WG worked in a testing eCatalogue diagram. For that purpose, a new node was created where the eCatalogue diagram was located. 
