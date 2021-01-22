@@ -16,7 +16,7 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns TC440, 
 * The WG saw that some important aspects need to be documented in the Reification documentation. 
 * The Period class was also dropped in the diagram and linked to the Catalogue. The property name is epo-cat:hasValidity. 
 * The WG decided that the ContactPoint will be reviewed and discussed later.
-* The discussion ends with the following version of the eCatalogue diagram: https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/doc/img/eCatalogueReification(2).png
+* The discussion ends with the following version of the eCatalogue diagram: ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/doc/img/eCatalogueReification(2).png)
  
 **Topic of discussion: eCatalogue terms**
 * The WG worked on the definitions of the following terms based on the definitions provided by TC440: 
