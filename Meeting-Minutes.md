@@ -1,3 +1,5 @@
+Please find below the minutes from the 21st of January 2021
+
 Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns TC440, Hilde Kjolset, Girogia Lodi, Thor Moller, Natalie Muric, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
  
 **Topic of discussion: eCatalogue**
