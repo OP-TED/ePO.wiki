@@ -12,17 +12,17 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns TC440, 
 * The class Contract was also dropped in the diagram and linked to the CatalogueSituation class. As well, the FrameworkAgreement. 
 * The WG discussed wether the Procurementsituation should be refersToLot. The WG remove the relation from the Lot class to the ProcurementSituation because the decision was that the Lot class is an owl:Thing class and the ProcurementSituation epo:hasContext owl:Thing. 
 * The WG saw that the properties from Contract to Period are wrong. A Contract does not have a DurationEvaluationPeriod. It is the Lot which has the DurationEvaluationPeriod. Also, the property that links the Lot to the  Contract is wrong (hasContractDuration). The WG modified the issue [#267](https://github.com/eprocurementontology/eprocurementontology/issues/267) regarding this particular point.
-* Continuing with the eCatalogue model, the WG decided to drop the class owl:Thing. The Catalogue class is also a specialisation of the owl:Thing.
-* The Catalogue was linked to the Contract through the property epo-cat:isSubordinatedTo.
-* The property epo-cat:hasCatalogue (epo-cat:CatalogueSituation - epo-cat:Catalogue) is a subproperty of the epo:hasContext (epo:ProcurementSituation - owl:thing).
+* Continuing with the eCatalogue model, the WG decided to add the class owl:Thing to the eCatalogue UML diagram. The Catalogue class is also a specialisation of the owl:Thing.
+* The Catalogue was linked to the Contract through the property epo-ecat:isSubordinatedTo.
+* The property epo-cat:hasCatalogue (epo-cat:CatalogueSituation - epo-cat:Catalogue) is a subproperty of the epo:hasContext (epo:ProcurementSituation - owl:Thing).
 * The WG saw that some important aspects need to be documented in the Reification documentation. 
 * The Period class was also dropped in the diagram and linked to the Catalogue. The property name is epo-cat:hasValidity. 
-* The WG decided that the ContactPoint will be reviewed and discussed later.
+* The WG decided that the ContactPoint will be reviewed and discussed later. The WG does not have a clear idea of whether Contact Points are actually needed in the context of eCatalogue transactions. TBD.
 * The discussion ends with the following version of the eCatalogue diagram: ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/doc/img/eCatalogueReification(2).png)
  
-**Topic of discussion: eCatalogue terms**
-* The WG worked on the definitions of the following terms based on the definitions provided by TC440: 
-> * CatalogueProvider
+**Topic of discussion: Definition of Catalogue Provider**
+* The WG worked on the definitions of the following terms based on the definitions provided by TC440 (taken from TC440, UBL, and PEPPOL): 
+> * CatalogueProvider: [DEFINTION MUST BE PASTED IN HERE]
 
 
 
@@ -404,7 +404,7 @@ Another thing discovered was the epo:Agent inherits from foaf:agent, but was dec
 The WG went through the Abox example created to see how the model would be represented in RDF. Everis confirmed that the current model works if. From the discussion, the WG proposed why not to rename the AwardDecisionSitutation as AwardDecisionDetail since it provides the details of the AwardDecision of the Procedure: 
 ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/Award-Reification.jpg)
  
-The WG after the example explanation continued analysing other situations where the reification could be needed. They worked on the Buyer and Organisation diagram. We dropped in the diagram the ProcurementSitutation since it is the link between agent and role: 
+The WG after the example explanation continued analysing other situations where the reification could be needed. They worked on the Buyer and Organisation diagram. We added to the diagram the ProcurementSitutation reification class, since it is the link between agent and role: 
 ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/Buyer%20and%20Organisation.jpg)
  
 The meeting ended with the discussion about the skos:Concept buyer-legal-type. 
