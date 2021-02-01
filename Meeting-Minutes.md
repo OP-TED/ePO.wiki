@@ -13,7 +13,7 @@ In the diagram (eCatalogueReification) CatalogueProvider and CatalogueReceiver w
 
 If the usage of this option complicates the discussion in the model can be maintained the previous situation, having the roles modelled as classes. 
 
-* Including CatalogueReceiver and CatalogueProvider as classes: https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification-proposal-2.png
+* Including CatalogueReceiver and CatalogueProvider as classes: ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification-proposal-2.png)
 
 In this case, CatalogueReceiver and Catalogue provider are roles that an agent can play. An agent can act as Buyer and also as CatalogueReceiver or it can be played by different agents (agent as a buyer another agent acting as CatalogueReceiver).
 
