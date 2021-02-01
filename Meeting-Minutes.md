@@ -1,6 +1,26 @@
+Please find below the minutes from the 26th of January. 
+
+Participants: Paloma Arillo Aranda, Cécile Guasch, Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Enric Staromiejski.
+
+**Topic of discussion: Review of the minutes from the 19th and 21st of January** 
+* To add Cécile and Thor Moller into minutes from the 19th January; 
+* To modify the rationale of why we talk about abstract classes and to remove the stereotype of abstract classes in the uml
+* To remove the TC440 from Veit Jahns (minutes 21st January);
+* Typo in the name of Giorgia Lodi; 
+* Some typos in the minutes from the 21st January; 
+* To add that the WG modified the issue 267 to adapt it;
+* To add organisation of the working group members. 
+
+**Topic of discussion: Roles and Subroles reifications**
+* Everis proposed that each specific situation (i.e. reification) should have its own codelist. We identified to new situations the notification situation and the ESPD situation, where in the case of the notification there are specific activities (e.g. payment execution, others.) as well as in the ESPD situation.
+* The WG works in this idea to have particular situation with their own codelist, particularly with the ProcurementTermsNotificationSituation. The WG saw that there are activities that are specific to this situation. However, in the meeting on the 28th January, the WG refused such an idea because is better to have a single code list and associated this list to the generic reification, the Procurement Situation. 
+![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/Procurement%20Terms%20Notification%20Reification(2).png)
+
+***
+
 Please find below the minutes from the 21st of January 2021
 
-Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns TC440, Hilde Kjolset, Girogia Lodi, Thor Moller, Natalie Muric, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
+Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns (TC440), Hilde Kjølset, Giorgia Lodi, Thor Møller, Natalie Muric, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Enric Staromiejski.
  
 **Topic of discussion: eCatalogue**
  
@@ -9,7 +29,7 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns TC440, 
 * The WG simplified the eCatalogue diagram just leaving on it those classes that are needed for eCatalogue.
 * In order to represent in the model that a CatalogueSitatuion has a CatalogueReceiver, two classes were connected through the property epo-ecat:hasCatalogueReceiver with cardinality 0..*. This new property is a subproperty of the property "epo:hasRole" which links the ProcurementSituation to the epo:Role;
 * The WG also said that a CatalogueSituation has always a Catalogue, therefore the two classes were connected through the property epo-ecat:hasProvidedCatalogue with cardinality 1.
-* The class Contract was also dropped in the diagram and linked to the CatalogueSituation class. As well, the FrameworkAgreement. 
+* The class Contract was also added in the diagram and linked to the CatalogueSituation class. As well, the FrameworkAgreement. 
 * The WG discussed wether the ProcurementSituation should be refersToLot. The WG remove the relation from the Lot class to the ProcurementSituation because the decision was that the Lot class is an owl:Thing class and the ProcurementSituation epo:hasContext owl:Thing. 
 * The WG saw that the properties from Contract to Period are wrong. A Contract does not have a DurationEvaluationPeriod. It is the Lot which has the DurationEvaluationPeriod. Also, the property that links the Lot to the  Contract is wrong (hasContractDuration). The WG modified the issue [#267](https://github.com/eprocurementontology/eprocurementontology/issues/267) regarding this particular point.
 * Continuing with the eCatalogue model, the WG decided to add the class owl:Thing to the eCatalogue UML diagram. The Catalogue class is also a specialisation of the owl:Thing.
@@ -22,7 +42,14 @@ Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Veit Jahns TC440, 
  
 **Topic of discussion: Definition of Catalogue Provider**
 * The WG worked on the definitions of the following terms based on the definitions provided by TC440 (taken from TC440, UBL, and PEPPOL): 
-> * CatalogueProvider: [DEFINTION MUST BE PASTED IN HERE]
+> * CatalogueProvider: A role of an agent compiling and supplying a catalogue.
+
+Additional Information
+
+The catalogue provider role is usually played by the agent that acts as a seller, or by another agent that acts on behalf of the seller.
+
+WG Approval 28/01/2021
+
 
 
 
