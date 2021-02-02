@@ -23,15 +23,15 @@ The WG considers that this latter case is more elegant and more flexible, since 
 
 * **Action point** (for everis): move the definitions of Catalogue Provider and Catalogue Receiver from inside the classes into the codelist 'organisation-subroles'.
 
-### WRAP-UP
+**WRAP-UP**
 
-* Instead to have the roles CatalogueProvider and the CatalogueReceiver, and as the definition of the CatalogueReceiver is complex because it no only receives but also validates and processes, the WG decided: 
+* Instead of having the roles CatalogueProvider and the CatalogueReceiver, the WG decided: 
 > * To create a new class named ServiceProvider and where the ProcurementServiceProvider inherits from. So now the model indicates that ServiceProvider is a Role, and the ProcurementServiceProvider is a Service Provider.
-> * The WG also added to new codes - CatalogueReceiver and CatalogueProvider - into the codelist OrganisationSubroles.
+> * The WG also added to new codes - CatalogueReceiver and CatalogueProvider - into the codelist 'organisation-subroles'.
 
-This two decisions allows to solve that a CatalogueReceiver could be a ServiceProvider, but also a Buyer. In this way, now we can say that in the Catlogue situation, the Receiver is an Agent who also acts in a given Procedure with the role of Buyer. Also, we can say that the Receiver is an Agent who acts in a given Procedure with the role of ServiceProvider.
+These two decisions allow solving that a CatalogueReceiver could be a ServiceProvider, but also a Buyer.
 
-Note that the CatalogueProvider and the CatalogueReceiver have been hidden in the eCatalogue diagram, but not in the eap model. This is still under discussion, but if the discussed proposal is acceptable, the classes will be removed.
+Note that the CatalogueProvider and the CatalogueReceiver have been hidden in the eCatalogue diagram, but not in the UML model. This is still under discussion, but if the discussed proposal is accepted, the definitions will be moved into the codelist and the classes will be removed from the model.
 
 ***
 
