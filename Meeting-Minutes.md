@@ -12,9 +12,9 @@ Inclusion of the Catalogue Provider and Catalogue Receiver as subclasses of Role
 
 Both roles were defined as follows: 
 
-* epo-ecat:CatalogueReceiver: A role of an agent processing a catalogue. Additional information: The catalogue receiver role is usually played by the agent that acts as a buyer, or by another agent that acts on behalf of the buyer.  
+> * epo-ecat:CatalogueReceiver: A role of an agent processing a catalogue. Additional information: The catalogue receiver role is usually played by the agent that acts as a buyer, or by another agent that acts on behalf of the buyer.  
 
-* epo-ecat:CatalogueProvider: A role of an agent compiling and supplying a catalogue. Additional information: the catalogue provider role is usually played by the agent that acts as a seller, or by another agent that acts on behalf of the seller.  
+> * epo-ecat:CatalogueProvider: A role of an agent compiling and supplying a catalogue. Additional information: the catalogue provider role is usually played by the agent that acts as a seller, or by another agent that acts on behalf of the seller.  
 
 #### OPTION 2
 Removal of Catalogue Provider and Catalogue Receiver classes and inclusion of two new codes in the codelist 'organisation-subrole': 'cat-prov' and 'cat-receiv': ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification-proposal-2.png)
@@ -28,7 +28,7 @@ This analysis has shown the need of introducing the class 'epo:ServiceProvider' 
 1. 'epo:Role' has a new subclass named 'epo:ServiceProvider',
 2. 'epo:ProcurementServiceProvider' is now a specialisation of (an owl:subClassOf) 'epo:ServiceProvider'.
 
-#### Wrap-up of the discussion:
+#### WRAP-UP
 
 * Instead to have the roles CatalogueProvider and the CatalogueReceiver, and as the definition of the CatalogueReceiver is complex because it no only receives but also validates and processes, the WG decided: 
 > * To create a new class named ServiceProvider and where the ProcurementServiceProvider inherits from. So now the model indicates that ServiceProvider is a Role, and the ProcurementServiceProvider is a Service Provider.
