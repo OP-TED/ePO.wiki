@@ -42,10 +42,10 @@ Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kj
 **Topic of discussion: Revision of the minutes from the 19th and 21st of January** 
 * Cécile and Thor Moller were added to the 19th January minutes; 
 * The rationale of why we talk about abstract classes was added to the 19th's minutes
-* Related to the previous point, the stereotype of all abstract classes in the UML were removed, since the WG considered that in purity the concept of 'abstract' cannot be applied to ontologies, and in certain situations it could be necessary to instantiate one of these base class that until now were considered kind of 'abstract', e.g. 'Notice', amognst other.
+* Related to the previous point, the stereotype of all abstract classes in the UML were removed, since the WG considered that in purity the concept of 'abstract' cannot be applied to ontologies, and in certain situations it could be necessary to instantiate one of these base class that until now were considered kind of 'abstract', e.g. 'Notice', amongst other.
 * Typo in the name of Giorgia Lodi corrected;
 * Some other typos in the minutes of the 21st January also corrected;
-* Issue #267 was updated;
+* Issue [#267](https://github.com/eprocurementontology/eprocurementontology/issues/267) was updated;
 * Decision of adding the organisation to which each member of the WG belongs to next to her/his name, in the list of attendants.
 
 **Topic of discussion: Roles and Subroles reifications**
