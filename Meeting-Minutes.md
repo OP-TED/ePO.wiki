@@ -5,23 +5,24 @@ Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Veit Jah
 **Topic of discussion: eCatalogue discussion TC440**
 
 The meeting was focused on the definition of classes within eCatalogueReification Diagram (CatalogueReceiver and CatalogueProvider).
-The discussion went through the possibility of exploring if CatalogueReceiver and CatalogueProvider are better handled as roles (defining it as classes) or as activities defined within the organisation-subrole code list. 
-Then, both possibilities were depicted:
-* Including the catalogue receiving and providing as activities in organisation-subrole: ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification-proposal-1.png)
+The discussion went through the possibility of exploring if CatalogueReceiver and CatalogueProvider are better handled as roles (defining them as classes) or as activities defined within the organisation-subrole code list. Both possibilities were depicted:
 
-In the diagram (eCatalogueReification) CatalogueProvider and CatalogueReceiver were hidden and included as part of the organisation-subrole as activities that a procurement situation can have. 
+1. Inclusion of the Catalogue Provider and Catalogue Receiver as subclasses of Role (in which case, the code-list 'organisation-subrole' does not contain codes related to these two roles): ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification-proposal-1.png). Both roles were defined as follows: 
 
-If the usage of this option complicates the discussion in the model can be maintained the previous situation, having the roles modelled as classes. 
+** epo-ecat:CatalogueReceiver: A role of an agent processing a catalogue. Additional information: The catalogue receiver role is usually played by the agent that acts as a buyer, or by another agent that acts on behalf of the buyer.  
+** epo-ecat:CatalogueProvider: A role of an agent compiling and supplying a catalogue. Additional information: the catalogue provider role is usually played by the agent that acts as a seller, or by another agent that acts on behalf of the seller.  
 
-* Including CatalogueReceiver and CatalogueProvider as classes: ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification-proposal-2.png)
+2. Removal of Catalogue Provider and Catalogue Receiver classes and inclusion of two new codes in the codelist 'organisation-subrole': 'cat-prov' and 'cat-receiv': ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification-proposal-2.png)
 
-In this case, CatalogueReceiver and Catalogue provider are roles that an agent can play. An agent can act as Buyer and also as CatalogueReceiver or it can be played by different agents (agent as a buyer another agent acting as CatalogueReceiver).
+The WG considers that this latter case is more elegant and more flexible, since it allows any Agent to perform activities of catalogue provision and reception (e.g., Buyers and Service Providers). It also allows for further addition of other activities that can be performed by other Agents related to catalogues such as catalogue validation, catalogue dissemination, etc.
+** Action point (for everis): move the definitions of Catalogue Provider and Catalogue Receiver from inside the classes into the codelist 'organisation-subroles'.
 
-Both roles were defined as follows: 
-* epo-ecat:CatalogueReceiver: A role of an agent processing a catalogue. Additional information: The catalogue receiver role is usually played by the agent that acts as a buyer, or by another agent that acts on behalf of the buyer.  
-* epo-ecat:CatalogueProvider: A role of an agent compiling and supplying a catalogue. Additional information: the catalogue provider role is usually played by the agent that acts as a seller, or by another agent that acts on behalf of the seller.  
+This analysis has shown the need of introducing the class 'epo:ServiceProvider' and of modifying the relation of the previously existing 'epo:ProcurementServiceProvider' with role. The outcome of this modification results in:
 
-The final conclusion and decisions from the discussions were: 
+1. 'epo:Role' has a new subclass named 'epo:ServiceProvider',
+2. 'epo:ProcurementServiceProvider' is now a specialisation of (an owl:subClassOf) 'epo:ServiceProvider'.
+
+Wrap-up of the discussion:
 
 * Instead to have the roles CatalogueProvider and the CatalogueReceiver, and as the definition of the CatalogueReceiver is complex because it no only receives but also validates and processes, the WG decided: 
 > * To create a new class named ServiceProvider and where the ProcurementServiceProvider inherits from. So now the model indicates that ServiceProvider is a Role, and the ProcurementServiceProvider is a Service Provider.
