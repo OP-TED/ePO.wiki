@@ -23,12 +23,7 @@ The WG considers that this latter case is more elegant and more flexible, since 
 
 * **Action point** (for everis): move the definitions of Catalogue Provider and Catalogue Receiver from inside the classes into the codelist 'organisation-subroles'.
 
-This analysis has shown the need of introducing the class 'epo:ServiceProvider' and of modifying the relation of the previously existing 'epo:ProcurementServiceProvider' with role. The outcome of this modification results in:
-
-1. 'epo:Role' has a new subclass named 'epo:ServiceProvider',
-2. 'epo:ProcurementServiceProvider' is now a specialisation of (an owl:subClassOf) 'epo:ServiceProvider'.
-
-#### WRAP-UP
+### WRAP-UP
 
 * Instead to have the roles CatalogueProvider and the CatalogueReceiver, and as the definition of the CatalogueReceiver is complex because it no only receives but also validates and processes, the WG decided: 
 > * To create a new class named ServiceProvider and where the ProcurementServiceProvider inherits from. So now the model indicates that ServiceProvider is a Role, and the ProcurementServiceProvider is a Service Provider.
