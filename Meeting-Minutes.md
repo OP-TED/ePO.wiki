@@ -1,8 +1,48 @@
+Please find below the minutes from the 18th of February. 
+
+Participants: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Veit Jahns (TC440), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Fatima Sadiq (OP), Helder Santos (INCM), Juan Carlos Segura (everis), Giampaolo Sellitto (ANAC), Jalini Srisgantharajah (dfø), and Enric Staromiejski (everis).
+
+**Topic of discussion: eCatalogue discussion TC440**
+
+The WG worked on the definitions of the following classes used in eCatalogue: 
+* **Buyer:** 
+
+A role of an agent that awards a contract and/or purchases items.
+
+Additional information:
+
+In pre-award, the buyer generally awards the contract, however future purchasers may be foreseen.   
+In post-award the buyer generally refers to the purchaser of items.
+
+* **CatalogueReceiver:** 
+
+A role of an agent processing a catalogue.
+
+Additional Information: 
+
+The catalogue receiver may not only receive it but also validate it, process it, etc.
+The catalogue receiver role is usually played by the agent that acts as a buyer, or by another agent that acts on behalf of the buyer.
+
+* **CatalogueProvider:**
+
+A role of an agent compiling and supplying a catalogue.
+
+Additional Information
+
+The catalogue provider role is usually played by the agent that acts as a seller, or by another agent that acts on behalf of the seller.
+
+* **Seller:**
+
+A role of an agent legally responsible for providing goods and services bought by a Buyer.
+
+
+***
+
 Please find below the minutes from the 16th of February.
 
-Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Fatima Sadiq (OP), Helder Santos (INCM), Juan Carlos Segura (everis), and Giampaolo Sellitto (Anticorruzione).
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Fatima Sadiq (OP), Helder Santos (INCM), Juan Carlos Segura (everis), and Giampaolo Sellitto (ANAC).
 
-Topic of discussion: Cardinalities
+**Topic of discussion: Cardinalities**
 
 The WG worked on the cardinalities of the attributes of the eProcurement Ontology v2.0.1.
 
@@ -12,9 +52,9 @@ The corresponding modification in the model can be consulted in this [change-log
 
 Please find below the minutes from the 9th and 11th of February. 
 
-Participants 9th February: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Hector Rico (everis), Helder Santos (INCM), Giampaolo Sellitto (Anticorruzione), and Jalini Srisgantharajah (dfø).
+Participants 9th February: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Hector Rico (everis), Helder Santos (INCM), Giampaolo Sellitto (ANAC), and Jalini Srisgantharajah (dfø).
 
-Participants 11th February: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Thor Møller (dfø), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), Giampaolo Sellitto (Anticorruzione), and Jalini Srisgantharajah (dfø).
+Participants 11th February: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Thor Møller (dfø), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), Giampaolo Sellitto (ANAC), and Jalini Srisgantharajah (dfø).
 
 **Topic of discussion: Cardinalities**
 
@@ -26,7 +66,7 @@ The corresponding modification in the model can be consulted in this [change-log
 
 Please find below the minutes from the 4th of February.
 
-Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Thor Møller (dfø), Natalie Muric (OP), Hector Rico (everis), Helder Santos (INCM), Juan Carlos Segura (everis), and Giampaolo Sellitto (Anticorruzione).
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Thor Møller (dfø), Natalie Muric (OP), Hector Rico (everis), Helder Santos (INCM), Juan Carlos Segura (everis), and Giampaolo Sellitto (ANAC).
 
 **Topic of discussion: Cardinalities**
 
@@ -38,7 +78,7 @@ The corresponding modification in the model can be consulted in this [change-log
 
 Please find below the minutes from the 2nd of February.
 
-Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura (everis), Giampaolo Sellitto (Anticorruzione), and Enric Staromiejski (everis).
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura (everis), Giampaolo Sellitto (ANAC), and Enric Staromiejski (everis).
 
 **Topic of discussion: Revision of the minutes from the 26th and 28th January**
 
