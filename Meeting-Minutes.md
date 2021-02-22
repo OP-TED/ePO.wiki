@@ -6,7 +6,7 @@ Topic of discussion: Cardinalities
 
 The WG worked on the cardinalities of the attributes of the eProcurement Ontology v2.0.1.
 
-The corresponding modification in the model can be consulted in this change-log
+The corresponding modification in the model can be consulted in this [change-log](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/Cardinalities.xlsx)  
 
 ***
 
