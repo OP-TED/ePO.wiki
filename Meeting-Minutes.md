@@ -35,7 +35,7 @@ The catalogue provider role is usually played by the agent that acts as a seller
 
 A role of an agent legally responsible for providing goods and services bought by a Buyer.
 
-Other points of discussion: 
+**Other points of discussion:** 
 
 * The WG discussed whether the CatalogueReceiver and CatalogueProvider should be a code or individual classes. The final conclusion was to have both as classes. 
 * The WG decided to remove the properties hasCatalogueProvider and Receiver since we have the CatalogueSituation which inherits from ProcurementSituation and it is related to Role. The CatalogueReceiver and the CatalogueProviders are roles. 
