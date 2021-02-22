@@ -1,3 +1,15 @@
+Please find below the minutes from the 16th of February.
+
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Fatima Sadiq (OP), Helder Santos (INCM), Juan Carlos Segura (everis), and Giampaolo Sellitto (Anticorruzione).
+
+Topic of discussion: Cardinalities
+
+The WG worked on the cardinalities of the attributes of the eProcurement Ontology v2.0.1.
+
+The corresponding modification in the model can be consulted in this change-log
+
+***
+
 Please find below the minutes from the 9th and 11th of February. 
 
 Participants 9th February: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Hector Rico (everis), Helder Santos (INCM), Giampaolo Sellitto (Anticorruzione), and Jalini Srisgantharajah (dfø).
