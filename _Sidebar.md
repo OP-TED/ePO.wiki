@@ -24,19 +24,19 @@
 
 ### Conceptual Model (CM)
 
-* [CM - v2.0.1 (under revision)](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
+* [CM - v2.0.1](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
 
-* [CM - XMI file (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM.xml)
+* [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM.xml)
 
-* [CM - EA file (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
+* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
 
 ### OWL Files
 
-* [ePO OWL core (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO-owl-core.rdf)
+* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO-owl-core.rdf)
 
-* [ePO OWL restrictions (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_restrictions.rdf)
+* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_restrictions.rdf)
 
-* [ePO SHACL shapes (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_shacl_shapes.rdf)
+* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_shacl_shapes.rdf)
 
 ### OWL Documentation
 
@@ -99,7 +99,7 @@
 
 <details><summary>see more</summary>
  
-* [**Summaries of conference calls up until 11/02/2021**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
+* [**Summaries of conference calls up until 28/02/2021**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
 
 * **Presentations**
   * [IFLA-LRM-Volume Aggregation Serialisation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/IFLA-LRM-VolumeAggregationSerialisation.pptx)
