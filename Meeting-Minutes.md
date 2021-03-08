@@ -1,4 +1,21 @@
-Please find below the minutes from the 02nd of February.
+Please find below the minutes from the 04th of March. 
+
+Participants: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Veit Jahns (TC440), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), and Enric Staromiejski (everis).
+
+**Topic of discussion: Competency Questions**
+
+* The WG analysed and modified some of the competency questions created by everis for the validation of the converted notices produced in the context of TED RDF project. 
+
+**Topic of discussion: eCatalogue**
+
+* The WG discussed the CatalogueSituation and the fact if this refers to the Pre-award or Post-award catalogue situation. The TC440 convenor indicates that it refers to the Post-award. 
+* The WG asked if for the different types of catalogue situation there will be different roles involved. The model is more or less the same, the pre is more related to tendering since the post is more related to the contract. 
+* The WG discussed the definition of eCatalogue:
+* The WG also defined the class Item.
+
+***
+
+Please find below the minutes from the 02nd of March.
 
 Participants: Paloma Arillo Aranda (OP), Hilde Kjølset (dfø), Natalie Muric (OP), Fatima Sadiq (OP), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), Giampaolo Sellitto (ANAC), Jalini Srisgantharajah (dfø), and Enric Staromiejski (everis).
 
@@ -6,8 +23,8 @@ Participants: Paloma Arillo Aranda (OP), Hilde Kjølset (dfø), Natalie Muric (O
 
 During the meeting the WG discussed the usage of the reification class. The following points were discussed: 
 
-* The WG reviewed the ProcurementTermsNotificationSituation. This class was created for those procurement terms and roles involved at the notification time; 
-* The WG indicated that it is needed to check which terms involved one role or another. The WG explains that the reifications were not integrated integrated in the competition and result diagrams and it should be integrated. The reification in these diagrams (Competition and Result) would be designed only for the terms. The WG did not see clearly how the reification would be used in these two diagrams. A further analysis on this is needed;
+* The WG reviewed the ProcurementTermsNotificationSituation. This class was created for those procurement terms and roles involved at the notification time.
+* The WG indicated that it is needed to check which terms involved one role or another. The WG explains that the reifications were not integrated integrated in the competition and result diagrams and it should be integrated. The reification in these diagrams (Competition and Result) would be designed only for the terms. The WG did not see clearly how the reification would be used in these two diagrams. A further analysis on this is needed.
 * Everis indicated that they do not see that the reification could be used in any other situations, apart from the roles and terms. Nonetheless, further analysis is needed to know whether the reification could be used in other places. 
 * The WG changed the name of the ProcurementTermsNotificationSituation by InformationProvisionSituation to reflect those roles that provide documents/information. This reification is used mainly to explain who is providing info to the procurement. After this exercise, the WG considered that the InformationProvisionSitutation is not needed since for instance, for the taxinformationprovider role we just need to provide the name and the contact point. So this is covered through the generic reification "ProcurementSituation"; The WG decided, for testing purposes, to remove the InformationProvisionSituation classes. 
 * During the meeting, some questions were though to know which kind of info would be retrieve from the RDF triple store.
