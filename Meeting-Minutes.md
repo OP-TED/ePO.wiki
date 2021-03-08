@@ -10,7 +10,7 @@ Participants: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT)
 
 * The WG discussed the CatalogueSituation and the fact if this refers to the Pre-award or Post-award catalogue situation. The TC440 convenor indicates that it refers to the Post-award. 
 * The WG asked if for the different types of catalogue situation there will be different roles involved. The model is more or less the same, the pre is more related to tendering since the post is more related to the contract. 
-* The WG discussed the definition of eCatalogue:
+* The WG discussed the definition of eCatalogue.
 * The WG also defined the class Item.
 
 ***
