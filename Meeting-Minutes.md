@@ -1,3 +1,20 @@
+Please find below the minutes from the 02nd of February.
+
+Participants: Paloma Arillo Aranda (OP), Hilde Kjølset (dfø), Natalie Muric (OP), Fatima Sadiq (OP), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), Giampaolo Sellitto (ANAC), Jalini Srisgantharajah (dfø), and Enric Staromiejski (everis).
+
+**Topic of discussion: Reification class**
+
+During the meeting the WG discussed the usage of the reification class. The following points were discussed: 
+
+* The WG reviewed the ProcurementTermsNotificationSituation. This class was created for those procurement terms and roles involved at the notification time; 
+* The WG indicated that it is needed to check which terms involved one role or another. The WG explains that the reifications were not integrated integrated in the competition and result diagrams and it should be integrated. The reification in these diagrams (Competition and Result) would be designed only for the terms. The WG did not see clearly how the reification would be used in these two diagrams. A further analysis on this is needed;
+* Everis indicated that they do not see that the reification could be used in any other situations, apart from the roles and terms. Nonetheless, further analysis is needed to know whether the reification could be used in other places. 
+* The WG changed the name of the ProcurementTermsNotificationSituation by InformationProvisionSituation to reflect those roles that provide documents/information. This reification is used mainly to explain who is providing info to the procurement. After this exercise, the WG considered that the InformationProvisionSitutation is not needed since for instance, for the taxinformationprovider role we just need to provide the name and the contact point. So this is covered through the generic reification "ProcurementSituation"; The WG decided, for testing purposes, to remove the InformationProvisionSituation classes. 
+* During the meeting, some questions were though to know which kind of info would be retrieve from the RDF triple store.
+* The WG worked on adding the Procurement Situation reification class in the Competition diagram. 
+
+***
+
 Please find below the minutes from the 25th of February. 
 
 Participants: Paloma Arillo Aranda (OP), Eugeniu Costezki, Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), and Giampaolo Sellitto (ANAC).
