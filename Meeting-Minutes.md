@@ -9,24 +9,25 @@ Participants: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT)
 **Topic of discussion: eCatalogue**
 
 * The WG discussed the CatalogueSituation and the fact if this refers to the Pre-award or Post-award catalogue situation. The TC440 convenor indicates that it refers to the Post-award. 
-* The WG asked if for the different types of catalogue situation there will be different roles involved. The model is more or less the same, the pre is more related to tendering since the post is more related to the contract. 
-* The WG discussed the definition of eCatalogue:
+* The WG asked if for the different types of catalogue situations there will be different roles involved. The model is more or less the same, at least at the structual level. The difference would be in the roles and the objects (things involved) , since in the preaward the catalogue involves the Tenderer (and the lot) whilst in the post-awared it involes the seller and the contract. 
 
-A document describing a set of items offered for purchase that can be processed in an electronic way.
+* After examining definitions of eCatalogue (e.g. CENBII's one used in TC440), the WG came up with its own definition of 'eCatalogue':
 
-Additional Information
-
-The description may include a rich set of details, like prices, packaging, discounts, special promotions, etc.
-
-* The WG also defined the class Item: 
-
-A singular product or service.
+"A document describing a set of items offered for purchase that can be processed in an electronic way.
 
 Additional Information
 
-An item can be an atomic thing or a composition of things that together are seen as a unit, e.g. a tetrabrik of milk or an indivisible package of six tetrabriks.
+The description may include a rich set of details, like prices, packaging, discounts, special promotions, etc."
 
-The resulting diagram: 
+* The WG also defined the class 'Item' as: 
+
+"A singular product or service.
+
+Additional Information
+
+An item can be an atomic thing or a composition of things that together are seen as a unit, e.g. a tetrabrik of milk or an indivisible package of six tetrabriks."
+
+The eCatalogue diagram resulting from this discussion has been slightly modified as follows: 
 
 ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification_04032021.png)
 
@@ -40,12 +41,12 @@ Participants: Paloma Arillo Aranda (OP), Hilde Kjølset (dfø), Natalie Muric (O
 
 During the meeting the WG discussed the usage of the reification class. The following points were discussed: 
 
-* The WG reviewed the ProcurementTermsNotificationSituation. This class was created for those procurement terms and roles involved at the notification time.
-* The WG indicated that it is needed to check which terms involved one role or another. The WG explains that the reifications were not integrated integrated in the competition and result diagrams and it should be integrated. The reification in these diagrams (Competition and Result) would be designed only for the terms. The WG did not see clearly how the reification would be used in these two diagrams. A further analysis on this is needed.
-* Everis indicated that they do not see that the reification could be used in any other situations, apart from the roles and terms. Nonetheless, further analysis is needed to know whether the reification could be used in other places. 
-* The WG changed the name of the ProcurementTermsNotificationSituation by InformationProvisionSituation to reflect those roles that provide documents/information. This reification is used mainly to explain who is providing info to the procurement. After this exercise, the WG considered that the InformationProvisionSitutation is not needed since for instance, for the taxinformationprovider role we just need to provide the name and the contact point. So this is covered through the generic reification "ProcurementSituation"; The WG decided, for testing purposes, to remove the InformationProvisionSituation classes. 
+* The WG reviewed the ProcurementTermsNotificationSituation. This class was created specially to reflect which roles related to terms are involved  at notification time.
+* Since terms are notably present in the diagrams Competition and Results, the WG asked whether this reification should not also appear in those diagrams and how. 
+* Everis indicated that this reification could not be used in any other situations,but that this could be the subject of further analysis 
+* In a firs round of analysis on this, the WG thought of changing the name of the ProcurementTermsNotificationSituation by InformationProvisionSituation to reflect those roles that provide documents/information, (as this reification is used mainly to explain who is providing information during the the procurement). However, on second thought, the WG considered that the InformationProvisionSitutation is not needed at all, since for these 'kind of roles' like the tax information provider, employment information provider, etc. only the name and the contact point are actually required. This need is already covered by the generic reification "ProcurementSituation". Hence, the WG decided to remove the specialisation (InformationProvisionSituation) completely.
 * During the meeting, some questions were though to know which kind of info would be retrieve from the RDF triple store.
-* The WG worked on adding the Procurement Situation reification class in the Competition diagram. 
+* The WG worked started to consider how to include the Procurement Situation reification class in the Competition diagram, and test its effects and relations with the classes currently existing in this Diagram.
 
 ***
 
