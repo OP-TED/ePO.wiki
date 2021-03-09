@@ -27,9 +27,11 @@ Additional Information
 
 An item can be an atomic thing or a composition of things that together are seen as a unit, e.g. a tetrabrik of milk or an indivisible package of six tetrabriks."
 
-The eCatalogue diagram resulting from this discussion has been slightly modified as follows: 
+The latest diagram on the eCatalogue is the following one: 
 
 ![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/05-Implementation/test/roles-as-classes/img/eCatalogueReification_04032021.png)
+
+This diagram will evolve with the results from further discussion on how to go on in the structuring of the eCatalogue (to be addressed in forthcoming sessions.
 
 ***
 
