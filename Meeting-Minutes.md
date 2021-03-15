@@ -1,3 +1,31 @@
+Please find below the minutes from the 9th of March. 
+
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura Fernández- Carnicero (everis), Giampaolo Sellitto (ANAC), Jalini Srisgantharajah (dfø), and Enric Staromiejski (everis).
+
+**Topic of discussion: Review of the minutes from the 2nd and 4th of March**
+* Some corrections were done according to the WG comments. 
+
+**Topic of discussion: Definitions**
+
+The following concepts were defined in the meeting: 
+* epo:AccessTerm
+> * epo:SomeProcurementDocumentRestrictedJustification
+> * epo:ProcurementDocumentLandingPage
+* From the epo:Address class the following concepts were defined:
+> * epo:AdditionalStreetName
+> * epo:BlockName
+> * epo:BuildingName
+> * epo:BuildingNumber
+> * epo:CityName
+> * epo:CitySubdivisionName
+> * epo:CountrySubentity
+> * epo:CountrySubentityCode
+> * epo:District
+
+The definitions cna be consulted in the Glossary. See [**here**](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx).
+
+***
+
 Please find below the minutes from the 04th of March. 
 
 Participants: Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Veit Jahns (TC440), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), and Enric Staromiejski (everis).
