@@ -1,3 +1,23 @@
+Please find below the minutes from the 11th of March. 
+
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), Giampaolo Sellitto (ANAC), and Enric Staromiejski (everis).
+
+**Topic of discussion: Datatypes cardinalities**
+
+The WG discussed the cardinalities of the datatype UnitCode in the class epo:Quantity and whether it should be removed from the class. From this discussion the following modeling actions took place: 
+* The UnitCode attribute from the class epo:Quantity has been removed. 
+* The attributes epo:UnitCodeListAgencyId, epo:UnidCodeListAgencyName, epo:UnitCodeListID have been added in the classes epo:Measure and epo:Amount.
+* The code at-voc:measurement-unit has been created and added into the datatypes diagram associated to the class epo:Measure. 
+* The code at-voc:currency has been added into the datatypes diagram associated to the Amount class. 
+
+The final version of the datatypes diagram is the following one: 
+
+![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/01-Resources/art/epo%20datatypes.png)
+
+
+
+***
+
 Please find below the minutes from the 9th of March. 
 
 Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Natalie Muric (OP), Helder Santos (INCM), Juan Carlos Segura Fernández- Carnicero (everis), Giampaolo Sellitto (ANAC), Jalini Srisgantharajah (dfø), and Enric Staromiejski (everis).
