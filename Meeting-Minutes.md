@@ -4,11 +4,11 @@ Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kj
 
 **Topic of discussion: Datatypes cardinalities**
 
-The WG discussed the cardinalities of the datatype UnitCode in the class epo:Quantity and whether it should be removed from the class. From this discussion the following modeling actions took place: 
-* The UnitCode attribute from the class epo:Quantity has been removed. 
+The WG discussed the cardinalities and attributes of some datatypes, e.g. epo:Quantity and UnitCode. The question of whether to remove or keep the UnitCode in epo:Quantity was posed, since the role of UnitCode could be replaced by epo:Item. From this discussion the following modeling actions took place: 
+* The UnitCode attribute from the class epo:Quantity has been removed. But the WG will reconsider whether to retrieve it back or not when analysing the modelling of Item in the context of eCatalogue and other aspects of the postaward;
 * The attributes epo:UnitCodeListAgencyId, epo:UnidCodeListAgencyName, epo:UnitCodeListID have been added in the classes epo:Measure and epo:Amount.
-* The code at-voc:measurement-unit has been created and added into the datatypes diagram associated to the class epo:Measure. 
-* The code at-voc:currency has been added into the datatypes diagram associated to the Amount class. 
+* The EU Vocabularies codelist at-voc:measurement-unit has been added to the datatypes diagram associated to the class epo:Measure. 
+* The EU Vocabularies codelist at-voc:currency has been added into the datatypes diagram associated to the Amount class. 
 
 The final version of the datatypes diagram is the following one: 
 
@@ -27,11 +27,11 @@ Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Natalie 
 
 **Topic of discussion: Definitions**
 
-The following concepts were defined in the meeting: 
+The following concepts were defined in the meeting (see definitions in the EAP file and in the ePO glossary): 
 * epo:AccessTerm
 > * epo:SomeProcurementDocumentRestrictedJustification
 > * epo:ProcurementDocumentLandingPage
-* From the epo:Address class the following concepts were defined:
+* From the epo:Address class the following concepts were defined, mostly inspired by the definitions provided by UBL-2.3 :
 > * epo:AdditionalStreetName
 > * epo:BlockName
 > * epo:BuildingName
