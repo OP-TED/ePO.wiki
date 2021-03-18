@@ -12,7 +12,7 @@ The WG discussed the cardinalities and attributes of some datatypes, e.g. epo:Qu
 
 The final version of the datatypes diagram is the following one: 
 
-![](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/01-Resources/art/epo%20datatypes.png)
+![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/epo%20datatypes.png)
 
 
 
