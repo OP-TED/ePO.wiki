@@ -99,7 +99,7 @@
 
 <details><summary>see more</summary>
  
-* [**Summaries of conference calls up until 04/03/2021**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
+* [**Summaries of conference calls up until 11/03/2021**](https://github.com/eprocurementontology/eprocurementontology/wiki/Meeting-Minutes)
 
 * **Presentations**
   * [IFLA-LRM-Volume Aggregation Serialisation](https://github.com/eprocurementontology/eprocurementontology/blob/master/v2.0.0/08-Project%20Management/Presentations/IFLA-LRM-VolumeAggregationSerialisation.pptx)
