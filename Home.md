@@ -5,6 +5,3 @@ The ultimate objective of the e-procurement ontology (ePO) is to put forth a com
 
 In the framework of this project, we will identify and give examples of each step of the process for creating the e-procurement ontology. Clearly specifying the roles of the different actors and the input required of them within the timeline of creating the ontology. The different phases needed to create the ontology and the intermediary processes within these phases will be clearly defined giving examples taken from the 3 use cases. In parallel to this process, a working group composed of stakeholders from multiple interested groups will be set up. This working group will decide by consensus on how the ontology should be developed at all stages and may decide to adopt the first draft of the specification proposed and described during the first meeting. This project will provide the working group with the process, methodology and technology to be followed for developing the final version of the e-procurement ontology.
 
-The figure below shows the main milestones of ePO development and the current status:
-
-![](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Timeline/Timeline.JPG)
