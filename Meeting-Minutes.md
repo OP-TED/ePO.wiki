@@ -1,3 +1,30 @@
+Please find below the minutes from the 16th of March.
+
+Participants:Ana Aido, Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Juan Carlos Segura Fernández-Carnicero (everis), and Enric Staromiejski (everis).
+
+**Topic of discussions: Review of the minutes from the 9th and 11th of March**
+
+* No comments from the WG. 
+
+**Topic of discussion: Definitions**
+
+The following concepts were defined in the meeting (see definitions in the EAP file and in the ePO glossary): 
+* epo:Address
+> * epo:Floor
+> * epo:ID
+> * epo:InhouseMail
+> * epo:MarkAttention
+> * epo:MarkCare
+> * epo:PlotIdentification
+> * epo:PostalZone
+> * epo:Postbox
+> * epo:Region
+
+The definitions cna be consulted in the Glossary. See [**here**](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx).
+
+
+***
+
 Please find below the minutes from the 11th of March. 
 
 Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Helder Santos (INCM), Juan Carlos Segura Fernández-Carnicero (everis), Giampaolo Sellitto (ANAC), and Enric Staromiejski (everis).
