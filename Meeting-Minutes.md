@@ -24,16 +24,15 @@ The definitions cna be consulted in the Glossary. See [**here**](https://github.
 
 **Topic of discussion: BDTI diagram**
 	
-** ReservedProcurement cardinality was changed to 0..*. The code-list from at-voc was also added.
-** Other code cardinalities needed in BDT where modified:
-** NUTS 
-** Country code and cardinality 1
-** The CPV code was added and cardinality 1 for the main classification and for the the additional 0..*
-** The contract-nature code was added and cardinality 1 set for the contract nature
-** The permission code-list was also added associated to Lot with cardinality 0..1
-** The Lot ID cardinality was changed from 0..1 to 1
-** The cardinalities of the epo:Procedure attributes in the BDTI diagram were changed based on the ePO v2.0.1 ones
-
+* ReservedProcurement cardinality was changed to 0..*. The code-list from at-voc was also added.
+* Other code cardinalities needed in BDT where modified:
+* NUTS 
+* Country code and cardinality 1
+* The CPV code was added and cardinality 1 for the main classification and for the the additional 0..*
+* The contract-nature code was added and cardinality 1 set for the contract nature
+* The permission code-list was also added associated to Lot with cardinality 0..1
+* The Lot ID cardinality was changed from 0..1 to 1
+* The cardinalities of the epo:Procedure attributes in the BDTI diagram were changed based on the ePO v2.0.1 ones
 
 ***
 
