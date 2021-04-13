@@ -1,3 +1,21 @@
+Please find below the minutes from the 13th of April
+
+Participants: Paloma Arillo Aranda (OP), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM) and Giampaolo Sellitto (ANAC).
+
+**Topic of discussion: Definitions**
+
+The following concepts were defined in the meeting (see definitions in the EAP file and in the ePO glossary): 
+* epo:Amount
+* epo:UnitCodeListAgencyID (attribute renamed to epo:CurrencyCodeListAgencyID)
+* epo:CurrencyUnitCodeListID (attribute renamed to epo:CurrencyCodeListID and its data changed to URI)
+* epo:BuyerProfileNotice
+* epo:Contractor
+* epo:EvaluationBoard
+* epo:ExpressionOfInterest
+
+The definitions can be consulted in the Glossary. See [**here**](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO-Glossary.xlsx).
+
+***
 Please find below the minutes from the 25th of March
 
 Participants: Anna Frantzen, Cécile Guasch (ISA2 - DIGIT), Hilde Kjølset (dfø), Giorgia Lodi (ISTC-CNR), Thor Møller (dfø), Natalie Muric (OP)Juan Carlos Segura Fernández-Carnicero (everis), Giampaolo Sellitto (ANAC), Enric Staromiejski (everis), Sander Van-Dooren (ISA2 - DIGIT).
