@@ -15,7 +15,8 @@ The new Core Location Vocabulary will be discussed in the Core Vocabularies Webi
 Topic of discussion: ePO WG meetings week 16 (20 and 22 April 2021)
 Members of the ePO WG will be participating in the Webinar https://digitallpublic.eu/
 The ePO meetings will take place on Tuesday 20 and on Thursday 22 even if we have to stop earlier than usual.
-Topic of discussion: Definitions
+
+**Topic of discussion: Definitions**
 
 The following concepts were discussed in the meeting:
 
@@ -40,9 +41,10 @@ Definition: A reward given in a contest.
 Definition: Legal information that governs specific aspects of the procedure.
 Additional information: The legal information can concern tax regimes in a given country for example
 
-## _**Topic of discussion: Event about SCORVoc standard**_
+**Topic of discussion: Event about SCORVoc standard**
 
-The Supply Chain Operation Reference (SCOR) is a cross-industry approach to lay the groundwork for more efficient and effective information exchange in supply networks. Within this framework an ontology SCORVoc has been created: [SCORVoc](https://github.com/vocol/scor) uses [schema.org](schema.org) that is good for defining products, as is the Good Relations Ontology.
+The Supply Chain Operation Reference (SCOR) is a cross-industry approach to lay the groundwork for more efficient and effective information exchange in supply networks. Within this framework an ontology SCORVoc has been created: [SCORVoc](https://github.com/vocol/scor) uses [schema.org](https://schema.org/) that is good for defining products, as is the Good Relations Ontology.
+
 The interconnection between the two ontologies were discussed and whether they could be mapped to one another.  It was felt that although the scopes were different that commonalties could be found and it would be interesting to explore synergies that could be creating.  SCOR is about processes of Supply Chain management and supported by SCORVoc ontology, the eProcurement ontology is about (public) procurement data, however for common terms representing the same concept it could be worth ensuring a common definition to enable reuse, linking and interoperability. SCOR will be presented at a workshop of the CEN TC 440 (European Committee for Standardization - Technical Committee on Electronic Public Procurement) on April 26, 2021 to better understand SCOR.
 
 We carry on with definitions on Tuesday.
