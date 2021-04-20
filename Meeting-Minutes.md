@@ -37,8 +37,8 @@ Additional information: This concept has been created to fulfill the need to rep
 
 •	epo:Prize
 Definition: A reward given in a contest.
-•	epo:RegulatoryFrameworkInformation.
 
+•	epo:RegulatoryFrameworkInformation.
 Definition: Legal information that governs specific aspects of the procedure.
 Additional information: The legal information can concern tax regimes in a given country for example
 
