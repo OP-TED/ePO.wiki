@@ -26,17 +26,17 @@
 
 * [CM - v2.0.1](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
 
-* [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM.xml)
+* [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM.xml)
 
-* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
+* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
 
 ### OWL Files
 
-* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO-owl-core.rdf)
+* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/ePO-owl-core.rdf)
 
-* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_restrictions.rdf)
+* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/ePO_restrictions.rdf)
 
-* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/OWL/ePO_shacl_shapes.rdf)
+* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/ePO_shacl_shapes.rdf)
 
 ### OWL Documentation
 
@@ -50,14 +50,14 @@
 
 ### Mappings to TED form v2.0.9
 
-* [F02](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form02.xlsx)
-* [F03](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form03.xlsx)
-* [F05](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form05.xlsx)
-* [F06](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form06.xlsx)
-* [F17](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form17.xlsx)
-* [F18](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form18.xlsx)
-* [F24](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form24.xlsx)
-* [F25](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/03-Analysis%20and%20design/TED%20mappings/Form25.xlsx)
+* [F02](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form02.xlsx)
+* [F03](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form03.xlsx)
+* [F05](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form05.xlsx)
+* [F06](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form06.xlsx)
+* [F17](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form17.xlsx)
+* [F18](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form18.xlsx)
+* [F24](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form24.xlsx)
+* [F25](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form25.xlsx)
 
 ***
 
