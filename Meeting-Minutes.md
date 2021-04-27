@@ -41,7 +41,7 @@ a)	In the restrictions Version of 3 March 2021 the ‘disjointness’ does not s
 Questions:
 Has a rule been implemented in the transformation that subclasses of the same class are disjoint? 
 Why dcterms in restrictions? See issue: [https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md](https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md)
-b)	In the restrictions Version of 17 March 2021  the ‘disjointness’ does not seem to be indicated. The restrictions file does not show that Contract or ContractModificationNotice are subclasses of Document and the ‘disjointness’ is not indicated. 
+b)	In the restrictions Version of 17 March 2021  the ‘disjointness’ does not seem to be indicated, unless the core is imported into the restrictions. The restrictions file does not show that Contract or ContractModificationNotice are subclasses of Document and the ‘disjointness’ is not indicated. 
 
 A solution to how disjointness is to be defined needs to be found.  See: [https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md](https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md)
 
