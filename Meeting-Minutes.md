@@ -14,75 +14,75 @@ The following relations were discussed and a check is to be done in the html con
 
   Object: ContractTerm, FrameworkAgreementTerm, MultipleStagesProcedureTerm, SubmissionTerm, DesignContestRegimeTerm, FrameworkAgreementTerm.  
 
-Predicate: applies – renamed to ‘isSubjectTo’.  
+  Predicate: applies – renamed to ‘isSubjectTo’.  
 
-Definition: Relation that specifies rules that are applicable to the lot. 
+  Definition: Relation that specifies rules that are applicable to the lot. 
 
-Inverse: isAppliedby – renamed to ‘setsContextFor’. 
+  Inverse: isAppliedby – renamed to ‘setsContextFor’. 
 
-Definition: Relation that specifies the lot to which these rules apply. 
+  Definition: Relation that specifies the lot to which these rules apply. 
 
  
 
 * Subject: Procedure 
 
-Object: Lot  
+  Object: Lot  
 
-Predicate: specifies – renamed to ‘isComposedOf’ 
+  Predicate: specifies – renamed to ‘isComposedOf’ 
 
-Definition: Relation showing a component part of a procedure. 
+  Definition: Relation showing a component part of a procedure. 
 
-Inverse: specifiedIn – renamed to ‘IsComponentOf’ 
+  Inverse: specifiedIn – renamed to ‘IsComponentOf’ 
 
-Definition: Relation showing the lot is part of the procedure. 
-
- 
-
-*Subject: Lot 
-
-Object: SelectionCriterion  
-
-Predicate: specifies –  
-
-Definition: Relation that indicates the conditions for selecting economic operators for tendering. 
-
-Invese: isSpecifiedIn 
-
-Definition: Relation indicating a selection criterion in a given lot. 
+  Definition: Relation showing the lot is part of the procedure. 
 
  
 
-*Subject: StrategicProcurement 
+* Subject: Lot 
 
-Object: ResourceElement  
+  Object: SelectionCriterion  
 
-Predicate: isSpecifiedIn - To check in EA if it should be removed.  The WG does not see the reasoning for 	this property it does not seem to map to anything 
+  Predicate: specifies –  
 
- 
+  Definition: Relation that indicates the conditions for selecting economic operators for tendering. 
 
-*Subject: DesignContestRegimeTerm, FrameworkAgreement 
+  Invese: isSpecifiedIn 
 
-Object: Lot  
-
-Predicate: appliesTo – removed 
-
-Note: check mapping 
+  Definition: Relation indicating a selection criterion in a given lot. 
 
  
 
-*Subject: SecurityClearanceTerm 
+* Subject: StrategicProcurement 
 
-Object: Document, Location  
+  Object: ResourceElement  
 
-Predicate: appliesTo: renamed to ‘describesAccessRestrictionsTo’ 
+  Predicate: isSpecifiedIn - To check in EA if it should be removed.  The WG does not see the reasoning for 	this property it does not seem to map to anything 
 
-Definition: Relation that specifies access rules 
+ 
 
-Inverse: applies – renamed to ‘hasSecurityClearanceTerm’ 
+* Subject: DesignContestRegimeTerm, FrameworkAgreement 
 
-Definition: Relation indicating that security clearance is required for access 
+  Object: Lot  
 
-Note: org:site to be replaced by epo:location 
+  Predicate: appliesTo – removed 
+
+  Note: check mapping 
+
+ 
+
+* Subject: SecurityClearanceTerm 
+
+  Object: Document, Location  
+
+  Predicate: appliesTo: renamed to ‘describesAccessRestrictionsTo’ 
+
+  Definition: Relation that specifies access rules 
+
+  Inverse: applies – renamed to ‘hasSecurityClearanceTerm’ 
+
+  Definition: Relation indicating that security clearance is required for access 
+
+  Note: org:site to be replaced by epo:location 
 
 
 Please find below the minutes from 22 April 2021
