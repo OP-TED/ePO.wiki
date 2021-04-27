@@ -24,7 +24,7 @@ Definition: Relation that specifies the lot to which these rules apply.
 
  
 
-*Subject: Procedure 
+* Subject: Procedure 
 
 Object: Lot  
 
