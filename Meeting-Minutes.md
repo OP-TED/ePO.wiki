@@ -1,6 +1,6 @@
 Please find below the minutes from 27 April 2021 
 
-Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos, and Giampaolo Sellitto (ANAC). 
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM) and Giampaolo Sellitto (ANAC). 
 
 **Topic of discussion: Summary review previous week**
 
@@ -24,7 +24,7 @@ Definition: Relation that specifies the lot to which these rules apply.
 
  
 
-Subject: Procedure 
+*Subject: Procedure 
 
 Object: Lot  
 
@@ -38,7 +38,7 @@ Definition: Relation showing the lot is part of the procedure.
 
  
 
-Subject: Lot 
+*Subject: Lot 
 
 Object: SelectionCriterion  
 
@@ -52,7 +52,7 @@ Definition: Relation indicating a selection criterion in a given lot.
 
  
 
-Subject: StrategicProcurement 
+*Subject: StrategicProcurement 
 
 Object: ResourceElement  
 
@@ -60,7 +60,7 @@ Predicate: isSpecifiedIn - To check in EA if it should be removed.  The WG does 
 
  
 
-Subject: DesignContestRegimeTerm, FrameworkAgreement 
+*Subject: DesignContestRegimeTerm, FrameworkAgreement 
 
 Object: Lot  
 
@@ -70,7 +70,7 @@ Note: check mapping
 
  
 
-Subject: SecurityClearanceTerm 
+*Subject: SecurityClearanceTerm 
 
 Object: Document, Location  
 
@@ -86,7 +86,7 @@ Note: org:site to be replaced by epo:location
 
 
 Please find below the minutes from 22 April 2021
-Participants: Paloma Arillo Aranda (OP), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP) and Giampaolo Sellitto (ANAC).
+Participants: Paloma Arillo Aranda (OP), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM) and Giampaolo Sellitto (ANAC).
 
 
 **Topic of discussion: Definitions**
@@ -144,7 +144,7 @@ The next meetings will address harmonizing the predicates.  They will be address
 
 --------------
 Please find below the minutes from 20 April 2021
-Participants: Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP) and Giampaolo Sellitto (ANAC).
+Participants: Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM) and Giampaolo Sellitto (ANAC).
 
 **Topic of discussion: DigitAll Conference**
 
