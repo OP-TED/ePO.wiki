@@ -127,10 +127,10 @@ However:
 a)	In the restrictions Version of 3 March 2021 the ‘disjointness’ does not seem to be indicated in the model. 
 Questions:
 Has a rule been implemented in the transformation that subclasses of the same class are disjoint? 
-Why dcterms in restrictions? See issue: [https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md](https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md)
+Why dcterms in restrictions? See issue: [https://github.com/OP-TED/model2owl/issues/75](https://github.com/OP-TED/model2owl/issues/75)
 b)	In the restrictions Version of 17 March 2021  the ‘disjointness’ does not seem to be indicated, unless the core is imported into the restrictions. The restrictions file does not show that Contract or ContractModificationNotice are subclasses of Document and the ‘disjointness’ is not indicated. 
 
-A solution to how disjointness is to be defined needs to be found.  See: [https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md](https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md)
+A solution to how disjointness is to be defined needs to be found.  See: [https://github.com/OP-TED/model2owl/issues/76](https://github.com/OP-TED/model2owl/issues/76)
 
 The next meetings will address harmonizing the predicates.  They will be addressed alphabetically.  The working group checked the first predicates and decided in the next meeting to address:
 * appliesTo
@@ -148,7 +148,7 @@ Participants: Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Mu
 
 **Topic of discussion: DigitAll Conference**
 
-The meeting was reduced in time due to the [https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md](https://digitallpublic.eu/).
+The meeting was reduced in time due to the [DigitALL Public Conference](https://digitallpublic.eu/)
 
 It was noted that there was some overlap in the presentation “Road towards a European semantic toolchain for public administrations – state of play and future developments” (Thursday, April 22, 2021 9:30 AM to 11:00 AM) and  “Turning UML models into OWL ontologies and SHACL data shapes in the eProcurement ontology project” (Tuesday, April 20, 2021 4:30 PM to 5:30 PM) which is a result of the eProcurement ontology.
 The presentation “How to make the most of procurement data” is of particular interest to this working group. (Thursday, April 22, 2021 9:30 AM to 11:00 AM)
