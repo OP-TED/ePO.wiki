@@ -5,11 +5,11 @@ Participants: Paloma Arillo Aranda (OP), Hilde Kjolset (dfø), Giorgia Lodi (IST
 **Topic of discussion: Definitions**
 
 The following concepts were defined in the meeting 
-*•	epo:TenderDocument – Document that is part of the tender. 
+* epo:TenderDocument – Document that is part of the tender. 
 
-*•	epo:Value – postponed until discussion on lots values and amounts.
+* epo:Value – postponed until discussion on lots values and amounts.
 
-*•	org:Site – Note: There is  a problem here. See diagram Procurement, which uses org:site for the SecurityClearanceTerm. It is generally used in the context of a defence procurement (the tenderer needs to get clearance to access documents for example). There is no need to map to the eForms, as eForms need only a date and the description. org:Site can be removed  as we have no use case for it and is is not needed in the eNotification.
+* org:Site – Note: There is  a problem here. See diagram Procurement, which uses org:site for the SecurityClearanceTerm. It is generally used in the context of a defence procurement (the tenderer needs to get clearance to access documents for example). There is no need to map to the eForms, as eForms need only a date and the description. org:Site can be removed  as we have no use case for it and is is not needed in the eNotification.
 The WG has now finished the definition of all classes and attributes. 
 
 **Topic of discussion: GiHub**
@@ -17,7 +17,9 @@ The WG has now finished the definition of all classes and attributes.
 A cleanup of the ePO GitHub is planned for a near future where the versions might be merged or a new version 2.0.3 will be published.
 
 **Topic of discussion: Inconsistencies to be addressed**
+
 Based on the document ‘[Findings of reasoning with eProcurement Ontology](https://github.com/OP-TED/model2owl/blob/master/test/reasoning-investigation/findings.md)’ the WG starts checking the inconsistencies that need to be address in the ePO.  These inconsistencies arise from the fact that generic predicates are used such as “RefersTo”:
+
 * ContractModificationNotice RefersTo ContractAwardNotice
 * Contract RefersTo Tender
 By using the same predicate as described above from the OWL core it can be implied that the ContractModificationNotice RefersTo Tender however this is not true.  There are several solutions to correcting this problem:
@@ -66,14 +68,14 @@ The presentation “How to make the most of procurement data” is of particular
 
 **Topic of discussion: Definitions**
 
-*epo:RequestForClarification – A demand for elucidation of received information
+* epo:RequestForClarification – A demand for elucidation of received information
 Additional information:  Requests for clarification are usually used by buyers during the process of award or evaluation to understand specific aspects of the tender without altering the tender.
-*epo:RequestForParticipation – Application of an economic operator to be included in a procurement procedure.
-*epo:Reviewer - Role of an agent who investigates the overall correctness of a procurement procedure, producing a related report.
-Additional inforamtion: Any organisation or person may request a review of a procurement procedure.
-*epo:TechnicalSpecification - A set of documented requirements applicable to the object of the procurement.
+* epo:RequestForParticipation – Application of an economic operator to be included in a procurement procedure.
+* epo:Reviewer - Role of an agent who investigates the overall correctness of a procurement procedure, producing a related report.
+Additional information: Any organisation or person may request a review of a procurement procedure.
+* epo:TechnicalSpecification - A set of documented requirements applicable to the object of the procurement.
 Additional information: A specification often includes technical standards.
-*epo:Mediator - A role of an agent  that  attempts to resolve a dispute between different agents and come to an agreement.
+* epo:Mediator - A role of an agent  that  attempts to resolve a dispute between different agents and come to an agreement.
 --------------
 
 Please find below the minutes from 15 April 2021
