@@ -12,7 +12,7 @@ The following relations were discussed and a check is to be done in the html con
 
 * Subject: Lot  
 
-Object: ContractTerm, FrameworkAgreementTerm, MultipleStagesProcedureTerm, 		SubmissionTerm, DesignContestRegimeTerm, FrameworkAgreementTerm.  
+  Object: ContractTerm, FrameworkAgreementTerm, MultipleStagesProcedureTerm, SubmissionTerm, DesignContestRegimeTerm, FrameworkAgreementTerm.  
 
 Predicate: applies – renamed to ‘isSubjectTo’.  
 
