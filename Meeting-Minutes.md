@@ -11,35 +11,56 @@ Short summary concerning the conventions report version 2.0.1 and the project co
 The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
 
 * Subject: SecurityClearanceTerm – it was decided to remove this subject as well as the related object and predicate:
+
   Object: Winner
+
   Predicate: applies
 
 * Subject: TenderLot
+
   Object: LotGroup
+
   Predicate: appliesTo - renamed to ‘isSubmittedFor’
+
   Definition: Relation showing that a TenderLot is submitted for a group of lots
+
   Inverse: hasTenderLot
+
   Definition: Relation indicating a GroupLot has a TenderLot associated to it
 
 * Subject: SelectionCriterion
+
   Object: LotGroup, Lot
+
   Predicate: ‘appliesTo’ renamed to ‘isSpecifiedIn’
+
   Definition: Relation indicating a selection criterion in a given Lot or LotGroup
+
   Inverse: specifies
-  Definition: Relation that indicates the conditions for selecting economic operators for tenders
+
+  Definition: Relation that indicates the conditions for selecting economic operators for tendering
 
 * Subject: Contract
+
   Object: Document
   Predicate: attaches
+
   Definition: Relation indicating that a Thing includes a document
+
   Inverse: isAttachedIn
+
   Definition: Relation indicating a document is included in a Thing
 
 * Subject: Tender
+
   Object: TenderDocument (inherited from Document) change in Model
+
   Predicate: attaches
+
   Definition: Relation indicating that a Thing includes a document
+
   Inverse: isAttachedIn
+
   Definition: Relation indicating a document is included in a Thing
 
 * Subject: Buyer and its relations are correct. No need to review.
