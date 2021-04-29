@@ -10,11 +10,12 @@ Short summary concerning the conventions report version 2.0.1 and the project co
 
 The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
 
-* Subject: SecurityClearanceTerm – it was decided to remove this subject as well as the related object and predicate:
+* Subject: SecurityClearanceTerm 
 
   Object: Winner
 
   Predicate: applies
+  It was decided to remove this relationship as it is not required.  If any such relationship is required in the future it should be studied within its use case.
 
 * Subject: TenderLot
 
