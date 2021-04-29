@@ -1,3 +1,52 @@
+Please find below the minutes from 29 April 2021 
+
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM) and Giampaolo Sellitto (ANAC). 
+
+**Topic of discussion: Conventions report**
+
+Short summary concerning the conventions report version 2.0.1 and the project conversion of notices from xml format to rdf. 
+
+**Topic of discussion: Definitions - predicates**
+
+The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
+
+* Subject: SecurityClearanceTerm – it was decided to remove this subject as well as the related object and predicate:
+  Object: Winner
+  Predicate: applies
+
+* Subject: TenderLot
+  Object: LotGroup
+  Predicate: appliesTo - renamed to ‘isSubmittedFor’
+  Definition: Relation showing that a TenderLot is submitted for a group of lots
+  Inverse: hasTenderLot
+  Definition: Relation indicating a GroupLot has a TenderLot associated to it
+
+* Subject: SelectionCriterion
+  Object: LotGroup, Lot
+  Predicate: ‘appliesTo’ renamed to ‘isSpecifiedIn’
+  Definition: Relation indicating a selection criterion in a given Lot or LotGroup
+  Inverse: specifies
+  Definition: Relation that indicates the conditions for selecting economic operators for tenders
+
+* Subject: Contract
+  Object: Document
+  Predicate: attaches
+  Definition: Relation indicating that a Thing includes a document
+  Inverse: isAttachedIn
+  Definition: Relation indicating a document is included in a Thing
+
+* Subject: Tender
+  Object: TenderDocument (inherited from Document) change in Model
+  Predicate: attaches
+  Definition: Relation indicating that a Thing includes a document
+  Inverse: isAttachedIn
+  Definition: Relation indicating a document is included in a Thing
+
+* Subject: Buyer and its relations are correct. No need to review.
+
+
+***
+
 Please find below the minutes from 27 April 2021 
 
 Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM) and Giampaolo Sellitto (ANAC). 
@@ -84,6 +133,7 @@ The following relations were discussed and a check is to be done in the html con
 
   Note: org:site to be replaced by epo:location 
 
+***
 
 Please find below the minutes from 22 April 2021
 Participants: Paloma Arillo Aranda (OP), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM) and Giampaolo Sellitto (ANAC).
@@ -142,7 +192,8 @@ The next meetings will address harmonizing the predicates.  They will be address
 * isFundedBy
 * has
 
---------------
+***
+
 Please find below the minutes from 20 April 2021
 Participants: Cécile Guasch (ISA2 - DIGIT), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM) and Giampaolo Sellitto (ANAC).
 
@@ -163,7 +214,8 @@ Additional information: Any organisation or person may request a review of a pro
 * epo:TechnicalSpecification - A set of documented requirements applicable to the object of the procurement.
 Additional information: A specification often includes technical standards.
 * epo:Mediator - A role of an agent  that  attempts to resolve a dispute between different agents and come to an agreement.
---------------
+
+***
 
 Please find below the minutes from 15 April 2021
 
@@ -205,7 +257,7 @@ Additional information: This concept has been created to fulfill the need to rep
 *•	epo:Prize
 Definition: A reward given in a contest.
 
-*•	epo:RegulatoryFrameworkInformation.
+*•      epo:RegulatoryFrameworkInformation.
 Definition: Legal information that governs specific aspects of the procedure.
 Additional information: The legal information can concern tax regimes in a given country for example
 
@@ -217,7 +269,7 @@ The interconnection between the two ontologies were discussed and whether they c
 
 We carry on with definitions on Tuesday.
 
---------------
+***
 
 
 Please find below the minutes from the 13th of April
