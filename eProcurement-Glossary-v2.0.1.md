@@ -5,6 +5,6 @@ The following list of eProcurement concepts have been detected through an analys
 In the link below the different diagrams that compose the eProcurement Ontology can be consulted. Note that the definitions of each class can be consulted clicking over each class:
 
 ### [Access to the HTML version of the ePO model](https://eprocurementontology.github.io/v2.0.1/HTML/index.html)
-### [Download here the ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+### [Download here the ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 
