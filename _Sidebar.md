@@ -110,7 +110,7 @@
   * [Buyer and Organisation Examples](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/BuyerAndOrganisationExamples.pptx)
   * [Definitions of classes and attributes](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
   * [Roles Taxonomy and Procurement Events (Work in Progress)](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/RolesTaxonomy_and_ProcurementEvents(WorkinProgress).pptx)
- * [Roles Group of lots (Discussion 11/05/2021](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/20210510%20Group%20of%20lots.pptx)
+  * [Roles Group of lots (Discussion 11/05/2021](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/20210510%20Group%20of%20lots.pptx)
 
 
 
