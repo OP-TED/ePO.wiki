@@ -1,3 +1,213 @@
+Please find below the minutes from 18 May 2021 
+
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Natalie Muric (OP) and Giampaolo Sellitto (ANAC).
+
+**Topic of discussion: Relation subject-object - check definitions**
+
+Before discussing the relations subject-object and the predicates, the WG redefines the following:
+
+* FrameworkAgreementTechnique
+
+  Definition: Technique that establishes the terms governing contracts to be awarded during a given period, in particular with regards to price and, where appropriate, the quantity envisaged.
+
+  The technique is prepared during the procedure and it becomes active when the contract is signed.
+
+* FrameworkAgreement
+
+  Definition: An agreement between one or more contracting authorities and one or more economic operators.
+
+**Topic of discussion: Definitions - predicates**
+
+The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
+
+* Subject: AwardDecision
+
+  **Predicate**: isReferredByA
+
+  Object: Contract
+
+  To potencially be removed if not used in mappings 5it causes no problem in the rangedomain scope).
+
+* Subject: Lot
+
+  **Predicate**: isReferredByA
+
+  Object: Contract
+
+* Subject: Subcontract
+
+  **Predicate**: isReferredToIn
+
+  Object: AwardDecision
+
+  This relation is removed. However the WG decides to look later how to redo the mapping maybe as statistical information or ‘subcontracting’
+
+* Subject: AwardDecision
+
+  **Predicate**: isReferredToIn
+
+  Object: Subcontract
+
+  This relation is removed. 
+
+* Subject: Lot
+
+  **Predicate**: isReferredToIn
+
+  Object: ProcurementDocument
+
+  Definition: Relation indicating that the Lot is referenced in the ProcurementDocument.
+
+* Subject: Lot
+
+  **Predicate**: isSpecifiedIn
+
+  Object: Procedure
+
+  Definition: Relation indicating that the Lot is referenced in the Procedure.
+
+* Subject: StrategicProcurement
+
+  **Predicate**: isSpecifiedIn
+
+  Object: ResourceElement
+
+  This relation is removed.
+
+
+* Subject: Document
+
+  **Predicate**: isSubmittedBy
+
+  Object: Agent
+
+  This relation is removed.
+
+* Subject: Tender
+
+  **Predicate**: isSubmittedBy
+
+  Object: Tenderer
+
+* Subject: FrameworkAgreementTerm
+
+  **Predicate**: isSubmittedBy
+
+  Object: LotGroup
+
+  This relation is removed.
+
+* Subject: AwardDecision
+
+  **Predicate**: refersTo
+
+  Object: Lot, LotGroup
+
+  To be discussed with the rest of the WG members.
+
+* Subject: Contract
+
+  **Predicate**: refersTo
+
+  Object: Lot, Tender
+
+  To be discussed with the rest of the WG members.
+
+* Subject: ContractModificationNotice
+
+  **Predicate**: refersTo
+
+  Object: ContractAwardNotice
+
+  To be discussed with the rest of the WG members.
+
+* Subject: PlannedProcurementPart
+
+  **Predicate**: refersTo
+
+  Object: Document
+
+  To be discussed with the rest of the WG members.
+
+* Subject: TenderLot
+
+  **Predicate**: refersTo
+
+  Object: Item
+
+  To be discussed with the rest of the WG members. On 11 May 2021 was dcided to replaced 'TenderLot' with 'Tender'. For th etime being the change will not be applied.
+
+* Subject: Lot
+
+  **Predicate**: refersTo
+
+  Object: Item, PlannedProcurementPart
+
+  To be discussed with the rest of the WG members.
+
+* Subject: Document
+
+  **Predicate**: relatesTo
+
+  Object: Procedure
+
+* Subject: TenderLot
+
+ **Predicate**: ‘relatesTo’ is replaced with ‘isSubmittedFor’
+
+  Object: Lot
+
+  Definition: Relation indicating the TenderLot is submitted for a Lot.
+
+* Subject: Lot
+
+  **Predicate**: specifies
+
+  Object: SelectionCriterion
+
+* Subject: Procedure
+
+  **Predicate**: isComposedOf
+
+  Object: Lot
+
+-------
+
+Please find below the minutes from 11 May 2021 
+
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM), Svante Schubert (TTC 440) and Giampaolo Sellitto (ANAC).
+
+**Topic of discussion: Definitions - GroupLot**
+
+Hilde presents an example how an economic operator can present 2 tenders for 2 lots separately or one tender for both lots together as a group of lots.
+* Subject: LotGroup
+  **Predicate**: isAwardedTo
+  Object: TenderLot
+  _Note_: ‘Lot’  as per Directive 2014/24/EU
+
+  ‘TendeLot’ seems to be the minimum common denominator. The decision is to:
+1. mantein TenderLot,
+2. put the electronicSubmissionIndicator and all the propertiesof Tender in TenderLot
+3. remove Tender
+4. rename TenderLot to Tender.
+
+The properties appear in the model but we can replace it with just ‘Tender’ for each lot or group of lots so as not to mix the transport with the semantics. See also hier slides from Norway 11/05/2021 where attributes of TenderLot are combined into Tender. The WG has to check the mappings. 
+
+**Topic of discussion: Definitions - predicates**
+ The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
+
+* Subject: Procedure
+  
+  **Predicate**: ‘isConludedBy’ replaced with ‘hasBuyerWebsite’
+  
+  Object: Contract
+  
+  Definition: Relation indicating the website of the buyer
+
+The meeting on Thursday 13 April is cancelled.
+
+-----------------
+
 Please find below the minutes from 6 May 2021 
 
 Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP), Helder Santos (INCM), Svante Schubert (TTC 440) and Giampaolo Sellitto (ANAC).
