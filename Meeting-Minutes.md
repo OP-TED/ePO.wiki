@@ -1,3 +1,93 @@
+Please find below the minutes from 25 May 2021 
+
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP) and Giampaolo Sellitto (ANAC).
+
+Due to unavailability of a part of the WG members the meeting on 20 May 2021 was cancelled.
+
+
+**Topic of discussion: SPARQL Queries analysis**
+
+* Possible error detected: superfluous 'P' HTML element in the queries. This is not a real error as it was requested to be added to the text in order to separate the sentences with paragraphs.
+
+* Link: if we have the Procedure ID it should not be a problem to launch a query to map TED data with the National ID for that procedure. Queries will have to be adapted and finetuned to meet Procedure without corresponding ID.
+
+* epo:identifier should be epo:identifierValue
+
+* epo:isResponsiblityOf should be isResponsibilityOf
+
+* How could we detect the possible spelling mistakes in the mapping in order to correct them to run the SPARQL queries. Maybe with SHACL Shapes?
+
+**Topic of discussion: Definitions – predicates**
+
+The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
+
+* Subject: AwardDecision
+
+  **Predicate**: refersTo
+
+  Object: Lot, LotGroup
+
+AwardDecision is a Document. The WG checks the reification. It is decided to keep it as it is as it will be used for version 2.0.1
+ 
+* Subject: Contract
+
+  **Predicate**: refersTo
+
+  Object: Lot
+
+Contract is a Document. The WG decides that is probably should follow the reification. To be discussed
+
+* Subject: Contract
+
+  **Predicate**: refersTo
+
+  Object: Tender
+
+Contract is a Document. Tender is a Document. 
+
+* Subject: ContractModificationNotice
+
+  **Predicate**: ‘refersTo’ replaced with ‘Modifies’
+
+  Object: ContractAwardNotice
+
+ContractModificationNotice is a Document. ContractAwardNotice is a Document. 
+
+* Subject: PlannedProcurementPart
+
+  **Predicate**: refersTo
+
+  Object: Document
+
+To be checked if this relation can be deleted when doing a new mapping.
+
+* Subject: ‘TenderLot’ replaced with ‘Tender’
+
+  **Predicate**: ‘refersTo’ replaced with ‘specifiesItem’
+
+  Object: Item
+
+* Subject: Lot
+
+  **Predicate**: ‘refersTo’ replaced with ‘specifiesItem’
+
+  Object: Item
+
+* Subject: Lot
+
+  **Predicate**: ‘refersTo’ replaced with ‘isDerivedFrom’
+
+  Object: PlannedProcurementPart
+
+* Subject: Document
+
+  **Predicate**: ‘refersTo’ replaced with ‘isDerivedFrom’
+
+  Object: Procedure
+
+
+-----------------------------
+
 Please find below the minutes from 18 May 2021 
 
 Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Natalie Muric (OP) and Giampaolo Sellitto (ANAC).
