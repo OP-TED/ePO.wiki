@@ -1,3 +1,73 @@
+
+Please find below the minutes from 27 May 2021 
+
+Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP) and Giampaolo Sellitto (ANAC).
+
+**Topic of discussion: Definitions – predicates**
+
+The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
+
+* Subject: ContractModificationNotice
+
+  **Predicate**: ‘modifies’ is replaced with ‘announcesModification’
+
+  Object: Contract
+
+* Subject: Procedure
+
+  **Predicate**: uses
+
+  Object: AccessTerm
+
+  Inverse: isSubjectTo
+
+* Subject: PlannedProcurementPart
+
+  **Predicate**: uses
+
+  Object: Channel
+
+  This relation is deleted as it is not required in the mapping.
+
+* Subject: FrameworkAgreementTechnique
+
+  **Predicate**: uses
+
+  Object: EAuctionTechnique
+
+  This relation is deleted as it is not required in the mapping. It is not clear if FrameworkAgreement or the FrameworkAgreementTechnique uses the eAuctionTechnique.
+
+* Subject: Procedure
+
+  **Predicate**: uses
+
+  Object: ExclusionGround
+
+  The CCCEV has to be revisit as this relation needs to be changed. Lot should specify the procurement criterion which should in turn be related to the CCCEV.
+
+* Subject: LotGroup
+
+  **Predicate**: uses
+
+  Object: ‘FrameworkAgreementTechnique’ replaced with ‘Technique’ as FrameworkAgreementTechnique is a Technique
+
+  Definition: Relation indicating that a lot or a grouplot uses a technique
+
+  Inverse: is UsedBy
+
+  This needs to be checked in more detail.
+
+* Subject: Lot
+
+  **Predicate**: uses
+
+  Object: Technique
+
+
+  Some definitions have been added to the relations discussed on 18 and 25 May. The minutes have been updated.
+
+-------
+
 Please find below the minutes from 25 May 2021 
 
 Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kjolset (dfø), Giorgia Lodi (ISTC-CNR), Natalie Muric (OP) and Giampaolo Sellitto (ANAC).
@@ -43,6 +113,8 @@ Contract is a Document. The WG decides that is probably should follow the reific
 
   Object: Tender
 
+  Definition: Realtion indicating a document mentions another document.
+
 Contract is a Document. Tender is a Document. 
 
 * Subject: ContractModificationNotice
@@ -50,6 +122,8 @@ Contract is a Document. Tender is a Document.
   **Predicate**: ‘refersTo’ replaced with ‘Modifies’
 
   Object: ContractAwardNotice
+
+  Definition: Realtion indicatin a ContractModificationNotice announces a modification of a contract.
 
 ContractModificationNotice is a Document. ContractAwardNotice is a Document. 
 
@@ -63,15 +137,27 @@ To be checked if this relation can be deleted when doing a new mapping.
 
 * Subject: ‘TenderLot’ replaced with ‘Tender’
 
-  **Predicate**: ‘refersTo’ replaced with ‘specifiesItem’
+  **Predicate**: ‘refersTo’ replaced with ‘specifiesItem’ and this replaced with 'itemises'
 
   Object: Item
+
+  Definition: Relation indicating a tender or a lot details an item
+
+  Inverse: itemItemisedBy
+
+  Definition: Relation indicating an item is detailes in a tender or lot
 
 * Subject: Lot
 
-  **Predicate**: ‘refersTo’ replaced with ‘specifiesItem’
+  **Predicate**: ‘refersTo’ replaced with ‘specifiesItem’ and this replaced with 'itemises'
 
   Object: Item
+
+  Definition: Relation indicating a tender or lot details an item
+
+  Inverse: itemItemisedBy
+
+  Definition: Relation indicating an item is detailes in a tender or lot
 
 * Subject: Lot
 
@@ -79,12 +165,39 @@ To be checked if this relation can be deleted when doing a new mapping.
 
   Object: PlannedProcurementPart
 
+  Definition: relation indicating from where the lot stems
+
+  Inverse: becomes
+
+  Definition: Relation indicating a PlannedProcurementPlan becomes a lot or a procedure
+
 * Subject: Document
 
-  **Predicate**: ‘refersTo’ replaced with ‘isDerivedFrom’
+  **Predicate**: relatesTo
 
   Object: Procedure
 
+  Definition: Relation indicating a document used in the context of a procedure
+
+* Subject: TenderLot
+
+  **Predicate**: 'relatesTo' replaced with 'isSubmittedFor'
+
+  Object: Lot
+
+Definition: Relation indicating a TenderLot is submitted for a lot
+
+* Subject: Lot
+
+  **Predicate**: specifies
+
+  Object: 'SelectionCriterion' replaced with 'ProcedureCriterion'
+
+* Subject: Procedure
+
+  **Predicate**: isComposedOf
+
+  Object: Lot
 
 -----------------------------
 
@@ -178,6 +291,14 @@ The following relations were discussed and compared with the html conventions to
   **Predicate**: isSubmittedBy
 
   Object: Tenderer
+
+  Definition: Relation indicating the economic operator that submitted a tender.
+
+  Inverse: submits
+
+  Definition: Relation indicating the submission of a tender by an economic operator
+
+
 
 * Subject: FrameworkAgreementTerm
 
