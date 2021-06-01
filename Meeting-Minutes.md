@@ -408,7 +408,7 @@ Hilde presents an example how an economic operator can present 2 tenders for 2 l
 3. remove Tender
 4. rename TenderLot to Tender.
 
-The properties appear in the model but we can replace it with just ‘Tender’ for each lot or group of lots so as not to mix the transport of data with the semantics. See also hier slides from Norway 11/05/2021 where attributes of TenderLot are combined into Tender. The WG has to check the mappings. 
+The properties appear in the model but we can replace it with just ‘Tender’ for each lot or group of lots so as not to mix the transport of data with the semantics. See also [here](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/20210510%20Group%20of%20lots.pptx) slides from Norway 11/05/2021 where attributes of TenderLot are combined into Tender. The WG has to check the mappings. 
 
 **Topic of discussion: Definitions - predicates**
  The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
