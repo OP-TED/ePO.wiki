@@ -81,11 +81,17 @@ Due to unavailability of a part of the WG members the meeting on 20 May 2021 was
 
 * Link: if we have the Procedure ID it should not be a problem to launch a query to map TED data with the National ID for that procedure. Queries will have to be adapted and finetuned to meet Procedure without corresponding ID.
 
-* epo:identifier should be epo:identifierValue
+* epo:identifierValue should be epo:hasIdentifierValue
 
 * epo:isResponsiblityOf should be isResponsibilityOf
 
 * How could we detect the possible spelling mistakes in the mapping in order to correct them to run the SPARQL queries. Maybe with SHACL Shapes?
+
+**Action Points**
+
+* Look into ways of treating paragraphs in pdf
+* epo:insert verbs infront of attributes instead of using has by default
+
 
 **Topic of discussion: Definitions – predicates**
 
@@ -346,7 +352,7 @@ The following relations were discussed and compared with the html conventions to
 
   Object: Item
 
-  To be discussed with the rest of the WG members. On 11 May 2021 was dcided to replaced 'TenderLot' with 'Tender'. For th etime being the change will not be applied.
+  To be discussed with the rest of the WG members. On 11 May 2021 it was decided to replaced 'TenderLot' with 'Tender'. For th etime being the change will not be applied.
 
 * Subject: Lot
 
@@ -402,7 +408,7 @@ Hilde presents an example how an economic operator can present 2 tenders for 2 l
 3. remove Tender
 4. rename TenderLot to Tender.
 
-The properties appear in the model but we can replace it with just ‘Tender’ for each lot or group of lots so as not to mix the transport with the semantics. See also hier slides from Norway 11/05/2021 where attributes of TenderLot are combined into Tender. The WG has to check the mappings. 
+The properties appear in the model but we can replace it with just ‘Tender’ for each lot or group of lots so as not to mix the transport of data with the semantics. See also hier slides from Norway 11/05/2021 where attributes of TenderLot are combined into Tender. The WG has to check the mappings. 
 
 **Topic of discussion: Definitions - predicates**
  The following relations were discussed and compared with the html conventions to see if this work will correct the inconsistencies:
