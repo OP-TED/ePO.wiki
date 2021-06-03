@@ -6,6 +6,8 @@ Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kj
 
 The following [diagram](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/Diagramme-epovalue.png) was presented for discussion
 
+![](https://github.com/eprocurementontology/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/Diagramme-epovalue.png)
+
 It seems weird that the contract has no value.
 
 We should consider 'hasEstimatedValue' = 1
