@@ -4,9 +4,9 @@ Participants: Paloma Arillo Aranda (OP), Cécile Guasch (ISA2 - DIGIT), Hilde Kj
 
 **Topic of discussion: Class epo:Value**
 
-The following diagramm was presented for discussion
+The following [diagram](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Conference%20Calls%20Images/Diagramme-epovalue.png) was presented for discussion
 
-It seems weird that th econtract has no value.
+It seems weird that the contract has no value.
 
 We should consider 'hasEstimatedValue' = 1
 
