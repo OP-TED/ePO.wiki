@@ -111,7 +111,7 @@
   * [Definitions of classes and attributes](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/ePO_definitions.xlsx)
   * [Roles Taxonomy and Procurement Events (Work in Progress)](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/RolesTaxonomy_and_ProcurementEvents(WorkinProgress).pptx)
   * [DCAT-EPO (Discussion 14/01/2021](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/20210114%20-%20Presentation%20ePO%20WG.pdf)
-* [Roles Group of lots (Discussion 11/05/2021](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/20210510%20Group%20of%20lots.pptx)
+  * [Roles Group of lots (Discussion 11/05/2021](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/20210510%20Group%20of%20lots.pptx)
 
 
 
