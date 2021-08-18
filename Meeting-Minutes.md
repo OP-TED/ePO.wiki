@@ -1201,7 +1201,7 @@ The following concepts were defined in the meeting (see definitions in the EAP f
 * epo:Postbox
 * epo:Region
 
-The definitions cna be consulted in the Glossary. See [**here**](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx).
+The definitions cna be consulted in the Glossary. See [**here**](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx).
 
 **Topic of discussion: BDTI diagram**
 	
@@ -2732,7 +2732,7 @@ Participants 9th of June: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Mari
 
 Participants 11th of June: Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Cécile Guasch, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Jalini Srisgantharajh.
 
-**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+**Topic of discussion:** [Definitions](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 During the meeting the following concepts were defined: 
 
@@ -2764,7 +2764,7 @@ The WG discussed a new way on how to model the different roles. Currently, the w
 
 In order to propose a new way of modelling the roles and functions, a presentation with a new proposal was created and discussed. The WG agreed on the new way and it will be implemented in the model. This [presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/Presentations/Roles%20subroles%20and%20Regulatory%20Framework%20Providers.pptx) gathers the final decision, excluding the Evaluator that also needs to be added as a role.  The Evaluation board is composed of evaluators. 
 
-**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+**Topic of discussion:** [Definitions](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 During the meeting the following concepts were defined: 
 
@@ -2781,7 +2781,7 @@ Please find below the minutes of the 02nd of June
 
 Participants: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Maria Font, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, and Jalini Srisgantharajh.
 
-**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+**Topic of discussion:** [Definitions](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 During the meeting the following concepts were defined: 
 
@@ -2809,7 +2809,7 @@ Please find below the minutes of the 28th of May:
 
 Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Natalie Muric, Thor Møller, Roberto Reale, Helder Santos, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto.
 
-**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+**Topic of discussion:** [Definitions](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 During the meeting the following concepts were defined: 
 
@@ -2858,7 +2858,7 @@ Please find below the minutes of the 14th of May:
 
 Participants: Paloma Arillo Aranda Maria Font, Giorgia Lodi, Thor Møller, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, and Jalini Srisgantharajh.
 
-**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+**Topic of discussion:** [Definitions](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 The WG started the meeting with the discussion of the epo:RectrictedCommunicationJustification which is an attribute of the class Document. The WG analysed where this restriction is used in other classes. For that purpose, the eForms mapping was checked and the epo:RestrictedCommunicationJustification was also used in the AccessTerms. 
 The WG discussed which is the meaning of the AccessTerms and whether these terms should be linked to the Documents since they refer to conditions and stipulations about where and how to access the procurement documents. The only association in the ontology between the AccessTerms and the Documents is through the class Channel. The WG said that through the AccessTerms the only Documents that can be consulted are the restricted ones, but they asked how the full Documents that not restricted can be consulted. For that purpose, the WG made an exercise, through a real case, to see how the model should be. After this exercise the following modelling actions took place: 
@@ -2873,7 +2873,7 @@ Please find below the minutes of the 12th of May:
 
 Participants: Ana Aido, Paloma Arillo Aranda, Cécile Guasch, Vibeke Engesaeth, Maria Font, Giorgia Lodi, Natalie Muric, Roberto Reale, Helder Santos, Juan Carlos Segura, Giampaolo Sellitto, and Jalini Srisgantharajh.
 
-**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+**Topic of discussion:** [Definitions](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 During both meetings the following concepts were defined: 
 
@@ -2899,7 +2899,7 @@ Participants 5th of May: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Céci
 Participants 7th of May: Ana Aido, Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Giorgia Lodi, Natalie Muric, Helder Santos, Giampaolo Sellitto, Juan Carlos Segura, and Enric Staromiejski.
 
 
-**Topic of discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+**Topic of discussion:** [Definitions](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 During both meetings the following concepts were defined: 
 
@@ -2948,7 +2948,7 @@ Please find below the minutes of the 28th of April:
 
 Participants: Paloma Arillo Aranda, Vibeke Engesaeth, Cécile Guasch, Maria Font, Giorgia Lodi, Thor Møller, Roberto Reale, Juan Carlos Segura Fernández-Carnicero, Giampaolo Sellitto, Jalini Srisgantharajh.
 
-**Topic of Discussion:** [Definitions](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx)
+**Topic of Discussion:** [Definitions](https://github.com/OP-TED/ePO/blob/2042074d3a7e21b69f2892b645511ad083c13a05/v2.0.1/01-Glossary/ePO-Glossary.xlsx)
 
 During the meeting the Working Group was working on the definitions of the following concepts: 
 
