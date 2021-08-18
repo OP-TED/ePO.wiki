@@ -1261,7 +1261,7 @@ The following concepts were defined in the meeting (see definitions in the EAP f
 > * epo:CountrySubentityCode
 > * epo:District
 
-The definitions cna be consulted in the Glossary. See [**here**](https://github.com/eprocurementontology/eprocurementontology/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx).
+The definitions cna be consulted in the Glossary. See [**here**](https://github.com/OP-TED/ePO/raw/v2.0.1/v2.0.1/02-Glossary/ePO-Glossary.xlsx).
 
 ***
 
