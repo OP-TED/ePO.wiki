@@ -2,13 +2,9 @@
 
 ### Conceptual Model (CM)
 
-* [CM - v2.0.2 (under revision)](https://eprocurementontology.github.io/v2.0.2/index.html)
+* [CM - v2.0.2 distribution package](https://github.com/OP-TED/ePO/tree/feature/frozen-2.0.2)
 
-* [CM - XMI file (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/03-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO-CM-CCTS.xml)
-
-* [CM - EA file (under revision)](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.2/v2.0.2/03-Analysis%20and%20design/EA-Conceptual%20Model/ePO-CM.eap)
-
-* [CM - Mapping Ontology-eForms (under revision)](https://github.com/OP-TED/ePO/blob/feature/frozen-2.0.2/v2.0.2/03-Analysis%20and%20design/eForms2ePO/Ontology_eForms_Mapping.xlsx)
+* [CM - v2.0.2 documentation](https://docs.ted.europa.eu/EPO/dev/index.html)
 
 ***
 
