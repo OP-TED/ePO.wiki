@@ -16,11 +16,9 @@
 
 ### Conceptual Model (CM)
 
-* [CM - v2.0.1](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model-v2.0.1)
+* [CM - v2.0.1 distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1)
 
-* [CM - XMI file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/XMI/ePO_CM.xml)
-
-* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
+* [CM - v2.0.1 documentation](https://docs.ted.europa.eu/EPO/2.0.1/index.html)
 
 ### OWL Files
 
