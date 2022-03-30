@@ -1,4 +1,53 @@
-## [**ePO v2.0.2**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+## [**ePO v2.0.1**](https://github.com/eprocurementontology/eprocurementontology/wiki)
+
+### Glossary
+
+* [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary-v2.0.1)
+
+### Conceptual Model (CM)
+
+* [CM - v2.0.1 distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model)
+
+* [CM - v2.0.1 documentation](https://docs.ted.europa.eu/EPO/2.0.1/index.html)
+
+### OWL Files
+
+* [OWL - v2.0.1 distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL)
+* [OWL - v2.0.1 documentation](https://docs.ted.europa.eu/EPO/dev/epo-guidelines.html)
+
+### Mappings between TED form v2.0.9 and ePO v2.0.1
+
+* [Mappings - distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings)
+
+## **ePO Reg2015 - Application Profile**
+
+### Conceptual Model
+
+* [CM - Reg2015 distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
+
+* [CM - Reg2015 documentation](https://docs.ted.europa.eu/EPO/2.0.1/Reg2015.html)
+
+### OWL Files
+
+* [OWL - Reg2015 distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile)
+
+* [OWL - Reg2015 documentation](https://docs.ted.europa.eu/EPO/dev/epo-guidelines.html)
+
+## **ePO BDTI - Application Profile**
+
+### Conceptual Model
+
+* [CM - BDTI distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
+
+* [CM - BDTI documentation](https://docs.ted.europa.eu/EPO/2.0.1/BDTI.html)
+
+### OWL Files
+
+* [OWL - BDTI distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/BDTI-ApplicationProfile)
+
+* [OWL - BDTI documentation](https://docs.ted.europa.eu/EPO/dev/epo-guidelines.html)
+***
+## [**ePO v2.0.2 (non-released version)**](https://github.com/eprocurementontology/eprocurementontology/wiki)
 
 ### Conceptual Model (CM)
 
@@ -7,85 +56,7 @@
 * [CM - v2.0.2 documentation](https://docs.ted.europa.eu/EPO/dev/index.html)
 
 ***
-
-## [**ePO v2.0.1 (For use in analysis pilot)**](https://github.com/eprocurementontology/eprocurementontology/wiki)
-
-### Glossary
-
-* [ePO Glossary](https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary-v2.0.1)
-
-### Conceptual Model (CM)
-
-* [CM - v2.0.1 distribution package](https://github.com/OP-TED/ePO/tree/v2.0.1)
-
-* [CM - v2.0.1 documentation](https://docs.ted.europa.eu/EPO/2.0.1/index.html)
-
-### OWL Files
-
-* [ePO OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/ePO-owl-core.rdf)
-
-* [ePO OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/ePO_restrictions.rdf)
-
-* [ePO SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/ePO_shacl_shapes.rdf)
-
-### OWL Documentation
-
-* [The architectural design](https://github.com/meaningfy-ws/model2owl/blob/master/doc/ontology-architecture/ontology-architecture.pdf)
-
-* [UML conventions](https://github.com/meaningfy-ws/model2owl/blob/master/doc/uml-conventions/uml-conventions.pdf)
-
-* [eProcurement conceptual model checkers inventory](https://github.com/meaningfy-ws/model2owl/blob/master/doc/checkers-inventory/eProcurement%20conceptual%20model%20checkers%20inventory.xlsx)
-
-* [uml2owl transformation rules](https://github.com/meaningfy-ws/model2owl/blob/master/doc/uml2owl-transformation/uml2owl-transformation.pdf)
-
-### Mappings to TED form v2.0.9
-
-* [F02](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form02.xlsx)
-* [F03](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form03.xlsx)
-* [F05](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form05.xlsx)
-* [F06](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form06.xlsx)
-* [F17](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form17.xlsx)
-* [F18](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form18.xlsx)
-* [F24](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form24.xlsx)
-* [F25](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/TED%20mappings/Form25.xlsx)
-
-***
-
-## [**ePO Reg2015 - Application Profile**](https://github.com/eprocurementontology/eprocurementontology/wiki)
-
-* [CM - Reg2015](https://eprocurementontology.github.io/ext_reg2015/index.html)
-
-* [CM - XMI](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/Reg2015-ApplicationProfile/XMI/reg2015_XMI.xml)
-
-* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
-
-### OWL Files
-
-* [ePO Reg2015 OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015-owl-core.rdf)
-
-* [ePO Reg2015 OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_restrictions.rdf)
-
-* [ePO Reg2015 SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/Reg2015-ApplicationProfile/reg2015_shacl_shapes.rdf)
-
-***
-## [**ePO BDTI - Application Profile**](https://github.com/eprocurementontology/eprocurementontology/wiki)
-
-* [CM - BDTI](https://eprocurementontology.github.io/BDTI/index.html)
-
-* [CM - XMI](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/BDTI-ApplicationProfile/XMI/BDTI_XMI.xml)
-
-* [CM - EA file](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/EA-Conceptual%20Model/ePO_CM.eap)
-
-### OWL Files
-
-* [ePO BDTI OWL core](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI-owl-core.rdf)
-
-* [ePO BDTI OWL restrictions](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI_restrictions.rdf)
-
-* [ePO BDTI SHACL shapes](https://github.com/eprocurementontology/eprocurementontology/blob/v2.0.1/v2.0.1/02-Analysis%20and%20design/OWL/BDTI-ApplicationProfile/BDTI_shacl_shapes.rdf)
-
-***
-### Working Group Meeting Minutes
+## [**Working Group Meeting Minutes**](https://docs.ted.europa.eu/epo-wgm/index.html)
 
 <details><summary>see more</summary>
  
@@ -109,52 +80,7 @@
 
 ***
 
-## [**F2F Meetings**](https://github.com/eprocurementontology/eprocurementontology/tree/meetings/WGM%20Reports)
-
-<details><summary>see more</summary>
-<p>
-
-* **20191010**
-     * [10th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/10th%20WGM/Report%20on%20the%2010th%20eProcurement%20WG%20meeting.pdf)
-     * [Functional Requirements for Bibliographic Records](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/10th%20WGM/FRBR-ShortIntro.pdf)
-     * [OCDS presentation](https://docs.google.com/presentation/d/1ef-OvHPK3yCoharfl3MpEDKGWD3_ReDk5sLAbgPQo1U/edit#slide=id.g51dbe530b6_0_49)
-
-* **20190523**
-     * [9th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/9th%20WGM/Report%20on%20the%209th%20eProcurement%20WG%20meeting.pdf)
-     * [9th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/9th%20WGM/9th%20working%20group%20meeting%20presentation.pptx)
-
-* **20190212**
-     * [8th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/8th%20WGM/Report%20on%20the%208th%20eProcurement%20WG%20meeting.pdf)
-     * [8th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/8th%20WGM/8th%20working%20group%20meeting.pptx)
-     * [8th Workshop-on-eSubmissioneEvaluation.v2.0.](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/8th%20WGM/Workshop-on-eSubmissioneEvaluation.v2.0.pptx)
-     * [8th eForms_Ontology Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/8th%20WGM/eForms_Ontology_J_Hercher.pptx)
-
-* **20180614**
-	* [7th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/7th_WGM/Report%20on%20the%207th%20eProcurement%20WG%20meeting_v4.pdf)
-	* [7th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/7th_WGM/AO10649_ePO_WGM7_20180621.pdf)
-
-* **20180516**
-	* [6th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/6th_WGM/AO10649_ePO_WGM6_20180516.pdf)
-	* [6th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/6th_WGM/AO10649_ePO_WGM6_20180516.pptx)
-
-* **20180328** 
-	* [5th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/5th_WGM/AO10649_ePO_WGM5_20180328.pdf)
-	* [5th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/5th_WGM/AO10649_ePO_WGM5_20180328.pptx)
-
-* **20180223**
-	* [4th WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/4th_WGM/AO10649_ePO_WGM4_20180223_v1_4.pdf)
-	* [4th WGM Presentation](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/4th_WGM/AO10649_ePO_WGM4_20180223_v1_4.pptx)
-
-* **20170524**
-	* [3rd WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/3rd_WGM/Report%20Third%20WG%20meeting_2017-05-24.docx)
-
-* **20170426**
-	* [2nd WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/2nd_WGM/Report%20Second%20WG%20meeting%202017-04-26.docx)
-
-* **20170323**
-	* [1st WGM Report](https://github.com/eprocurementontology/eprocurementontology/blob/meetings/WGM%20Reports/1st_WGM/Report_First%20WG%20meeting%202017-03-23.docx)
-</p>
-</details>
+## [**F2F Meetings**](https://docs.ted.europa.eu/epo-wgm/index.html)
 
 ***
 
