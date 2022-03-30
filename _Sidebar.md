@@ -56,7 +56,9 @@
 * [CM - v2.0.2 documentation](https://docs.ted.europa.eu/EPO/dev/index.html)
 
 ***
-## [**Working Group Meeting Minutes**](https://docs.ted.europa.eu/epo-wgm/index.html)
+## Working documents
+
+### [**Working Group Meeting Minutes**](https://docs.ted.europa.eu/epo-wgm/index.html)
 
 <details><summary>see more</summary>
  
@@ -78,36 +80,9 @@
 
 </details>
 
-***
+### [**F2F Meetings**](https://docs.ted.europa.eu/epo-wgm/index.html)
 
-## [**F2F Meetings**](https://docs.ted.europa.eu/epo-wgm/index.html)
-
-***
-
-## **Project management**
-
-<details><summary>see more</summary>
-<p>
-
-* [Methodology](https://github.com/eprocurementontology/eprocurementontology/wiki/Methodology)
-
-* [Tools](https://github.com/eprocurementontology/eprocurementontology/wiki/Tools)
-
-  * [Link to Zotero Group](https://www.zotero.org/groups/2096233/e-procurement_ontology)
-</p>
-</details>
-
-### **Development**
-<details><summary>see more</summary>
-<p>
-
-* [Development Report](https://eprocurementontology.github.io/index.html)
-</p>
-</details>
-
-***
-
-**Use Cases**
+### **Use Cases**
 
 <details><summary>see more</summary>
 <p>
